@@ -210,7 +210,7 @@ const render=()=>{
       <div class="bar"><button type="button" data-say="story">Play the whole fable</button><button type="button" class="alt" data-stop="1">Stop</button></div>${list('story','Start again')}`
     :`<p>Write each number in English words. You can write “one hundred and five” or “one hundred five”.</p>${list(id,'New numbers')}`)
     +(next?`<a class="next" href="#${next}">Next: ${PAGES[next].nav}</a>`:'')
-    +(!p.range?'<footer>Fables: Aesop, translated by V. S. Vernon Jones (1912), from Project Gutenberg.'+(id==='listening'?' British voice: Cori Samuel, Hi-Fi TTS dataset, CC BY 4.0, made with Piper. American voice: Kathleen, CC0, made with Piper.':'')+'</footer>':'');
+    +(!p.range?'<footer>Fables: Aesop, translated by V. S. Vernon Jones (1912), from Project Gutenberg.'+(id==='listening'?' Voices made with Piper. British voice, and base model of the American voice: Cori Samuel, Hi-Fi TTS dataset (NVIDIA), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Synthetic speech, adapted from the original recordings. American voice: Kathleen, CC0.':'')+'</footer>':'');
 };
 const mark=(g,i,a)=>{
   answers(g)[i]=a;save();
