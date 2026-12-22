@@ -54,6 +54,7 @@ button.alt{background:none;color:inherit;border-color:var(--line)}
 button[aria-pressed=true]{background:var(--btn);color:var(--btnink);border-color:var(--btn)}
 button:disabled,input:disabled,textarea:disabled{cursor:default;opacity:.75}
 :focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.steps{margin:20px 0}.steps+h2{margin-top:28px}
 .rules{margin:16px 0;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr))}
 .rules h3,.watch h3{margin:0;font-size:24px;line-height:1.2}
 .rules dl{margin:0;display:grid;gap:10px}
@@ -654,6 +655,8 @@ const FABLES=[
  ['The Grasshopper and the Ants','One fine day in winter some Ants were busy drying their store of corn[,] which had got rather damp during a long spell of rain[.] Presently up came a Grasshopper and begged them to spare her a few grains, “For,” she said, “I[’]m simply starving.” The Ants stopped work for a moment, though this was against their principles[.] “May we ask,” said they[,] “what you were doing with yourself all last summer[?] Why didn[’]t you collect a store of food for the winter[?]” “The fact is,” replied the Grasshopper, [“]I was so busy singing that I hadn’t the time.” “If you spent the summer singing,” replied the Ants, “you can’t do better than spend the winter dancing.” And they chuckled and went on with their work[.]'],
  ['The Bat and the Weasels','A Bat fell to the ground and was caught by a Weasel, and was just going to be killed and eaten when it begged to be let go[.] The Weasel said he couldn[’]t do that because he was an enemy of all birds on principle. “Oh, but,” said the Bat, “I’m not a bird at all[:] I’m a mouse.” “So you are,” said the Weasel, “now I come to look at you”[;] and he let it go. Some time after this the Bat was caught in just the same way by another Weasel, and, as before, begged for its life[.] “No[,]” said the Weasel, “I never let a mouse go by any chance.” “But I[’]m not a mouse,” said the Bat; [“]I’m a bird.” “Why, so you are,” said the Weasel[;] and he too let the Bat go.']];
 
+// Each preposition topic has four sub-pages; the rules page keeps the topic's own address.
+const PARTS={rules:'How to use them',quiz:'Multiple choice',text:'Complete the text',drill:'Quick drill'};
 const PAGES={
  'numbers-1':{nav:'0 to 99',title:'Write the numbers: 0 to 99',range:[0,99],set:[0,4,11,13,15,20,38,50,72,99]},
  'numbers-2':{nav:'100 to 999',title:'Write the numbers: 100 to 999',range:[100,999],set:[100,105,118,240,312,467,590,701,856,999]},
@@ -663,9 +666,9 @@ const PAGES={
  'punctuation-3':{nav:'3. Complete the fable',title:'Complete the fable'},
  listening:{nav:'Listening',title:'Listen and write'},
  ...Object.fromEntries(SHEETS.map((s,i)=>['syllables-'+(i+1),{nav:`${i+1}. ${s.title}`,title:'Syllables: '+s.title.toLowerCase(),sheet:s}])),
- ...Object.fromEntries(TOPICS.map((t,i)=>['prepositions-'+(i+1),{nav:t.nav,title:t.title,topic:t}]))};
+ ...Object.fromEntries(TOPICS.flatMap((t,i)=>Object.keys(PARTS).map(k=>[`prepositions-${i+1}${k==='rules'?'':'-'+k}`,{nav:t.nav,title:t.title,topic:t,part:k}])))};
 const GROUPS={numbers:'Numbers',punctuation:'Punctuation marks',listening:'Listening',syllables:'Syllables',prepositions:'Prepositions'};
-const IDS=Object.keys(PAGES),groupOf=k=>k.split('-')[0],KEY='english-practice-1';
+const IDS=Object.keys(PAGES),groupOf=k=>k.split('-')[0],topicOf=k=>k.split('-').slice(0,2).join('-'),KEY='english-practice-1';
 let store={};
 try{store=JSON.parse(localStorage.getItem(KEY))||{}}catch{}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(store))}catch{}};
@@ -684,8 +687,16 @@ const fmt=n=>n.toLocaleString('en-US');
 const player=k=>`<div class="row"><button type="button" data-say="${k}">Play</button><button type="button" class="alt" data-say="${k}" data-slow="1">Play slower</button></div>`;
 
 // Preposition exercises have three sets each; the page shows one set at a time.
-const setOf=k=>store[`${id}-${k}`]||0,setKey=k=>`${id}-${k}${setOf(k)}`;
-const sets=(k,names)=>`<div class="bar" role="group" aria-label="Choose an exercise">${names.map((x,i)=>`<button type="button" class="${i===setOf(k)?'':'alt'}" aria-pressed="${i===setOf(k)}" data-set="${k}-${i}">${x}</button>`).join('')}</div>`;
+const setOf=k=>store[`${topicOf(id)}-${k}`]||0,setKey=(k,n=setOf(k))=>`${topicOf(id)}-${k}${n}`;
+const showCounts=()=>document.querySelectorAll('[data-count]').forEach(x=>{
+  const [k,n]=x.dataset.count.split('-'),t=PAGES[id].topic,sum=[0,0];
+  (n?[+n]:[0,1,2]).forEach(i=>{
+    sum[0]+=Object.values(store[setKey(k,i)]||{}).filter(a=>a.s==='ok').length;
+    sum[1]+=k==='text'?(parseGaps(t.texts[i][1]).length-1)/2:t[k][i].length;
+  });
+  x.textContent=` (${sum[0]}/${sum[1]})${sum[0]===sum[1]?' ✓':''}`;
+});
+const sets=(k,names)=>`<div class="bar" role="group" aria-label="Choose an exercise">${names.map((x,i)=>`<button type="button" class="${i===setOf(k)?'':'alt'}" aria-pressed="${i===setOf(k)}" data-set="${k}-${i}">${x}<span data-count="${k}-${i}"></span></button>`).join('')}</div>`;
 // A group is a list of exercises: {top, type|choices, check(value), answer}
 const build=()=>{
   const p=PAGES[id];
@@ -694,7 +705,7 @@ const build=()=>{
     return {[id]:set.map(n=>({top:`<div class="big">${fmt(n)}</div>`,label:`${fmt(n)} in words`,check:v=>isWords(v,n),answer:words(n)}))};
   }
   if(p.sheet)return {[id]:p.sheet.words.map((alts,i)=>{const word=alts[0].p.join('');return {top:`<strong class="word">${i+1}. ${word}</strong>`,label:`Divide ${word}`,alts,word,answer:showSyllables(alts)}})};
-  if(p.topic)return Object.fromEntries([['quiz',quizCard],['drill',drillCard]].map(([k,make])=>[setKey(k),p.topic[k][setOf(k)].map(l=>make(l,p.topic))]));
+  if(p.topic){const k=p.part,make={quiz:quizCard,drill:drillCard}[k];return make?{[setKey(k)]:p.topic[k][setOf(k)].map(l=>make(l,p.topic))}:{}}
   if(id==='listening')return {...Object.fromEntries(Object.entries(WORDS).map(([g,l])=>[g,l.map(([w,type],i)=>({
     top:`${player(g+'-'+i)}<small>${type}</small>`,label:`Word ${i+1}, ${type}`,check:v=>clean(v)===w,answer:w}))])),
     story:STORY.map(([text,example,ideas],i)=>({top:`<strong>Sentence ${i+1}</strong>${player('story-'+i)}<p class="sent">${text}</p>`,label:`Sentence ${i+1} in your own words`,open:true,text,example,ideas}))};
@@ -746,7 +757,7 @@ const fable=()=>{
 const NUMBERED=['Exercise 1','Exercise 2','Exercise 3'];
 const rulesOf=t=>{
   const bold=x=>x.replace(new RegExp(`\\b(${t.rules.map(l=>l[0].split(':')[0].replace(' / ','|')).join('|')})\\b`,'g'),'<strong>$1</strong>');
-  return `<h2 style="margin-top:24px">How to use them</h2><div class="grid rules">${t.rules.map(([head,...uses])=>{
+  return `<div class="grid rules">${t.rules.map(([head,...uses])=>{
   const [word,idea]=head.split(': ');
   return `<section class="card"><h3>${word}</h3><p>${idea[0].toUpperCase()+idea.slice(1)}.</p><dl>${uses.map(u=>{const [use,ex]=u.split(' → ');return `<div><dt>${use}</dt><dd>${bold(ex)}</dd></div>`}).join('')}</dl></section>`;
 }).join('')}</div><section class="card watch"><h3>Be careful</h3><ul>${t.watch.map(w=>`<li>${bold(w)}</li>`).join('')}</ul></section>`;
@@ -756,23 +767,27 @@ const render=()=>{
   const hash=location.hash.slice(1);
   id=IDS.includes(hash)?hash:hash==='punctuation'?'punctuation-1':IDS[0];
   groups=build();
-  const p=PAGES[id],mine=IDS.filter(k=>groupOf(k)===groupOf(id)),next=mine[mine.indexOf(id)+1];
-  const link=k=>`<a href="#${k}" ${k===id?'aria-current="page"':''}>${PAGES[k].nav}</a>`;
+  const p=PAGES[id],menu=g=>IDS.filter(k=>groupOf(k)===g&&(PAGES[k].part||'rules')==='rules'),mine=menu(groupOf(id)),all=IDS.filter(k=>groupOf(k)===groupOf(id)),next=all[all.indexOf(id)+1];
+  const link=k=>`<a href="#${k}" ${k===topicOf(id)?'aria-current="page"':''}>${PAGES[k].nav}</a>`;
   $('#nav').innerHTML=Object.entries(GROUPS).map(([g,name])=>{
-    const l=IDS.filter(k=>groupOf(k)===g);
+    const l=menu(g);
     return l.length===1?link(l[0]):`<details name="menu"><summary class="${g===groupOf(id)?'on':''}">${name}</summary><div>${l.map(link).join('')}</div></details>`;
   }).join('');
-  $('#main').innerHTML=(next||mine.length>1?`<small>${GROUPS[groupOf(id)]}, page ${mine.indexOf(id)+1} of ${mine.length}</small>`:'')+`<h1>${p.title}</h1>`+(id==='punctuation-1'
+  $('#main').innerHTML=(next||mine.length>1?`<small>${GROUPS[groupOf(id)]}, ${p.topic?'topic':'page'} ${mine.indexOf(topicOf(id))+1} of ${mine.length}</small>`:'')+`<h1>${p.title}</h1>`+(id==='punctuation-1'
     ?`<p>Write the name in English.</p>${list('marks','Start again')}`
     :id==='punctuation-2'
     ?`<p>Choose the name of the missing mark.</p>${list('sentences','Start again')}`
     :id==='punctuation-3'
     ?`<p>Choose the correct mark for each gap, then check the text.</p><div id="fable">${fable()}</div>`
     :p.topic
-    ?`${rulesOf(p.topic)}
-      <h2>Choose the correct preposition</h2><p>There are three exercises with ten questions each.</p>${sets('quiz',NUMBERED)}${list(setKey('quiz'),'Start again')}
-      <h2>Complete the text</h2><p>There are three texts. Choose the correct preposition for each gap, then check the text.</p>${sets('text',p.topic.texts.map(x=>x[0]))}<div id="fable">${fable()}</div>
-      <h2>Quick drill</h2><p>There are three short drills. Answer as fast as you can.</p>${sets('drill',NUMBERED)}${list(setKey('drill'),'Start again')}`
+    ?`<nav class="steps" aria-label="Pages of this topic">${Object.entries(PARTS).map(([k,name],i)=>{
+        const to=topicOf(id)+(i?'-'+k:'');
+        return `<a href="#${to}" ${to===id?'aria-current="page"':''}>${i+1}. ${name}${i?`<span data-count="${k}"></span>`:''}</a>`;
+      }).join('')}</nav><h2>${PARTS[p.part]}</h2>${{
+      rules:()=>rulesOf(p.topic),
+      quiz:()=>`<p>Choose the correct preposition. There are three exercises with ten questions each.</p>${sets('quiz',NUMBERED)}${list(setKey('quiz'),'Start again')}`,
+      text:()=>`<p>There are three texts. Choose the correct preposition for each gap, then check the text.</p>${sets('text',p.topic.texts.map(x=>x[0]))}<div id="fable">${fable()}</div>`,
+      drill:()=>`<p>There are three short drills. Answer as fast as you can.</p>${sets('drill',NUMBERED)}${list(setKey('drill'),'Start again')}`}[p.part]()}`
     :p.sheet
     ?`<p>${p.sheet.rule}</p><p>Write / between the syllables. A dot or a space also works. Then choose the stressed syllable and press Check.</p>${list(id,'Start again')}`
     :id==='listening'
@@ -782,14 +797,15 @@ const render=()=>{
       <h2>The Fox and the Crow</h2><p>Play each sentence and read it. Then explain what it says in your own words, in English or in Portuguese.</p>${accents()}
       <div class="bar"><button type="button" data-say="story">Play the whole fable</button><button type="button" class="alt" data-stop="1">Stop</button></div>${list('story','Start again')}`
     :`<p>Write each number in English words. You can write “one hundred and five” or “one hundred five”.</p>${list(id,'New numbers')}`)
-    +(next?`<a class="next" href="#${next}">Next: ${PAGES[next].nav}</a>`:'')
+    +(next?`<a class="next" href="#${next}">Next: ${PAGES[next].part&&PAGES[next].part!=='rules'?PARTS[PAGES[next].part]:PAGES[next].nav}</a>`:'')
     +(p.sheet?'<footer>Word lists from “Syllable Worksheets”, Teaching Reading Strategies, Pennington Publishing. Answers checked again and corrected with the American Heritage Dictionary, Webster’s Dictionary (1913), Wiktionary and the CMU Pronouncing Dictionary.</footer>':'')
     +(id==='punctuation-3'||id==='listening'?'<footer>Fables: Aesop, translated by V. S. Vernon Jones (1912), from Project Gutenberg.'+(id==='listening'?' Voices made with Piper. British voice, and base model of the American voice: Cori Samuel, Hi-Fi TTS dataset (NVIDIA), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Synthetic speech, adapted from the original recordings. American voice: Kathleen, CC0.':'')+'</footer>':'');
+  showCounts();
 };
 const mark=(g,i,a)=>{
   answers(g)[i]=a;save();
   if(!groups[g])return;
-  $(`#li-${g}-${i}`).innerHTML=card(g,i);$('#score-'+g).textContent=score(g);
+  $(`#li-${g}-${i}`).innerHTML=card(g,i);$('#score-'+g).textContent=score(g);showCounts();
   if(a.s==='no'){$(`#li-${g}-${i} :is(input,textarea), #li-${g}-${i} [data-pick="${a.v}"]`)?.focus();return}
   document.querySelector(`#li-${g}-${+i+1} form :is(input,textarea,button):not(:disabled)`)?.focus();
 };
@@ -863,7 +879,7 @@ main.addEventListener('click',e=>{
   if(d.show)mark(g,i,{...answers(g)[i],s:'shown',f:''});
   if(d.reset){store[d.reset]={};if(PAGES[id].range)store[id+'-set']=draw(id);save();render()}
   if(d.set){
-    const [k,n]=d.set.split('-');store[`${id}-${k}`]=+n;save();
+    const [k,n]=d.set.split('-');store[`${topicOf(id)}-${k}`]=+n;save();
     const y=b.getBoundingClientRect().top;render();
     const now=$(`[data-set="${d.set}"]`);now.focus({preventScroll:true});scrollBy(0,now.getBoundingClientRect().top-y);
     return;
@@ -876,7 +892,7 @@ main.addEventListener('click',e=>{
     if(x?.s==='ok'||x?.s==='shown')return;
     if(d.fshow)a[i]={s:'shown'};else if(x?.v)x.s=x.v===text.name(m)?'ok':'no';
   });
-  if(d.fable||d.freset||d.fcheck||d.fshow){save();$('#fable').innerHTML=fable()}
+  if(d.fable||d.freset||d.fcheck||d.fshow){save();$('#fable').innerHTML=fable();showCounts()}
 });
 const closeMenu=()=>$('nav details[open]')?.removeAttribute('open');
 document.addEventListener('click',e=>{if(!e.target.closest('nav details')||e.target.closest('nav a'))closeMenu()});
