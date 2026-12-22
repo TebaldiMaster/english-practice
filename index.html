@@ -272,7 +272,7 @@ const render=()=>{
     :id==='punctuation-3'
     ?`<p>Choose the correct mark for each gap, then check the text.</p><div id="fable">${fable()}</div>`
     :p.sheet
-    ?`<p>${p.sheet.rule}</p><p>Write / between the syllables. A space also works. Then choose the stressed syllable and press Check.</p>${list(id,'Start again')}`
+    ?`<p>${p.sheet.rule}</p><p>Write / between the syllables. A dot or a space also works. Then choose the stressed syllable and press Check.</p>${list(id,'Start again')}`
     :id==='listening'
     ?`<p>Three exercises. Press Play, listen, and write what you hear.</p><p id="audio" role="alert" class="score"></p>
       <h2>Nouns</h2>${accents()}${list('nouns','Start again')}

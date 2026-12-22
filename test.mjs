@@ -21,6 +21,7 @@ for(const {words} of SHEETS)for(const alts of words)for(const a of alts){
   const w=a.p.join('/');
   assert(a.k>=0&&!/[^a-z/]/i.test(w)&&a.p.every(x=>/[aeiouy]/i.test(x))&&a.p.join('')===alts[0].p.join(''),w);
   assert.equal(judgeSyllables(w,a.k,alts),'',w);assert.equal(judgeSyllables(w.replace(/\//g,' ').toUpperCase(),a.k,alts),'',w);
+  for(const d of '.·')assert.equal(judgeSyllables(w.replaceAll('/',d),a.k,alts),'',w);
   assert(judgeSyllables(w,null,alts)&&judgeSyllables(a.p.join(''),0,alts)&&judgeSyllables(w+'x',a.k,alts),w);
 }
 const at=(s,n)=>SHEETS[s].words[n-1],wrong=(s,n,v,k)=>assert(judgeSyllables(v,k,at(s,n)),v);
