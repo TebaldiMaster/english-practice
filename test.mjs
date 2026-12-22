@@ -2,7 +2,7 @@
 import assert from 'node:assert';
 import {readFileSync,existsSync} from 'node:fs';
 const src=readFileSync(new URL('index.html',import.meta.url),'utf8').match(/\/\/ --- logic[^\n]*\n([\s\S]*?)\/\/ --- end logic/)[1];
-const {words,isWords,isName,CLIPS,STORY,hasIdeas,isCopy,SHEETS,judgeSyllables,TOPICS,NONE,parseGaps,prepName,isPrep,quizCard,drillCard}=new Function(src+'return {words,isWords,isName,CLIPS,STORY,hasIdeas,isCopy,SHEETS,judgeSyllables,TOPICS,NONE,parseGaps,prepName,isPrep,quizCard,drillCard}')();
+const {words,isWords,isName,CLIPS,STORY,hasIdeas,isCopy,SHEETS,judgeSyllables,TOPICS,NONE,parseGaps,prepName,isPrep,quizCard,drillCard,SIGNS,MIXED,mixedCard,GUIDES,ORDINALS,COUNT}=new Function(src+'return {words,isWords,isName,CLIPS,STORY,hasIdeas,isCopy,SHEETS,judgeSyllables,TOPICS,NONE,parseGaps,prepName,isPrep,quizCard,drillCard,SIGNS,MIXED,mixedCard,GUIDES,ORDINALS,COUNT}')();
 assert.equal(words(0),'zero');
 assert.equal(words(40),'forty');
 assert.equal(words(1005),'one thousand and five');
@@ -48,5 +48,30 @@ for(const t of TOPICS){
     const gaps=parseGaps(text).filter((_,i)=>i%2);
     assert.equal(gaps.length,10,title);assert(gaps.every(g=>t.choices.includes(prepName(g))),title);
   }
+}
+// Mixed punctuation practice: every sign of the tables appears, and common marks appear more often.
+const signs=SIGNS.flatMap(t=>t.rows),times=Object.fromEntries(signs.map(s=>[s.sign,0])),asked=new Set;
+assert.deepEqual(SIGNS.map(t=>t.rows.length),[12,12,11,12]);
+assert.equal(MIXED.length,10);
+for(const page of MIXED){
+  assert.equal(page.length,10);assert(page.some(l=>l[0]==='>')&&page.some(l=>l[0]!=='>'));
+  for(const l of page){
+    const c=mixedCard(l),r=signs.find(s=>s.sign===c.key);
+    assert(r&&!asked.has(l),l);asked.add(l);times[c.key]++;
+    if(c.big)assert(r.names.every(n=>c.check(n)&&c.check('a '+n.toUpperCase()))&&!c.check('mark')&&c.example&&!/~/.test(c.answer),l);
+    else assert(c.choices.length===3&&new Set(c.choices).size===3&&c.choices.filter(c.check).length===1&&c.sentence.split('_').length===c.m.length+1,l);
+  }
+}
+const order='. , “” ’ - ? : ! ; ()'.split(' ').map(k=>times[k]);
+assert(order.every((n,i)=>!i||n<=order[i-1])&&Object.values(times).every(n=>n>0)&&times['()']>times['§'],JSON.stringify(times));
+// Explanation pages: every line has a use and an example, and every source number exists.
+assert.equal(ORDINALS.length,COUNT.length);
+for(const [k,g] of Object.entries(GUIDES)){
+  for(const r of g.rules){
+    assert(/: ./.test(r[0])&&r.length>2&&r.at(-1).startsWith('^ ')&&r.slice(1,-1).every(u=>u.split(' → ').length===2),k+r[0]);
+    for(const n of r.at(-1).slice(2).split(' '))assert(g.sources[n-1],k+r[0]);
+  }
+  for(const [title,cols,rows] of g.tables)assert(rows.length&&rows.every(r=>r.length===cols.length&&r.every(Boolean)),title);
+  for(const s of g.sources)assert(s[1].startsWith('https://'),s[0]);
 }
 console.log('ok');

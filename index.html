@@ -75,6 +75,18 @@ textarea{font:inherit;font-size:16px;color:inherit;width:100%;min-height:92px;bo
 .text select{min-height:44px;width:9.5em;padding:4px 6px;margin:0 3px}
 .text .bad{border:3px dashed var(--hot)}
 .bad+b{color:var(--hot);font-size:15px;margin-right:4px}
+.tables{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:16px;align-items:start;margin:16px 0}
+.tables section{background:var(--card);border-radius:18px;padding:20px;overflow-x:auto}
+table{width:100%;border-collapse:collapse}
+caption{text-align:left;font-weight:600;font-size:20px;padding-bottom:8px}
+th,td{text-align:left;vertical-align:top;padding:8px 10px 8px 0;border-top:1px solid var(--line)}
+th{font-size:15px;border-top:0}
+@media(max-width:500px){table{font-size:15px}th{font-size:14px}}
+.nb{white-space:nowrap}
+td:first-child{font-weight:600;white-space:nowrap}
+.sign td:first-child{font-size:24px;line-height:1.2}
+.guide ol{margin:0;padding-left:1.4em;display:grid;gap:8px;max-width:75ch}
+.guide .rules small{margin-top:auto}
 .next{display:inline-block;margin-top:36px;font-weight:600;font-size:20px}
 footer{font-size:14px;margin-top:20px}
 </style>
@@ -624,6 +636,518 @@ const prepCard=(line,choices)=>{
 };
 const quizCard=(line,t)=>prepCard(line,t.choices);
 const drillCard=(line,t)=>{const c=prepCard(line,t.choices);if(c.note){c.choices=c.note.split(',').map(prepName);c.note=''}return c};
+// Marks and signs, as in the teacher's tables: "sign | name, other names | use → example". "~" hides a name that is accepted but not shown.
+const SIGNS=[['Punctuation',`
+. | period, full stop, dot | ends a sentence → She lives here.
+? | question mark, interrogation point, ~question point | ends a question → Where are you?
+! | exclamation mark, exclamation point | shows a strong feeling or an order → Look out!
+, | comma | separates items and parts of a sentence → tea, milk and eggs
+: | colon | introduces a list or an explanation → Bring this: a pen.
+; | semicolon, semi-colon | joins two complete sentences → I cook; he cleans.
+- | hyphen, ~dash | joins words → a well-known song
+– | en dash, ~dash, ~n dash | shows a range → pages 10–15
+— | em dash, ~dash, ~m dash | shows a break or an explanation → He opened it—it was empty.
+_ | underscore, underline, underdash, low line | joins words in file names and emails → my_file.pdf
+’ | apostrophe, single quote | shows missing letters or possession → It’s Ana’s.
+“” | quotation marks, quotes, double quotation marks, double quotes, speech marks, inverted commas, ~quotation mark, ~quote marks | show the exact words of a person → “Hello,” she said.`],
+['Brackets and signs',`
+… | ellipsis, ~dot dot dot, ~three dots | shows missing words or an unfinished idea → Well… I don’t know.
+() | parentheses, round brackets, brackets, ~parenthesis, ~parens | add extra information → Leo (my cat) is old.
+[] | square brackets, ~brackets | add a word to a quotation → “He [Tom] is late.”
+{} | braces, curly brackets, curly braces, ~brackets | group items in mathematics and code → {2, 4, 6}
+<> | angle brackets, chevrons, ~brackets | are used in code and web pages → <title>
+/ | slash, forward slash | shows a choice, or means “per” → and/or, 60 km/h
+\\ | backslash | is used in Windows file paths → C:\\Users
+@ | at sign, at, at symbol | is used in emails and user names → ana@example.com
+# | number sign, hash, hashtag, pound sign, ~hash sign | means “number”, or starts a hashtag → room #12, #English
+& | ampersand, and, ~and sign | means “and” → salt & pepper
+% | percent sign, percent, per cent, ~percentage sign | means “of every hundred” → 50%
+$ | dollar sign, dollar, currency sign | shows dollars → $15`],
+['Currency, business and Spanish signs',`
+€ | euro sign, euro, ~euro symbol | shows euros → €3
+£ | pound sign, pound, ~pound symbol | shows British pounds → £8
+¢ | cent sign, cent, ~cent symbol | shows cents → 50¢
+¶ | pilcrow, paragraph mark, paragraph sign | marks a new paragraph → ¶ New paragraph
+§ | section sign, section mark, ~section symbol | marks a section of a law → § 12
+© | copyright symbol, copyright sign, copyright | shows who owns a work → © 2026 Ana Lima
+® | registered trademark symbol, registered trademark, registered sign, ~registered trademark sign, ~registered symbol | shows a registered name → Brand®
+™ | trademark symbol, trademark, trademark sign | shows a name used by a company → Brand™
+• | bullet point, bullet | starts an item in a list → • Wash the rice.
+¡ | inverted exclamation mark, inverted exclamation point, upside-down exclamation mark | opens an exclamation in Spanish → ¡Hola!
+¿ | inverted question mark, upside-down question mark | opens a question in Spanish → ¿Cómo estás?`],
+['Special letters and accents',`
+æ | ash, AE ligature, ~aesc | is an old spelling in English → encyclopædia
+œ | OE ligature, ethel, ~o e ligature | is used in French words → hors d’œuvre
+ß | eszett, sharp s | is a German letter → Straße
+* | asterisk, star | leads to a note → Price* (*without tax)
+ªº | ordinal indicators, feminine and masculine ordinal indicators, ~ordinal indicator | make ordinals in Portuguese and Spanish → 1ª, 2º
+~ | tilde, swung dash | changes a sound, or means “about” → São Paulo, señor
+´ | acute accent, acute | is used in borrowed words → café, résumé
+\` | backtick, grave accent, backquote, grave | is a key on the keyboard; as an accent, it is used in French → à la carte
+^ | caret, circumflex, circumflex accent, ~hat | is used in borrowed words and in mathematics → crêpe, 2^3
+¨ | umlaut, diaeresis, dieresis | changes or separates a vowel sound → über, naïve
+ç | cedilla, ~c cedilla, ~c with cedilla | makes the letter c sound like s → façade
+¯ | macron | shows a long vowel → ā, ē, ō`]].map(([title,rows])=>({title,rows:lines(rows).map(l=>{
+  const [sign,names,use]=l.split(' | '),all=names.split(', ');
+  return {sign,use,names:all.map(x=>x.replace('~','')),shown:all.filter(x=>x[0]!=='~')};
+})}));
+const signOf=k=>SIGNS.flatMap(t=>t.rows).find(r=>r.sign===k);
+const signName=r=>r.shown.length>1?`${r.shown[0]} (${r.shown.slice(1).join(', ')})`:r.shown[0];
+// Ten pages with all the signs of the tables. Common marks return more often: Cook (2013) counted the nine main marks,
+// Dickens ranked the other signs, and rare signs appear once.
+// "> sign | example": write the name. "sentence with [sign] # wrong signs": choose the name.
+const MIXED=[`
+[“]I’m hungry,[”] said Leo. # () []
+My email is ana[@]example.com. # # &
+> / | and/or
+My name is Carla[.] # ? ,
+It’s a well[-]known song. # _ ’
+> ’ | I’m tired.
+Where do you live[?] # . !
+The ticket to the museum in New York costs [$]20. # £ €
+> • | • Wash the rice.
+We have eggs[,] milk and cheese. # : ;`,
+`
+Open the window, please[.] # ? ,
+> £ | The book costs £8.
+When it rains[,] we stay at home. # . ;
+Help[!] I can’t swim! # ? :
+> ~ | señor, São Paulo
+Pack these things[:] a towel, a hat and sunscreen. # ; ?
+> ; | It was late; we went home.
+My sister [(]the doctor[)] lives in Lima. # {} <>
+She doesn[’]t like fish. # - ,
+> % | 50% of the class`,
+`
+What a beautiful day[!] # ? :
+Twenty[-]five students passed the exam. # _ ’
+> © | © 2026 Blue River Music
+Yes[,] I can help you. # : ?
+This is Tom[’]s car. # , -
+> . | The shop is closed.
+Is it raining[?] # . !
+[“]Where is my phone?[”] she asked. # () []
+> æ | encyclopædia (an old spelling)
+He worked there for ten years (1990[–]1999). # ’ :`,
+`
+I love tea[;] my brother prefers juice. # , ’
+> # | room #12
+There are three primary colors[:] red, blue and yellow. # ; ?
+> ´ | café, résumé
+Smith [&] Sons is a family company. # @ /
+> € | The coffee costs €3.
+Circle the correct word: he[/]she plays tennis. # . -
+> “” | “Thank you,” he said.
+My father works in a bank[.] # , ?
+> ß | Straße`,
+`
+The last words of the film are: “To be continued[…]” # , :
+> _ | my_file.pdf
+Do you speak Portuguese[?] # . ,
+My mother[-]in[-]law is Italian. # / ’
+> § | See § 12 of the law.
+Before dinner[,] wash your hands. # ; .
+> ! | Be careful!
+“She [[]the president[]] will speak at noon.” # {} <>
+The meeting is on Friday [(]not Thursday[)]. # {} <>
+> \` | à la carte`,
+`
+[“]See you tomorrow,[”] he said. # () {}
+> - | a five-minute break
+The class starts at nine[.] # ? ;
+How old are you[?] # ! .
+> ® | Brand®
+Only 10[%] of the students were late. # $ #
+> ^ | crêpe, fête
+The two ideas are good[;] however, the first is cheaper. # , ?
+Paris[,] the capital of France, is beautiful. # . :
+> * | Price* (*without tax)`,
+`
+In the US, we write the time like this: 8[:]30. # ; ’
+> … | Well… I don’t know.
+My cat [(]his name is Milo[)] sleeps all day. # “” <>
+> – | pages 10–15
+I have a dog[,] a cat and two birds. # . :
+> ¿ | ¿Cómo estás?
+These are the girls[’] bags. # , -
+> ™ | Brand™
+Stop[!] That’s dangerous! # ? ,
+> [] | “He [Tom] is late.”`,
+`
+They live in a small town[.] # , ?
+> ¢ | 50¢
+> ¨ | naïve, über
+The speed limit is 60 km[/]h. # - :
+> : | We need two things: time and money.
+Only one person knew the answer[—]my grandmother. # ; ’
+> ? | Can you help me?
+Write the hashtag [#]EnglishClass. # % &
+> <> | <title>
+> {} | {2, 4, 6}`,
+`
+The name of the file has a low line: my[_]photo.jpg # - /
+> ¶ | ¶ New paragraph
+> \\ | C:\\Users
+This is a two[-]bedroom apartment. # , /
+> & | salt & pepper
+My bag is old[;] yours is new. # , ?
+> ç | façade
+It[’]s five o’clock. # - ,
+> — | He opened the box—it was empty.
+> () | Call me (after six).`,
+`
+If you need help[,] call me. # . ;
+> @ | anna@example.com
+> ªº | 1ª, 2º
+Dinner is included.[*] ([*]Drinks are not included.) # & %
+> ¡ | ¡Hola!
+[“]I’ll be there at six,[”] she promised. # () []
+> ¯ | ā, ē, ō
+Thank you for your help[.] # ? :
+> $ | $15
+> œ | hors d’œuvre`].map(lines);
+// Several gaps in one sentence make one answer: the same mark twice, or a pair such as ( ).
+const mixedCard=line=>{
+  if(line[0]==='>'){
+    const [key,example]=line.slice(2).split(' | '),r=signOf(key);
+    return {key,big:key,example,check:v=>isName(v,r.names),answer:signName(r)};
+  }
+  const [text,wrong]=line.split(' # '),parts=parseGaps(text),m=parts.filter((_,i)=>i%2),key=[...new Set(m)].join(''),name=signOf(key).shown[0];
+  return {key,sentence:parts.map((x,i)=>i%2?'_':x).join(''),m,choices:[key,...wrong.split(' ')].map(k=>signOf(k).shown[0]).sort(),check:v=>v===name,answer:signName(signOf(key))};
+};
+// Explanation pages. rules: "title: main idea", "use → example", and "^ numbers of the sources".
+// tables: [title, column names, rows]. On the stress page, the stressed syllable is in capital letters.
+const ORDINALS='first second third fourth fifth sixth seventh eighth ninth tenth eleventh twelfth thirteenth fourteenth fifteenth sixteenth seventeenth eighteenth nineteenth twentieth twenty-first twenty-second twenty-third twenty-fourth twenty-fifth twenty-sixth twenty-seventh twenty-eighth twenty-ninth thirtieth thirty-first fortieth fiftieth sixtieth seventieth eightieth ninetieth hundredth thousandth millionth'.split(' ');
+const COUNT=[...Array.from({length:31},(_,i)=>i+1),40,50,60,70,80,90,100,1000,1e6];
+const short=n=>n.toLocaleString('en-US')+(n%100>10&&n%100<14?'th':['th','st','nd','rd'][n%10]||'th');
+const rows=s=>lines(s).map(l=>l.split(' | '));
+const GUIDES={
+'numbers-rules':{nav:'Rules for numbers',title:'Rules for numbers',intro:'How to say and write numbers, dates, years, prices and times. American English comes first; British differences are marked UK.',
+rules:[`
+Whole numbers: read from left to right, in groups
+American English → 365: three hundred sixty-five
+British English → 365: three hundred and sixty-five
+From 21 to 99, use a hyphen → twenty-one, ninety-nine
+No -s after a number → two hundred, three thousand, five million
+Use -s and “of” when there is no exact number → hundreds of people, millions of stars
+Write a comma every three digits → 2,500 and 1,000,000
+^ 1 2 4`,`
+Short ways to say hundreds: many people say hundreds, not thousands
+1,100 to 1,900 → eleven hundred, fifteen hundred, nineteen hundred
+Higher numbers, mostly American → 2,300: twenty-three hundred
+^ 1 2 4`,`
+Years: read two numbers of two digits
+Most years → 1776: seventeen seventy-six; 1995: nineteen ninety-five
+Years that end in 00 → 1900: nineteen hundred; but 2000: two thousand
+Years that end in 01 to 09 → 1904: nineteen oh four
+2001 to 2009 → 2007: two thousand seven (US), two thousand and seven (UK)
+From 2010 → 2026: twenty twenty-six
+^ 1 3 5 6`,`
+Decades and centuries: use a plural
+Decades → the 1980s: the nineteen eighties, or the eighties
+Short form → the ’80s, with an apostrophe before the number and not before the s
+Centuries → the 1600s: the sixteen hundreds, or the seventeenth century
+^ 4 5`,`
+Dates: say the day as an ordinal number
+American order: month, day, year → April 21, 2026
+Say it (US) → April twenty-first, twenty twenty-six
+British order: day, month, year → 21 April 2026 or 21st April 2026
+Say it (UK) → the twenty-first of April, twenty twenty-six
+Only numbers → 05/12/2025 is May 12 in the US and 5 December in the UK
+^ 3 5`,`
+Ordinal numbers: most of them end in -th
+The first three → first, second, third
+Only the last part changes → 21st: twenty-first; 32nd: thirty-second
+11, 12 and 13 always take -th → 11th, 12th, 13th
+Special spelling → fifth, eighth, ninth, twelfth
+-ty changes to -tieth → twenty, twentieth; forty, fortieth
+^ 1`,`
+Zero: one number has many names
+zero → general use, science, temperature
+oh → phone numbers, rooms and years: room 205 is “two oh five”
+nought (UK) → 0.5: nought point five
+Sports → nothing (US), nil (UK), love (tennis)
+^ 1 2 6`,`
+Phone numbers: say each digit separately
+The digit 0 → zero or oh
+Repeated digits (UK) → 455 933: four double five, nine double three
+Long numbers → stop for a moment after each group
+^ 6`,`
+Decimals: use a point, not a comma
+The dot → 3.2: three point two
+After the point, say each digit → 9.18: nine point one eight
+Below 1 → 0.5: zero point five (US), nought point five (UK)
+Portuguese and English are opposite → 1.500,75 in Brazil is 1,500.75 in English
+^ 1 6`,`
+Fractions: first a cardinal number, then an ordinal number
+One part → 1/3: one third, or a third
+More than one part: add -s → 2/3: two thirds; 3/8: three eighths
+Halves and quarters → 1/2: a half; 1/4: a quarter, or a fourth (US); 3/4: three quarters
+A whole number and a fraction → 2½: two and a half
+Large numbers → 15/33: fifteen over thirty-three
+^ 1 4 6`,`
+Basic math: say the sign between the numbers
+Add → 1 + 1 = 2: one plus one equals two
+Subtract → 1 − 1 = 0: one minus one equals zero
+Multiply → 2 × 3 = 6: two times three equals six
+Divide → 12 ÷ 2 = 6: twelve divided by two is equal to six
+Not equal → 2 + 2 ≠ 5: two plus two is not equal to five
+Powers → 3²: three squared; 2³: two cubed
+Below zero → −5: minus five, or negative five
+^ 6`,`
+Money and percentages: the sign comes first in prices and last in percentages
+Dollars → $1,250: one thousand two hundred fifty dollars
+Write the sign or the word, not both → $20 or 20 dollars, not $20 dollars
+Dollars and cents → $4.50: four dollars and fifty cents, or four fifty
+Percentages → 5%: five percent; also written “per cent” in the UK
+^ 4`,`
+Clock times: say the hour, then the minutes
+Simple way → 10:30: ten thirty; 8:05: eight oh five
+15 minutes after → 10:15: a quarter after ten (US), a quarter past ten (UK)
+30 minutes after → 10:30: half past ten
+15 minutes before → 9:45: a quarter to ten
+12:00 → noon in the day, midnight at night
+Write → 10:30 (US), 10:30 or 10.30 (UK)
+^ 4 7`],
+watch:['forty has no u, but four and fourteen have it.','thirteen and thirty: the stress is different. Say thirTEEN and THIRty.','a hundred and one hundred are both correct. “One” is stronger.','A billion is a thousand million: 1,000,000,000.'],
+tables:[...[[0,10],[10,20],[20,30],[30,40]].map(([a,b])=>[a===30?'31 and higher':`${a+1} to ${b}`,['Number','Cardinal','Short','Ordinal'],COUNT.slice(a,b).map((n,i)=>[n.toLocaleString('en-US'),n===1e6?'one million':words(n),short(n),(n>99?'one ':'')+ORDINALS[a+i]])]),
+['Math signs',['Sign','Name','How to say it'],rows(`
++ | plus sign | plus
+− | minus sign | minus
+± | plus-minus sign | plus or minus
+× | multiplication sign | times, multiplied by
+⋅ | dot operator | times
+÷ | division sign, obelus | divided by, over
+: | ratio sign | to: 3:1 is “three to one”
+= | equals sign | equals, is equal to
+≠ | not equal sign | is not equal to
+≈ | approximately equal sign | is approximately equal to
+< | less-than sign | is less than
+> | greater-than sign | is greater than
+≤ | less-than-or-equal sign | is less than or equal to
+≥ | greater-than-or-equal sign | is greater than or equal to
+° | degree symbol | degrees
+ǀ | pipe, vertical bar | pipe`)]],
+sources:[['English numerals, Wikipedia','https://en.wikipedia.org/wiki/English_numerals'],['Numbers in English, Linguapress','https://linguapress.com/grammar/numbers.htm'],['Dates in English, Linguapress','https://linguapress.com/grammar/dates.htm'],['Writing Numbers, GrammarBook.com','https://www.grammarbook.com/numbers/numbers.asp'],['How to Write Dates, Grammarly','https://www.grammarly.com/blog/writing-tips/how-to-write-dates/'],['How to say numbers (2), Liz Walter, Cambridge Dictionary blog','https://dictionaryblog.cambridge.org/2016/09/14/three-and-three-quarters-how-to-say-numbers-2'],['British versus American Style, The Punctuation Guide','https://www.thepunctuationguide.com/british-versus-american-style.html']]},
+'punctuation-rules':{nav:'Rules and names of the marks',title:'Rules for punctuation marks',intro:'When to use each mark. The tables at the end give the name of every mark and sign.',
+rules:[`
+Period .: ends a sentence that is not a question
+End of a sentence → My brother works in a bank.
+Short forms (US) → Mr. Silva, Dr. Costa, 9 a.m.
+Short forms (UK) → Mr Silva, Dr Costa
+^ 1 2 3`,`
+Comma ,: separates parts of a sentence
+Items in a list → red, white and blue
+After a first part → When it rains, we stay at home.
+Extra information → Paris, the capital of France, is beautiful.
+Before and, but, so between two sentences → I called, but she was out.
+^ 1`,`
+Question mark ? and exclamation mark !: show how to read the sentence
+Direct questions → Where do you live?
+No question mark in reported questions → He asked where I live.
+Strong feeling or danger → Look out!
+^ 1`,`
+Colon :: tells the reader that something comes next
+A list → You need two things: a pen and a notebook.
+An explanation → I know the answer: it is seven.
+Clock times (US) → 8:30
+^ 1 2`,`
+Semicolon ;: joins two complete sentences with related ideas
+Without and, but, so → I love tea; my brother prefers juice.
+Before however, therefore → It is small; however, it is comfortable.
+Lists that already have commas → Rome, Italy; Lima, Peru; and Paris, France
+^ 1 4`,`
+Apostrophe ’: shows missing letters or possession
+Missing letters → I am: I’m; do not: don’t
+One owner: ’s → Tom’s car, the girl’s bag
+Owners that end in -s → the girls’ bags
+Not for plurals → two cars, not two car’s
+^ 1`,`
+Quotation marks “ ”: show the exact words of a person
+American English → “Hello,” she said.
+A quotation inside a quotation (US) → “She said ‘hello’ to me.”
+British English often does the opposite → ‘She said “hello” to me.’
+Period and comma at the end (US) → inside: She called it “art.”
+Period and comma at the end (UK) → often outside: She called it ‘art’.
+^ 1 2 3`,`
+Hyphen -: joins words and makes one idea
+Two words before a noun → a well-known song, a two-bedroom apartment
+Numbers from 21 to 99 → twenty-five
+Family words → mother-in-law
+^ 1`,`
+Dashes – and —: are longer than a hyphen
+En dash – for a range → pages 10–15, 1990–1999
+Not after “from” → from 1990 to 1999
+Em dash — for a break → He opened the box—it was empty.
+^ 1 5`,`
+Parentheses ( ) and brackets [ ]: add information
+( ) extra information from the writer → Leo (my cat) is old.
+[ ] a word added to a quotation → “He [Tom] is late.”
+Names → brackets means ( ) in the UK and [ ] in the US
+^ 1`,`
+Ellipsis … and slash /: two short signs with different jobs
+… words are missing, or the idea is not finished → Well… I don’t know.
+/ a choice → and/or, he/she
+/ per → 60 km/h
+^ 1`],
+watch:['It’s means it is. Its shows possession: The dog ate its food.','Do not write a space before . , ? ! : or ;','A comma cannot join two complete sentences. Use a period, a semicolon, or a comma with and, but, so.','A hyphen (-) joins. A dash (– or —) separates or shows a range.'],
+tables:[...SIGNS.map(t=>[t.title,['Sign','Name','Use'],t.rows.map(r=>[r.sign,signName(r),r.use.replace(' → ',': ')])]),
+['How often are they used?',['Mark','Times in 1,000 words'],rows(`
+period . | 65.3
+comma , | 61.6
+quotation marks “ ” | 26.7
+apostrophe ’ (and single quote) | 24.3
+hyphen - | 15.3
+question mark ? | 5.6
+colon : | 3.4
+exclamation mark ! | 3.3
+semicolon ; | 3.2`)]],
+sources:[['English punctuation, Wikipedia. It has the frequency table of Vivian Cook (2013), “Standard punctuation and the punctuation of the street”','https://en.wikipedia.org/wiki/English_punctuation'],['British versus American Style, The Punctuation Guide','https://www.thepunctuationguide.com/british-versus-american-style.html'],['British vs. American English, University of Nevada, Reno','https://www.unr.edu/writing-speaking-center/writing-speaking-resources/british-american-english'],['Semicolon, The Punctuation Guide','https://www.thepunctuationguide.com/semicolon.html'],['En dash, The Punctuation Guide','https://www.thepunctuationguide.com/en-dash.html'],['Letter and punctuation frequency, Michael Dickens (order of the less common signs)','https://mdickens.me/typing/letter_frequency.html']]},
+'syllables-rules':{nav:'Rules for syllables',title:'Rules for syllables',intro:'A syllable is a part of a word with one vowel sound. Dots, slashes or hyphens separate syllables: syl.la.ble.',
+steps:['Say the word and count the vowel sounds, not the vowel letters. Each vowel sound is one syllable: late has one, di-plo-ma has three.','Find prefixes and suffixes: un-kind-est.','Look at the consonants between two vowels. One consonant often starts the next syllable: di-plo-ma. Two consonants usually divide: din-ner.','Keep together the letters that make one sound: ch, sh, th, ck, and vowel teams such as eau.','Check the word in a dictionary.'],
+rules:[`
+Parts of a syllable: onset + nucleus + coda
+Nucleus: the vowel sound. It is always necessary → I, eye
+Onset: up to three consonant sounds before the vowel → tea, stand, street
+Coda: consonant sounds after the vowel → it, stand
+Nucleus and coda together make the rhyme → cat and hat have the same rhyme
+^ 1`,`
+Closed syllable: it ends in a consonant sound
+The vowel is usually short → nap-kin, bas-ket
+^ 1 2`,`
+Open syllable: it ends in a vowel sound
+The vowel is usually long → la-zy, be-low
+^ 1 2`,`
+Silent final e: the e has no sound, and the vowel before it is usually long
+One consonant between the vowel and the e → late, late-ly
+The e is not a syllable → base-ment
+^ 1 2`,`
+Vowel teams: two or more vowel letters with one sound
+Keep them in one syllable → beau-ty, rain-fall
+Two sounds: divide → cre-a-tion
+^ 1 2`,`
+Double consonants: divide between two consonants
+Between two vowels → din-ner, nap-kin
+Keep ch, sh, th, wh and ck together → tick-le, ath-lete
+Keep blends together when they start a syllable → a-pron, se-cret
+^ 1 2`,`
+The ending -ed: it is a syllable only after a t or d sound
+After t or d → com-mit-ted, need-ed
+After other sounds → con-fessed, played
+^ 1 2`,`
+Vowels with r: ar, er, ir, or, ur
+Keep the vowel and the r together → gar-den, sur-name
+^ 1 2`,`
+Consonant + le: it makes a final syllable
+The consonant goes with -le → ta-ble, bot-tle
+The e is silent → you hear /əl/
+^ 1 2`,`
+Prefixes and suffixes: they are often separate syllables
+Prefix → un-kind, re-pay
+Suffix → care-less, fit-ness
+Some endings change the division → in-vent, in-ven-tor
+^ 1 2`,`
+The weak vowel (schwa): a short, weak sound, /ə/
+Vowels without stress → a-bout, kit-ten
+Any vowel letter can have this sound → a-bout, tak-en, com-plete
+^ 1 2`,`
+Maximal onset: in speech, consonants prefer to start a syllable
+One consonant between vowels goes to the right → di.plo.ma, not dip.lo.ma
+The group must be possible at the start of an English word → ex.tra: /str/ is possible in “street”
+^ 1`,`
+Syllables without a vowel sound: n, m, l or r can be the nucleus
+n → pris-on, but-ton
+m → bot-tom, rhyth-m in speech
+l → bot-tle, pis-tol
+^ 1`],
+watch:['Spoken and written divisions can be different. In speech, happy is /ˈhæ.pi/. In writing, it is hap-py.','Two letters are not always two sounds: the pp in happy is one /p/.','Dictionaries do not always agree. In the exercises, more than one answer can be correct.'],
+tables:[['Sonority: how open and strong a sound is',['Level','Sounds','Can be a nucleus?'],rows(`
+7 | vowels: /æ/, /i/, /oʊ/ | yes, always
+6 | semi-vowels: /j/, /w/ | no
+5 | liquids: /l/, /r/ | yes: bottle
+4 | nasals: /m/, /n/, /ŋ/ | yes: button
+3 | fricatives: /f/, /s/, /z/ | no
+2 | affricates: /tʃ/, /dʒ/ | no
+1 | stops: /p/, /t/, /k/ | no`)],
+['Weight of a syllable (in morae, µ)',['Part','Weight'],rows(`
+onset | 0 µ
+short vowel | 1 µ
+long vowel or diphthong | 2 µ
+coda | 1 µ`)],
+['Light and heavy syllables',['Type','Total','Example'],rows(`
+light | 1 µ | the a in a-bout
+heavy | 2 µ | cat, say
+super-heavy | 3 µ | paid, seat`)]],
+sources:[['Phonetics & Phonology, Teacher Tebaldi, based on Nimer Abusalim’s course','https://www.youtube.com/playlist?list=PLINYK44rUHkOY7HYV-j3kbPxCeyU6Nqf3'],['Syllable Worksheets, Pennington Publishing','https://blog.penningtonpublishing.com/wp-content/uploads/2016/07/Syllable-Worksheets-2.pdf']]},
+'syllables-stress':{nav:'How to find the stress',title:'How to find the stressed syllable',intro:'In a word with two or more syllables, one syllable is stronger. Here it is in capital letters: TA-ble, ho-TEL. These rules help with most words, but they all have exceptions.',
+steps:['Divide the word and count the syllables: in-for-ma-tion, 4.','Look at the end of the word first. Does it have a strong ending, such as -tion, -ic, -ity or -ee? The ending gives you the answer: in-for-MA-tion.','No strong ending? Look for two words in one. In a noun, the first word is stronger: AIR-port.','No? Look for a prefix. In verbs, the stress is usually after the prefix: re-LAX, ex-PORT.','No? Look at the type of word. Nouns and adjectives with two syllables: usually the first, TA-ble. Verbs with two syllables: often the second, be-GIN.','Say the word in two ways and listen: TA-ble or ta-BLE? Then check a dictionary. The mark ˈ comes before the stressed syllable: /ˈteɪ.bəl/, /hoʊˈtel/.'],
+rules:[`
+What stress sounds like: the stressed syllable is easier to hear
+Longer → you hold the vowel: ba-NAAA-na
+Louder and higher → your voice is stronger and goes up
+Clear vowel → the other vowels often become weak, /ə/: ba-NA-na is /bəˈnænə/
+^ 3 6 8`,`
+Nouns and adjectives with two syllables: usually the first syllable
+Nouns → TA-ble, WIN-dow, PEN-cil
+Adjectives → HAP-py, YEL-low, QUI-et
+Exceptions → ho-TEL, ma-CHINE, gui-TAR, a-SLEEP, u-NIQUE
+^ 3 6 7`,`
+Verbs with two syllables: often the second syllable
+Verbs → re-LAX, be-GIN, en-JOY, de-NY
+Prepositions too → be-NEATH, a-ROUND, with-IN
+Verbs in -er, -en and some others: the first → LIS-ten, O-pen, AN-swer, VIS-it, FOL-low
+^ 3 5 6 7`,`
+One spelling, two stresses: the noun has it first, the verb second
+record → a RE-cord, to re-CORD
+present → a PRE-sent, to pre-SENT
+export → an EX-port, to ex-PORT
+contract → a CON-tract, to con-TRACT
+No change → AN-swer, re-PLY and PROM-ise are the same for both
+^ 1 3 7 10`,`
+Stress just before the ending: -tion, -sion, -cian, -ic, -ical, -ity, -ial, -ious, -ify
+-tion, -sion, -cian → at-TEN-tion, per-MIS-sion, mu-SI-cian
+-ic, -ical → ath-LET-ic, e-co-NOM-ic, PHYS-i-cal
+-ity → hu-MAN-i-ty, e-lec-TRIC-i-ty
+-ial, -ious → in-DUS-tri-al, de-LI-cious
+Exceptions → POL-i-tics, RHET-o-ric, TEL-e-vi-sion
+^ 2 4 5 7`,`
+Stress on the third syllable from the end: -gy, -phy, -cy, -ty
+-gy → bi-OL-o-gy, AL-ler-gy
+-phy → pho-TOG-ra-phy, bi-OG-ra-phy
+-cy → de-MOC-ra-cy
+-ty → op-por-TU-ni-ty
+Verbs in -ate → ES-ti-mate, IN-di-cate, co-OR-di-nate
+^ 2 4 6`,`
+Stress on the ending: -ee, -eer, -ese, -ette, -ique, -oon
+-ee, -eer → ref-er-EE, en-gi-NEER
+-ese, -ette → Jap-a-NESE, cas-SETTE
+-ique, -oon → tech-NIQUE, bal-LOON
+Exceptions → COF-fee, com-MIT-tee
+^ 2 7`,`
+Endings that change nothing: -ly, -er, -ing, -ed, -ment, -ist, -ism
+Keep the stress of the base word → PER-fect, PER-fect-ly
+-er, -ing → TRAV-el, TRAV-el-er, TRAV-el-ing
+-ment → de-VEL-op, de-VEL-op-ment
+^ 5`,`
+Two words in one: nouns first, the others second
+Nouns → AIR-port, BOOK-store, com-PU-ter lab
+Adjectives → old-FASH-ioned, long-LAST-ing
+Verbs → un-der-STAND, o-ver-EAT
+Places and directions → out-SIDE, up-STAIRS
+^ 1 6`,`
+Phrasal verbs: the second word is stronger
+Verb → get UP, look UP, take OUT
+Noun made from the verb: the first → PRINT-out, DROP-out, TAKE-out
+^ 1`,`
+Numbers and -self words: listen to the end
+-teen: the end → thir-TEEN, eigh-TEEN
+-ty: the start → THIR-ty, EIGH-ty
+-self, -selves → my-SELF, them-SELVES
+^ 1 11`],
+watch:['Stress moves in word families: PHO-to-graph, pho-TOG-ra-phy, pho-to-GRAPH-ic.','Long words can have a second, weaker stress. Dictionaries show it with ˌ : in-for-MA-tion is /ˌɪn.fɚˈmeɪ.ʃən/.','A teen number before a noun often moves the stress to the start: THIR-teen DOL-lars.','No idea? Try the first syllable. In a study of English conversation, about 90% of the main words started with a strong syllable (source 9).'],
+tables:[],
+sources:[['Using Parts of Speech to Predict Stress, University of Michigan (from Linda Grant, Well Said, 2nd ed.)','https://www.lrc.lsa.umich.edu/eli-538/pg-010.html'],['Using Suffixes to Predict Stress, University of Michigan (from Linda Grant, Well Said, 2nd ed.)','https://www.lrc.lsa.umich.edu/eli-538/pg-014.html'],['The Rules of Word Stress, Part 1, Alice Bryant, VOA Learning English (2019)','https://learningenglish.voanews.com/a/the-rules-of-word-stress-part-1/4767400.html'],['The Rules of Word Stress, Part 2, Alice Bryant, VOA Learning English (2019)','https://learningenglish.voanews.com/a/the-rules-of-word-stress-part-2/4777534.html'],['Word stress in English: the main rules, Linguapress','https://linguapress.com/grammar/word-stress.htm'],['Stress Placement in English, Craig Shrives, Grammar Monster','https://www.grammar-monster.com/lessons/stress-placement-in-English.htm'],['What Are the Rules for Word Stress in English?, Espresso English','https://www.espressoenglish.net/what-are-the-rules-for-word-stress-in-english/'],['Stress and vowel reduction in English, Wikipedia','https://en.wikipedia.org/wiki/Stress_and_vowel_reduction_in_English'],['The predominance of strong initial syllables in the English vocabulary, Anne Cutler and David Carter, Computer Speech and Language (1987)','https://www.mpi.nl/node/50041'],['Initial-stress-derived noun, Wikipedia','https://en.wikipedia.org/wiki/Initial-stress-derived_noun'],['Teens versus Tens, Pronuncian (podcast 69)','https://pronuncian.com/podcasts/episode69']]}};
+for(const g of Object.values(GUIDES))g.rules=g.rules.map(lines);
 // --- end logic
 
 const NAMES={'.':'full stop',',':'comma','?':'question mark','!':'exclamation mark',':':'colon',';':'semicolon','’':'apostrophe','“':'quotation mark'};
@@ -657,14 +1181,19 @@ const FABLES=[
 
 // Each preposition topic has four sub-pages; the rules page keeps the topic's own address.
 const PARTS={rules:'How to use them',quiz:'Multiple choice',text:'Complete the text',drill:'Quick drill'};
+const guidesOf=g=>Object.fromEntries(Object.entries(GUIDES).filter(([k])=>k.startsWith(g)).map(([k,guide])=>[k,{...guide,guide}]));
 const PAGES={
+ ...guidesOf('numbers'),
  'numbers-1':{nav:'0 to 99',title:'Write the numbers: 0 to 99',range:[0,99],set:[0,4,11,13,15,20,38,50,72,99]},
  'numbers-2':{nav:'100 to 999',title:'Write the numbers: 100 to 999',range:[100,999],set:[100,105,118,240,312,467,590,701,856,999]},
  'numbers-3':{nav:'1,000 to 2,999',title:'Write the numbers: 1,000 to 2,999',range:[1000,2999],set:[1000,1001,1015,1250,1492,1776,2000,2008,2340,2999]},
+ ...guidesOf('punctuation'),
  'punctuation-1':{nav:'1. Name the marks',title:'What is this mark called?'},
  'punctuation-2':{nav:'2. The missing mark',title:'Which mark is missing?'},
  'punctuation-3':{nav:'3. Complete the fable',title:'Complete the fable'},
+ ...Object.fromEntries(MIXED.map((mixed,i)=>['punctuation-'+(i+4),{nav:`${i+4}. Mixed practice ${i+1}`,title:`Punctuation marks: mixed practice ${i+1}`,mixed}])),
  listening:{nav:'Listening',title:'Listen and write'},
+ ...guidesOf('syllables'),
  ...Object.fromEntries(SHEETS.map((s,i)=>['syllables-'+(i+1),{nav:`${i+1}. ${s.title}`,title:'Syllables: '+s.title.toLowerCase(),sheet:s}])),
  ...Object.fromEntries(TOPICS.flatMap((t,i)=>Object.keys(PARTS).map(k=>[`prepositions-${i+1}${k==='rules'?'':'-'+k}`,{nav:t.nav,title:t.title,topic:t,part:k}])))};
 const GROUPS={numbers:'Numbers',punctuation:'Punctuation marks',listening:'Listening',syllables:'Syllables',prepositions:'Prepositions'};
@@ -704,6 +1233,8 @@ const build=()=>{
     const set=store[id+'-set']||p.set;
     return {[id]:set.map(n=>({top:`<div class="big">${fmt(n)}</div>`,label:`${fmt(n)} in words`,check:v=>isWords(v,n),answer:words(n)}))};
   }
+  if(p.guide)return {};
+  if(p.mixed)return {[id]:p.mixed.map(l=>{const c=mixedCard(l);return c.big?{...c,top:`<div class="big">${esc(c.big)}</div><small>${esc(c.example)}</small>`,label:'Name of this mark'}:{...c,sentence:esc(c.sentence)}})};
   if(p.sheet)return {[id]:p.sheet.words.map((alts,i)=>{const word=alts[0].p.join('');return {top:`<strong class="word">${i+1}. ${word}</strong>`,label:`Divide ${word}`,alts,word,answer:showSyllables(alts)}})};
   if(p.topic){const k=p.part,make={quiz:quizCard,drill:drillCard}[k];return make?{[setKey(k)]:p.topic[k][setOf(k)].map(l=>make(l,p.topic))}:{}}
   if(id==='listening')return {...Object.fromEntries(Object.entries(WORDS).map(([g,l])=>[g,l.map(([w,type],i)=>({
@@ -720,12 +1251,12 @@ const stressRow=a=>{
 const card=(g,i)=>{
   const e=groups[g][i],a=answers(g)[i]||{},done=a.s==='ok'||a.s==='shown',key=`${g}-${i}`;
   let k=0;
-  const top=e.sentence?`<p class="sent">${e.sentence.replace(/_/g,()=>done?`<mark>${e.m[k++]}</mark>`:'<span class="gap"></span>')}</p>`:e.top;
+  const top=e.sentence?`<p class="sent">${e.sentence.replace(/_/g,()=>done?`<mark>${esc(e.m[k++])}</mark>`:'<span class="gap"></span>')}</p>`:e.top;
   const field=e.open
     ?`<textarea id="${key}" aria-label="${e.label}" placeholder="Explain it in English or Portuguese" ${done?'disabled':''}>${esc(a.v||'')}</textarea>${done?'':'<button>Check</button>'}`
     :e.choices
     ?e.choices.map(c=>`<button type="button" class="alt" data-pick="${c}" ${done?'disabled':''}>${c}</button>`).join('')
-    :`<input id="${key}" aria-label="${e.label}" placeholder="${id==='listening'?'Write what you hear':id==='punctuation-1'?'Write its name':'Write it in words'}" value="${esc(a.v||e.word||'')}" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" ${done?'disabled':''}>${done?'':'<button>Check</button>'}`;
+    :`<input id="${key}" aria-label="${e.label}" placeholder="${id==='listening'?'Write what you hear':groupOf(id)==='punctuation'?'Write its name':'Write it in words'}" value="${esc(a.v||e.word||'')}" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" ${done?'disabled':''}>${done?'':'<button>Check</button>'}`;
   const why=e.note?` ${e.note}`:'';
   const fb=e.open?({ok:'Correct. ',no:'Incorrect. ',}[a.s]||'')+esc(a.f||'')
     :{ok:`Correct: ${e.answer}${why&&'.'+why}`,no:'Incorrect. '+esc(a.f||'Try again.'),shown:`Answer: ${e.answer}${why&&'.'+why}`}[a.s]||'';
@@ -763,17 +1294,28 @@ const rulesOf=t=>{
 }).join('')}</div><section class="card watch"><h3>Be careful</h3><ul>${t.watch.map(w=>`<li>${bold(w)}</li>`).join('')}</ul></section>`;
 };
 
+// Words divided with hyphens stay on one line.
+const nb=s=>esc(s).replace(/(?:\w*-)+\w+/g,'<span class="nb">$&</span>');
+const guidePage=g=>`<div class="guide"><p>${g.intro}</p>${g.steps?`<section class="card"><h3 style="margin:0">Step by step</h3><ol>${g.steps.map(s=>`<li>${nb(s)}</li>`).join('')}</ol></section>`:''}
+  <div class="grid rules">${g.rules.map(([head,...uses])=>{
+    const at=head.lastIndexOf(': '),src=uses.at(-1).slice(2).split(' ');
+    return `<section class="card"><h3>${nb(head.slice(0,at))}</h3><p>${nb(head[at+2].toUpperCase()+head.slice(at+3))}.</p><dl>${uses.slice(0,-1).map(u=>{const [use,ex]=u.split(' → ');return `<div><dt>${nb(use)}</dt><dd>${nb(ex)}</dd></div>`}).join('')}</dl><small>Sources: ${src.map(n=>`<a href="${g.sources[n-1][1]}">${n}</a>`).join(', ')}</small></section>`;
+  }).join('')}</div>
+  <section class="card watch"><h3>Be careful</h3><ul>${g.watch.map(w=>`<li>${nb(w)}</li>`).join('')}</ul></section>
+  ${g.tables.length?`<h2>Tables</h2><div class="tables">${g.tables.map(([title,cols,rows])=>`<section><table class="${cols[0]==='Sign'?'sign':''}"><caption>${title}</caption><thead><tr>${cols.map(c=>`<th scope="col">${c}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr>${r.map(c=>`<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></section>`).join('')}</div>`:''}
+  <h2>Sources</h2><ol>${g.sources.map(([name,url])=>`<li><a href="${url}">${name}</a></li>`).join('')}</ol></div>`;
+
 const render=()=>{
   const hash=location.hash.slice(1);
-  id=IDS.includes(hash)?hash:hash==='punctuation'?'punctuation-1':IDS[0];
+  id=IDS.includes(hash)?hash:hash==='punctuation'?'punctuation-1':'numbers-1';
   groups=build();
-  const p=PAGES[id],menu=g=>IDS.filter(k=>groupOf(k)===g&&(PAGES[k].part||'rules')==='rules'),mine=menu(groupOf(id)),all=IDS.filter(k=>groupOf(k)===groupOf(id)),next=all[all.indexOf(id)+1];
+  const p=PAGES[id],menu=g=>IDS.filter(k=>groupOf(k)===g&&(PAGES[k].part||'rules')==='rules'),mine=menu(groupOf(id)),count=mine.filter(k=>!PAGES[k].guide),all=IDS.filter(k=>groupOf(k)===groupOf(id)),next=all[all.indexOf(id)+1];
   const link=k=>`<a href="#${k}" ${k===topicOf(id)?'aria-current="page"':''}>${PAGES[k].nav}</a>`;
   $('#nav').innerHTML=Object.entries(GROUPS).map(([g,name])=>{
     const l=menu(g);
     return l.length===1?link(l[0]):`<details name="menu"><summary class="${g===groupOf(id)?'on':''}">${name}</summary><div>${l.map(link).join('')}</div></details>`;
   }).join('');
-  $('#main').innerHTML=(next||mine.length>1?`<small>${GROUPS[groupOf(id)]}, ${p.topic?'topic':'page'} ${mine.indexOf(topicOf(id))+1} of ${mine.length}</small>`:'')+`<h1>${p.title}</h1>`+(id==='punctuation-1'
+  $('#main').innerHTML=(!p.guide&&(next||mine.length>1)?`<small>${GROUPS[groupOf(id)]}, ${p.topic?'topic':'page'} ${count.indexOf(topicOf(id))+1} of ${count.length}</small>`:'')+`<h1>${p.title}</h1>`+(!p.guide&&GUIDES[groupOf(id)+'-rules']?`<p><a href="#${groupOf(id)}-rules">Read the rules first</a></p>`:'')+(id==='punctuation-1'
     ?`<p>Write the name in English.</p>${list('marks','Start again')}`
     :id==='punctuation-2'
     ?`<p>Choose the name of the missing mark.</p>${list('sentences','Start again')}`
@@ -788,6 +1330,10 @@ const render=()=>{
       quiz:()=>`<p>Choose the correct preposition. There are three exercises with ten questions each.</p>${sets('quiz',NUMBERED)}${list(setKey('quiz'),'Start again')}`,
       text:()=>`<p>There are three texts. Choose the correct preposition for each gap, then check the text.</p>${sets('text',p.topic.texts.map(x=>x[0]))}<div id="fable">${fable()}</div>`,
       drill:()=>`<p>There are three short drills. Answer as fast as you can.</p>${sets('drill',NUMBERED)}${list(setKey('drill'),'Start again')}`}[p.part]()}`
+    :p.guide
+    ?guidePage(p.guide)
+    :p.mixed
+    ?`<p>Write the name of the mark, or choose the name of the missing mark. Common marks appear more often.</p>${list(id,'Start again')}`
     :p.sheet
     ?`<p>${p.sheet.rule}</p><p>Write / between the syllables. A dot or a space also works. Then choose the stressed syllable and press Check.</p>${list(id,'Start again')}`
     :id==='listening'
