@@ -2,7 +2,7 @@
 import assert from 'node:assert';
 import {readFileSync,existsSync} from 'node:fs';
 const src=readFileSync(new URL('index.html',import.meta.url),'utf8').match(/\/\/ --- logic[^\n]*\n([\s\S]*?)\/\/ --- end logic/)[1];
-const {words,isWords,isName,CLIPS,STORY,hasIdeas,isCopy,SHEETS,judgeSyllables}=new Function(src+'return {words,isWords,isName,CLIPS,STORY,hasIdeas,isCopy,SHEETS,judgeSyllables}')();
+const {words,isWords,isName,CLIPS,STORY,hasIdeas,isCopy,SHEETS,judgeSyllables,TOPICS,NONE,parseGaps,prepName,isPrep,quizCard,drillCard}=new Function(src+'return {words,isWords,isName,CLIPS,STORY,hasIdeas,isCopy,SHEETS,judgeSyllables,TOPICS,NONE,parseGaps,prepName,isPrep,quizCard,drillCard}')();
 assert.equal(words(0),'zero');
 assert.equal(words(40),'forty');
 assert.equal(words(1005),'one thousand and five');
@@ -28,4 +28,25 @@ const at=(s,n)=>SHEETS[s].words[n-1],wrong=(s,n,v,k)=>assert(judgeSyllables(v,k,
 assert.equal(at(2,6)[0].p.join('/'),'ath/lete');assert.equal(at(2,28)[0].p.join('/'),'com/pete');
 assert.equal(at(5,24)[0].p.join('/'),'stir/ring');assert.equal(at(5,28)[0].p.join('/'),'purr/ing');
 wrong(2,3,'statement',0);wrong(4,2,'ar/tis/tic',0);wrong(4,26,'im/mor/tal',2);wrong(8,4,'mu/scle',0);
+assert.equal(TOPICS.length,5);
+const seen=new Set;
+for(const t of TOPICS){
+  assert.deepEqual([t.quiz.length,t.texts.length,t.drill.length],[3,3,3]);
+  for(const r of t.rules)assert(/^[a-z /]+: ./.test(r[0])&&r.length>2&&r.slice(1).every(u=>u.split(' → ').length===2),r[0]);
+  for(const [kind,make] of [['quiz',quizCard],['drill',drillCard]])for(const set of t[kind]){
+    assert.equal(set.length,kind==='quiz'?10:t===TOPICS[4]?10:12,t.nav+kind);
+    for(const l of set){
+      const c=make(l,t),right=c.choices.filter(c.check);
+      assert(parseGaps(l).length===3&&right.length===c.ans.split('|').length&&right.length<c.choices.length&&c.sentence.split('_').length===2,l);
+      assert(kind==='drill'||c.note?.endsWith('.')||c.note?.endsWith('...'),l);
+      assert(!seen.has(t.nav+c.sentence),l);seen.add(t.nav+c.sentence);
+    }
+    // every preposition of the topic is practised in every multiple-choice set
+    if(kind==='quiz')for(const x of t.choices)assert(set.some(l=>make(l,t).check(x)),t.nav+x);
+  }
+  for(const [title,text] of t.texts){
+    const gaps=parseGaps(text).filter((_,i)=>i%2);
+    assert.equal(gaps.length,10,title);assert(gaps.every(g=>t.choices.includes(prepName(g))),title);
+  }
+}
 console.log('ok');

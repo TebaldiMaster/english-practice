@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>English numbers and marks</title>
-<meta name="claude:search" content="English practice exercises for learners. Students write numbers from 0 to 2,999 in words, name punctuation marks, fill in the missing marks in an Aesop fable, divide words into syllables and find the stress, and listen to common words and a fable in an American or British accent, write the words, and explain each sentence in English or Portuguese. Each answer is marked correct or incorrect. Bright yellow page with large numerals; an ESL worksheet or quiz.">
+<meta name="claude:search" content="English practice exercises for learners. Students write numbers from 0 to 2,999 in words, name punctuation marks, fill in the missing marks in an Aesop fable, divide words into syllables and find the stress, practise prepositions of time, place and movement, and listen to common words and a fable in an American or British accent, write the words, and explain each sentence in English or Portuguese. Each answer is marked correct or incorrect. Bright yellow page with large numerals; an ESL worksheet or quiz.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;600;800&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#ffd426,#1c1905);--ink:light-dark(#1c1a10,#fff3c0);--card:light-dark(#fff,#2d290f);--line:light-dark(#1c1a10,#8c7f3c);--hot:light-dark(#c4123f,#ff8fa6);--ok:light-dark(#0b6b3a,#7fe0a5);--btn:light-dark(#1c1a10,#ffd426);--btnink:light-dark(#fff,#1c1905)}
@@ -43,6 +43,13 @@ button.alt{background:none;color:inherit;border-color:var(--line)}
 button[aria-pressed=true]{background:var(--btn);color:var(--btnink);border-color:var(--btn)}
 button:disabled,input:disabled,textarea:disabled{cursor:default;opacity:.75}
 :focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.rules{margin:16px 0;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr))}
+.rules h3,.watch h3{margin:0;font-size:24px;line-height:1.2}
+.rules dl{margin:0;display:grid;gap:10px}
+.rules dt{font-weight:600}
+.rules dd{margin:0}
+.rules dd::before{content:'→ ';color:var(--hot);font-weight:800}
+.watch ul{margin:0;padding-left:1.2em}
 .word{font-size:28px;line-height:1.2}
 .stress{align-items:center;margin:0}
 .stress:empty{display:none}
@@ -145,6 +152,466 @@ const judgeSyllables=(v,k,alts)=>{
   return same.some(a=>a.k===+k)?'':'The division is right. Check the stress.';
 };
 const showSyllables=alts=>alts.map(a=>`${a.p.join('/')} (stress: ${a.p[a.k]})`).join('. Also correct: ');
+// Prepositions. In every sentence the answer is in [ ]; "|" separates two correct answers.
+// rules: "preposition: main idea" then "use → examples". quiz: "sentence # explanation". drill: "phrase", with "# choices" when they differ.
+const NONE='no preposition',TOWARDS='towards / toward';
+const lines=s=>s.trim().split('\n').map(x=>x.trim());
+const TOPICS=[
+{nav:'1. Time: at, in, on',title:'Prepositions of time: at, in, on',choices:['at','in','on',NONE],rules:[`
+at: an exact point in time
+Clock times → at 3 o’clock, at 10:30 am
+Moments of the day → at noon, at midnight, at lunchtime, at bedtime
+Night → at night
+Holiday periods → at Christmas, at Easter
+The weekend → at the weekend (UK), on the weekend (US)`,`
+in: a longer period
+Parts of the day → in the morning, in the afternoon, in the evening
+Months → in May, in October
+Seasons → in summer, in winter
+Years and decades → in 1998, in the 1990s
+Centuries → in the 21st century`,`
+on: a day or a date
+Days → on Monday, on Saturday
+Day + part of the day → on Friday evening, on Sunday morning
+Dates → on March 6, on December 25, 2026
+Special days → on my birthday, on Christmas Day, on New Year’s Eve`,`
+no preposition: before last, next, every and this
+last → last week, last year
+next → next Tuesday, next month
+every → every Sunday, every day
+this → this week, this morning`],
+watch:['in the morning, but on Monday morning. The day decides.','in the afternoon and in the evening, but at night.','at Christmas is the whole holiday. on Christmas Day is one day.','next Friday, not “on next Friday”.'],
+quiz:[`
+My English class starts [at] 9:30 am. # Use “at” for clock times.
+We usually go to the beach [in] summer. # Use “in” for seasons.
+Her birthday is [on] October 14. # Use “on” for dates.
+I always drink coffee [in] the morning. # Use “in” for parts of the day.
+What do you usually do [at|on] the weekend? # “At the weekend” is British and “on the weekend” is American. Both are correct.
+We visited Paris [no preposition] last year. # Do not use a preposition before “last”.
+The train leaves [at] midnight. # Use “at” for midnight and noon.
+They have a meeting [on] Tuesday afternoon. # Use “on” when you name a day.
+My grandfather was born [in] 1952. # Use “in” for years.
+It is very quiet here [at] night. # We say “at night”.`,`
+The film starts [at] 8:15 pm. # Use “at” for clock times.
+It often snows here [in] January. # Use “in” for months.
+We have a test [on] Thursday. # Use “on” for days.
+My parents got married [in] 1994. # Use “in” for years.
+I’ll call you [no preposition] next Monday. # Do not use a preposition before “next”.
+Let’s have lunch together [at] noon. # Use “at” for noon and midnight.
+She likes to read [in] the evening. # Use “in” for parts of the day.
+Their baby was born [on] May 3. # Use “on” for dates.
+The streets look beautiful [at] Christmas time. # Use “at” for holiday periods.
+We play football [no preposition] every Saturday. # Do not use a preposition before “every”.`,`
+The shop closes [at] 6 o’clock. # Use “at” for clock times.
+The leaves fall from the trees [in] autumn. # Use “in” for seasons.
+We always go dancing [on] New Year’s Eve. # Use “on” for special days.
+I’m very busy [no preposition] this week. # Do not use a preposition before “this”.
+Many people used horses to travel [in] the 19th century. # Use “in” for centuries.
+I read my son a story [at] bedtime. # Use “at” for moments of the day.
+I’m having a party [on] my birthday. # Use “on” for special days.
+He usually takes a nap [in] the afternoon. # Use “in” for parts of the day.
+We go to the cinema [on] Friday evenings. # Use “on” when you name a day.
+They moved to a new house [no preposition] last month. # Do not use a preposition before “last”.`],
+texts:[['My week','I usually wake up [at] 7:00 am and drink tea [in] the morning. [On] Mondays, I have a meeting [at] lunchtime. My company started [in] 2015. We celebrate [on] December 31 and rest [on] New Year’s Day. I never work [at] night, and [no preposition] next Friday I’m flying to Rome. I love Italy [in] July!'],
+['Lucas the nurse','Lucas is a nurse. He starts work [at] 6:30 am, so he gets up very early [in] the morning. [On] Tuesdays, he also works [at] night. He became a nurse [in] 2012. His birthday is [on] April 9, and [no preposition] last year he had a big party. [In] winter, he likes to stay at home, but [in] summer he loves travelling, so [no preposition] next month he is going to Chile!'],
+['A wedding','Julia and Marcos met [in] 2019. They got married [on] September 21. The ceremony started [at] 4 pm, and the party ended [at] midnight. [On] Sunday, they were very tired, so they had breakfast [at] noon! They visited Portugal [in] October. They work a lot, but they have dinner together [no preposition] every Friday. [In] the evening, they often go for a walk. Their first baby will arrive [in] spring!']],
+drill:[`
+[at] 7:30 am
+[on] Wednesday
+[in] August
+[at] night
+[on] Christmas Day
+[no preposition] next week
+[in] the 1990s
+[at|on] the weekend
+[in] the afternoon
+[no preposition] every Sunday
+[on] December 25
+[at] midnight`,`
+[at] 5 o’clock
+[on] Monday morning
+[in] March
+[at] noon
+[on] July 4
+[no preposition] last night
+[in] 2005
+[in] the evening
+[on] my birthday
+[in] spring
+[no preposition] this month
+[at] lunchtime`,`
+[at] 11:45 pm
+[on] Sunday
+[in] the 21st century
+[at] bedtime
+[on] New Year’s Eve
+[no preposition] next year
+[in] December
+[in] the morning
+[no preposition] every day
+[on] Saturday night
+[on] January 1
+[in] the 1980s`]},
+{nav:'2. Place: at, in, on',title:'Prepositions of place: at, in, on',choices:['at','in','on'],rules:[`
+at: a point
+Exact spots → at the door, at the bus stop, at the traffic lights
+Top, bottom and end → at the top of the page, at the end of the street
+Events → at a party, at a concert, at a football match
+Everyday places → at home, at work, at school
+University or college → at university (UK), in college (US)`,`
+in: inside a space or an area
+Rooms and buildings → in the kitchen, in a small apartment
+Containers → in the fridge, in a box, in my bag
+Cars and taxis → in the car, in a taxi
+Cities, countries and continents → in London, in Brazil, in Europe
+Books, newspapers and photos → in a book, in the newspaper, in this photo`,`
+on: touching a surface
+Surfaces → on the table, on the wall, on the floor, on the ceiling
+Floors of a building → on the ground floor, on the second floor
+Buses, trains and planes → on the bus, on the train, on the plane
+Left and right → on the left, on the right
+Pages and screens → on page 12, on the screen`],
+watch:['in the car, but on the bus and on the train.','at home, not “at the home” or “in home”.','in a book, but on page 12.','at the door is a place to stand. on the door is the surface: There is a sign on the door.'],
+quiz:[`
+The milk is [in] the fridge. # The fridge is a closed space.
+There is a beautiful painting [on] the wall. # A wall is a surface.
+I’ll wait for you [at] the bus stop. # A bus stop is an exact point.
+My sister lives [in] Madrid. # Use “in” for cities and countries.
+Our office is [on] the third floor. # Use “on” for floors of a building.
+Sorry, Sarah isn’t here. She’s [at] work. # We say “at work” and “at home”.
+Your keys are [on] the kitchen table. # The table is a surface.
+We met some old friends [at] a concert. # Use “at” for events.
+Who is that person [at] the door? # The person is standing at an exact spot.
+Put your clothes [in] the wardrobe. # The wardrobe is a closed space.`,`
+There are some apples [in] the bowl. # The bowl is a container.
+Please don’t put your feet [on] the sofa. # The top of the sofa is a surface.
+Turn left [at] the traffic lights. # The traffic lights are an exact point.
+They have a big house [in] Canada. # Use “in” for countries.
+The bathroom is [on] the second floor. # Use “on” for floors of a building.
+I left my umbrella [at] home. # We say “at home”.
+There’s a spider [on] the ceiling! # The ceiling is a surface.
+We had a great time [at] the party. # Use “at” for events.
+I read an interesting story [in] the newspaper. # Use “in” for books and newspapers.
+I wrote this message when I was [on] the bus. # Use “on” for buses, trains and planes.`,`
+Your passport is [in] my bag. # The bag is a container.
+Don’t leave your wet towel [on] the floor. # The floor is a surface.
+Let’s meet [at] the entrance to the museum. # The entrance is an exact point.
+My cousins live [in] Europe. # Use “in” for continents.
+We live [on] the ground floor, so we don’t use the stairs. # Use “on” for floors of a building.
+Write your name [at] the top of the page. # We say “at the top” and “at the bottom”.
+You look very young [in] this photo. # Use “in” for photos.
+The bank is [on] the left, next to the post office. # We say “on the left” and “on the right”.
+We saw Tom [at] a football match. # Use “at” for events.
+She keeps her rings [in] a small box. # The box is a container.`],
+texts:[['My home','I live [in] a small apartment [in] São Paulo, [on] the fifth floor. Right now, I am [at] home, sitting [in] my living room. There is a laptop [on] the desk and a clock [on] the wall. My brother is waiting [at] the traffic lights because he is going to a party [at] a friend’s house [in] the city center.'],
+['A week in Rome','Marta is [in] Rome for a week. Her hotel room is [on] the sixth floor. There is a big mirror [on] the wall and some cold water [in] the fridge. Right now, Marta is waiting [at] the bus stop. She has a map [in] her bag and a hat [on] her head. Tonight, she is meeting a friend [at] a concert. Her cat is not with her. It is [at] home, asleep [on] the sofa.'],
+['The lost phone','Daniel can’t find his phone. It isn’t [in] his pocket, and it isn’t [on] the kitchen table. He looks [in] the car and [on] the floor of his bedroom. His sister says, “You had it [at] the party last night!” Daniel calls his friend Leo, who lives [on] the tenth floor of the same building. Leo finds the phone [in] a box of toys! There is a message [on] the screen: “Where are you? I’m [at] work.” Daniel runs upstairs, and Leo is waiting for him [at] the door.']],
+drill:[`
+[in] the box
+[on] the ceiling
+[at] home
+[in] Japan
+[on] the ground floor
+[at|in] university / college
+[in] a photo
+[on] the carpet
+[at] the end of the street
+[in] the garden
+[on] page 12
+[at] a party`,`
+[in] the bottle
+[on] the wall
+[at] work
+[in] Brazil
+[on] the top floor
+[at] a concert
+[in] a newspaper
+[on] the roof
+[at] the bus stop
+[in] the kitchen
+[on] the right
+[at] the bottom of the page`,`
+[in] the fridge
+[on] the shelf
+[at] the entrance
+[in] New York
+[on] the train
+[at] the top of the page
+[in] the car
+[on] a plate
+[at] the traffic lights
+[in] a dictionary
+[on] the left
+[in] the living room`]},
+{nav:'3. since, for, from',title:'Prepositions: since, for, from',choices:['since','for','from'],rules:[`
+since: the start of something that is still true now
+Year, month or day → since 2020, since January, since Monday
+Clock time → since 9 o’clock
+Past event → since last Christmas, since the party
+Past action → since I moved here, since she was a child`,`
+for: how long
+Minutes and hours → for ten minutes, for 3 hours
+Days, weeks and years → for two weeks, for ten years
+No exact number → for a long time, for a few days, for ages`,`
+from: the start of a period
+Start and end → from 9 am to 5 pm, from Monday until Friday
+Finished period in the past → from 1995 until 2010
+Start in the future → from tomorrow, from next Monday`],
+watch:['since + when it started: since 2020. for + how long: for five years.','With “since”, use the present perfect: I have lived here since 2018, not “I live here since 2018”.','from needs no link to now: He worked there from 1995 to 2010.','For the future, use from, not since: from next Monday.'],
+quiz:[`
+I have lived in this city [since] 2018. # 2018 is the start, and it is still true now.
+She has studied English [for] five years. # “Five years” says how long.
+The shop is open [from] 8 am to 6 pm. # Use “from ... to ...” for a start and an end.
+We haven’t seen each other [since] last Christmas. # Last Christmas is the start, and it is still true now.
+He waited at the airport [for] two hours. # “Two hours” says how long.
+[From] next Monday, the gym will open earlier. # The start is in the future.
+They have been married [for] a very long time. # “A very long time” says how long.
+My dad worked at that bank [from] 1995 until 2010. # The period is finished: from 1995 until 2010.
+It has been raining [since] 7 o’clock this morning. # It started at 7 o’clock and is still raining.
+I’m going to stay in Lisbon [for] three days. # “Three days” says how long.`,`
+I have known Paula [since] 2015. # 2015 is the start, and it is still true now.
+We talked on the phone [for] an hour. # “An hour” says how long.
+The museum is open [from] 10 am to 6 pm. # Use “from ... to ...” for a start and an end.
+He hasn’t smoked [since] January. # January is the start, and it is still true now.
+They lived in Chile [for] six months. # “Six months” says how long.
+[From] tomorrow, the tickets will cost more. # The start is in the future.
+I have had this car [for] three years. # “Three years” says how long.
+She has been ill [since] Sunday. # Sunday is the start, and she is still ill.
+The course runs [from] March until June. # Use “from ... until ...” for a start and an end.
+He has loved music [since] he was a child. # The start is a time in the past, and it is still true now.`,`
+My brother has worked here [since] last summer. # Last summer is the start, and it is still true now.
+Bake the cake [for] 40 minutes. # “40 minutes” says how long.
+Lunch is served [from] noon until 2 pm. # Use “from ... until ...” for a start and an end.
+I haven’t seen Carla [for] ages. # “Ages” means a very long time. It says how long.
+We have been friends [since] primary school. # Primary school is the start, and it is still true now.
+The road will be closed [from] Monday to Thursday. # Use “from ... to ...” for a start and an end.
+You can borrow my bike [for] a few days. # “A few days” says how long.
+It has been very cold [since] yesterday. # Yesterday is the start, and it is still cold.
+She was a teacher [from] 1980 to 2005. # The period is finished: from 1980 to 2005.
+It’s 4 o’clock, and we have been waiting here [since] 3 o’clock! # 3 o’clock is the start, and they are still waiting.`],
+texts:[['Anna’s job','Anna has worked as a designer [since] 2021. Before that, she studied in London [for] four years. Her office hours are [from] 9 am to 5 pm, [from] Monday to Friday. Today, she has been at her desk [since] 8:30 am without a break! She hasn’t eaten anything [for] five hours. Luckily, [from] next month she can work at home. She has wanted this [since] January. First, she will try it [for] two weeks, and then she will do it [for] the whole summer!'],
+['Pedro the musician','Pedro has played the guitar [since] he was ten. He practises every day [for] two hours, usually [from] 6 pm to 8 pm. He lived in Spain [for] three years, [from] 2016 to 2019. He has been in a band [since] 2020, so the musicians have played together [for] a long time. He hasn’t had a holiday [since] last July. [From] next week, the band will travel around Brazil, and Pedro will be away [for] a month.'],
+['The new café','There is a new café in my street. It has been open [since] March. It is open [from] 7 am until 8 pm, [from] Tuesday to Sunday. Before that, the building was empty [for] many years. I have gone there every week [since] it opened. Yesterday, I sat there [for] three hours with a book. Rosa, the owner, has made cakes [since] she was a teenager. She worked in a hotel [from] 2005 to 2015, and then she lived in Italy [for] eight years. [From] next month, she will also give cooking classes.']],
+drill:[`
+[for] ten minutes
+[since] 2010 (until now)
+[from] 9 am to 12 pm
+[since] yesterday (until now)
+[for] six months
+[from] next Tuesday onwards
+[since] I was a child
+[for] a few weeks
+[from] May until August
+[since] 8 o’clock (still now)
+[for] ages
+[from] 1990 to 2000`,`
+[for] two days
+[since] 2019 (until now)
+[from] 8 am to 4 pm
+[since] last week (until now)
+[for] a long time
+[from] tomorrow onwards
+[since] I met you
+[for] half an hour
+[from] June to September
+[since] this morning (still now)
+[for] three years
+[from] Monday until Wednesday`,`
+[for] a month
+[since] Friday (until now)
+[from] 6 pm to midnight
+[since] she left school
+[for] five minutes
+[from] next year onwards
+[for] two centuries
+[since] 7 o’clock (still now)
+[from] 2001 to 2008
+[for] a few hours
+[since] my birthday (until now)
+[from] Tuesday until Friday`]},
+{nav:'4. until, by',title:'Prepositions: until, by',choices:['until','by'],rules:[`
+until: it continues, and then it stops
+Stay and wait → stay until Sunday, wait until 5 pm
+Work, sleep and live → work until 7 pm, sleep until noon
+Be open and last → open until midnight, last until 9 pm
+Until + an action → wait here until I come back
+Not ... until → Don’t open it until Friday. (Friday is the first moment.)`,`
+by: not later than this time
+Finish and complete → finish by Friday, complete it by May
+Send, submit and return → send the email by noon, return the book by Monday
+Arrive and get home → arrive by 8:15, get home by 10 pm
+Pay and decide → pay by the 10th, decide by tomorrow`],
+watch:['Does it continue all the time? Use until: I’ll work until 6.','Is it a deadline for one action? Use by: I’ll finish by 6.','by Friday means on Friday or before Friday.','Before a subject and a verb, use until: until he was 25.'],
+quiz:[`
+You must finish this report [by] Friday afternoon. # Friday afternoon is the deadline.
+I’ll stay at the office [until] 6:30 pm. # Staying continues up to 6:30 pm.
+Please let me know your decision [by] tomorrow morning. # Tomorrow morning is the deadline.
+The supermarket is open [until] 10 pm. # Being open continues up to 10 pm.
+We need to arrive at the station [by] 8:15 am. # Arriving is one action, not later than 8:15.
+Wait here [until] I come back. # Waiting continues up to that moment.
+All bills must be paid [by] the end of the month. # The end of the month is the deadline.
+On Sundays, I usually sleep [until] 11 am. # Sleeping continues up to 11 am.
+Can you repair my laptop [by] Monday? # Monday is the deadline.
+He lived with his parents [until] he was 25. # Living there continued up to that age.`,`
+Please return the book [by] Wednesday. # Wednesday is the deadline.
+We danced [until] three in the morning. # Dancing continued up to three.
+I have to pay the rent [by] the fifth of every month. # The fifth is the deadline.
+The library stays open [until] 8 pm. # Being open continues up to 8 pm.
+You need to send your application [by] March 31. # March 31 is the deadline.
+Keep the milk in the fridge [until] you need it. # Keeping it there continues up to that moment.
+If we leave now, we’ll get there [by] lunchtime. # Getting there is one action, not later than lunchtime.
+She lived in Porto [until] 2019. # Living there continued up to 2019.
+The plumber promised to finish the job [by] tomorrow evening. # Tomorrow evening is the deadline.
+Cook the onions [until] they are soft. # Cooking continues up to that moment.`,`
+I can’t go out. I have to work [until] 7 pm. # Working continues up to 7 pm.
+Hand in your homework [by] Monday morning. # Monday morning is the deadline.
+The baby slept [until] six o’clock. # Sleeping continued up to six.
+The new bridge will be completed [by] the end of next year. # The end of next year is the deadline.
+Stay in your seat [until] the plane stops. # Staying continues up to that moment.
+Everyone must register [by] noon on Friday. # Noon on Friday is the deadline.
+The party lasted [until] midnight. # The party continued up to midnight.
+Please book your table [by] Thursday. # Thursday is the deadline.
+We watched TV [until] dinner was ready. # Watching continued up to that moment.
+I need to receive the documents [by] 10 am. # 10 am is the deadline.`],
+texts:[['A message to the team','Hi team! We are working on the project [until] 5 pm today, and we need the first draft [by] tomorrow at noon. The meeting room is booked [until] 3 pm, so please send your slides [by] 2:30 pm. I will stay online [until] everyone finishes. Remember: the client expects the final file [by] Friday! Don’t wait [until] the last minute. Try to test everything [by] Thursday evening. The office is closed [until] Monday morning, so please take your things home [by] 6 pm on Friday.'],
+['The school play','Dear students, the school play is next month! You must learn your lines [by] next Friday. We will practise every day [until] 5 pm, so please stay at school [until] the end of the practice. Your parents must sign the form [by] Wednesday. If you need a costume, tell Ms Lima [by] tomorrow. Tickets are on sale [until] the day of the play, but teachers must order theirs [by] June 1. On the big night, please arrive [by] 6 pm. The play will last [until] 9 pm. Don’t open the curtain [until] you hear the music!'],
+['A message from Mum','Hi Bia! I’m at work [until] 6 pm today. Please wash the dishes [by] lunchtime, and take the rubbish out [by] 2 pm, because the truck comes then. The cake is in the oven. Leave it there [until] it is golden. You can watch TV [until] your brother gets home. He has to finish his homework [by] dinner time. The pharmacy is open [until] 5 pm, so please collect my medicine [by] then. I’ll get home [by] 6:30 pm. Don’t eat the cake [until] I arrive!']],
+drill:[`
+wait [until] midnight
+submit it [by] 5 pm
+stay [until] next week
+finish [by] Friday
+sleep [until] 9 am
+arrive [by] 7:00
+be open [until] 11 pm
+pay [by] the 10th
+keep it [until] tomorrow
+reply [by] tonight
+work [until] 6 pm
+complete it [by] noon`,`
+stay [until] Sunday
+return the keys [by] Friday
+sleep [until] noon
+pay the bill [by] Monday
+wait [until] the rain stops
+arrive [by] 9 am
+work [until] late
+send the form [by] May 1
+last [until] midnight
+finish the book [by] next week
+be closed [until] Tuesday
+decide [by] tomorrow`,`
+study [until] 10 pm
+submit the essay [by] noon
+keep the ticket [until] the end of the trip
+get home [by] dinner time
+stay awake [until] 2 am
+repair the car [by] Thursday
+stay open [until] 8 pm
+reply [by] Wednesday
+live here [until] 2030
+buy the tickets [by] Saturday
+wait here [until] I call you
+complete the course [by] December`]},
+{nav:'5. Movement, between, among',title:'Prepositions of movement, between and among',choices:['to','from',TOWARDS,'across','through'],rules:[`
+to: the place where you finish
+Destination → go to London, walk to school
+Direction of a trip → a train to Paris, the way to the station`,`
+from: the place where you start
+Starting point → walk from the station
+Country or origin → She is from Brazil. This package came from Germany.
+Start and finish → from my house to the park`,`
+towards / toward: in the direction of something
+Getting nearer, maybe not arriving → walk towards the exit, run towards me
+Two spellings → towards (UK), toward (US)`,`
+across: from one side to the other
+Streets, squares and bridges → walk across the street, drive across the bridge
+Rivers, lakes and seas → swim across the river, sail across the ocean`,`
+through: in at one side and out at the other
+Tunnels, doors and windows → drive through a tunnel, climb through the window
+Forests and crowds → walk through the forest, walk through the crowd`,`
+between: in the middle of separate people or things
+Two → between the bank and the pharmacy, between you and me
+More than two, named one by one → between Brazil, Chile and Peru`,`
+among: in the middle of a group
+People → among her friends, among the tourists
+Things → a house among the trees`],
+watch:['go to the park means you arrive. go towards the park means only the direction.','across a surface, but through a space with things around you.','go home, not “go to home”.','between Ana and Leo, but among my friends.'],
+quiz:[`
+The train went [through] a long dark tunnel. # A tunnel is a space that you go inside.
+Be careful when you walk [across] the busy street. # You go from one side to the other.
+We are flying [to] Tokyo tomorrow for a meeting there. # Tokyo is the destination.
+This package came [from] Germany. # Germany is the starting point.
+The dog ran [towards] me, but it stopped halfway. # It came in my direction, but it did not arrive.
+They hiked [through] the dense forest for hours. # The trees are all around them.
+She swam [across] the lake in twenty minutes. # She went from one side to the other.
+How far is it [from] your house to the station? # Your house is the starting point: from ... to ...
+Look! That car is coming [towards] us! # It is moving in our direction.
+Every morning, I cycle [from] the park gates to my office. # The park gates are the starting point: from ... to ...`,`
+The water comes into the house [through] this pipe. # The water moves inside the pipe.
+She ran [across] the road to catch the bus on the other side. # She went from one side to the other.
+Can you take me [to] the airport, please? My flight leaves at 3. # The airport is the destination.
+I’m Spanish. I come [from] Spain. # Spain is the origin.
+The storm is moving [towards] the coast, but it isn’t here yet. # It is moving in that direction, but it has not arrived.
+The cat came in [through] the open window. # It went in at one side and out at the other.
+A small boat took us [across] the river to the other side. # We went from one side to the other.
+He drove [from] Rio to São Paulo in six hours. # Rio is the starting point: from ... to ...
+I go [to] the gym three times a week. # The gym is the destination.
+She walked slowly [towards] the exit, but she stopped before the door. # She went in that direction, but she did not arrive.`,`
+He put his hand [through] the hole in the fence. # His hand went in at one side and out at the other.
+They walked [across] the square to the café on the other side. # They went from one side to the other.
+What time do you get home [from] work? # Work is the starting point.
+How do I get [to] the station from here? # The station is the destination.
+The child ran [towards] the sea, but her father caught her before she got there. # She ran in that direction, but she did not arrive.
+The ship sailed [across] the Atlantic in eight days. # It went from one side to the other.
+My grandparents are [from] Italy, but they live in Brazil. # Italy is the origin.
+We pushed our way [through] the crowd. # There were people all around us.
+Welcome [to] our school! Please come in. # The school is the destination.
+It takes ten minutes to walk [from] the hotel to the beach. # The hotel is the starting point: from ... to ...`],
+texts:[['A walk to the museum','Yesterday, I walked [from] my apartment [to] the museum. First, I ran [across] the main avenue at the crosswalk, and then I walked [through] a quiet park. Halfway there, I saw a friend walking [towards] me! We stopped and decided to go [to] a café. Our taxi went [through] an underground tunnel and [across] a wide bridge. Later, we took a bus back [from] the center [to] our neighborhood.'],
+['The dog that ran away','My dog Max loves running. This morning, he escaped [through] a hole in the fence and ran [across] the street to the other side. Then he went into the park [through] the open gate. I followed him [from] the gate to the lake. He jumped into the water and swam [across] the lake. On the other side, a woman was eating a sandwich. Max ran straight [towards] her, but I shouted and he stopped. Finally, he came back [to] me and sat down at my feet. On our way home [from] the park, we walked [through] a tunnel under the railway. Next time, I’ll take him [to] the beach!'],
+['A trip to Paris','Last July, we travelled by car [from] Lisbon [to] Paris. In the mountains, we drove [through] a long tunnel, and then we went [across] a high bridge. In a small town, the streets were full, and we had to walk [through] a crowd of tourists. We walked [across] the main square [to] a restaurant on the other side. In the evening, we saw dark clouds coming [towards] us, so we stopped at a hotel. The next morning, we drove [from] the hotel to my sister’s street. We finally got [to] her flat at ten o’clock.']],
+drill:[`
+The pharmacy is [between] the bank and the bakery. # between,among
+She was standing [among] a crowd of tourists. # between,among
+Keep this secret [between] you and me. # between,among
+We found a cabin hidden [among] the pine trees. # between,among
+Sit [between] Maria and João. # between,among
+He is very popular [among] his classmates. # between,among
+Go [through] the door. # across,through
+Walk [across] the bridge. # across,through
+Travel [from] Lisbon to Madrid. # from,to
+Move [towards] the light (in that direction). # from,towards`,`
+The park is [between] the school and the river. # between,among
+I found this photo [among] my old papers. # between,among
+The letter B is [between] A and C. # between,among
+She felt lonely [among] so many strangers. # between,among
+There is a small table [between] the two beds. # between,among
+The village is hidden [among] the hills. # between,among
+Crawl [through] the tunnel. # across,through
+Sail [across] the ocean. # across,through
+Fly [from] London to Rome. # from,to
+Walk [towards] the station (in that direction). # from,towards`,`
+The number 5 is [between] 4 and 6. # between,among
+The teacher sat [among] the children in the big group. # between,among
+I was standing [between] my mother and my father. # between,among
+We found a ring [among] the leaves on the ground. # between,among
+The river is [between] the two villages. # between,among
+She is famous [among] young people. # between,among
+Climb [through] the window. # across,through
+Skate [across] the frozen lake. # across,through
+Send a postcard [to] your grandmother. # from,to
+Turn [towards] the window (in that direction). # from,towards`]}]
+ .map(t=>({...t,rules:t.rules.map(lines),quiz:t.quiz.map(lines),drill:t.drill.map(lines)}));
+const prepName=x=>x==='towards'?TOWARDS:x.toLowerCase();
+const isPrep=(v,ans)=>ans.split('|').some(x=>prepName(x)===v);
+// "The milk is [in] the fridge. # Why" → the card for that question
+const prepCard=(line,choices)=>{
+  const [text,note]=line.split(' # '),[before,ans,after]=parseGaps(text),shown=ans.split('|');
+  return {sentence:`${before}_${after}`,m:[ans===NONE?'(none)':shown.map(x=>x==='towards'?TOWARDS:x).join(' / ')],ans,choices,check:v=>isPrep(v,ans),answer:shown.map(prepName).join(' or '),note};
+};
+const quizCard=(line,t)=>prepCard(line,t.choices);
+const drillCard=(line,t)=>{const c=prepCard(line,t.choices);if(c.note){c.choices=c.note.split(',').map(prepName);c.note=''}return c};
 // --- end logic
 
 const NAMES={'.':'full stop',',':'comma','?':'question mark','!':'exclamation mark',':':'colon',';':'semicolon','’':'apostrophe','“':'quotation mark'};
@@ -184,8 +651,9 @@ const PAGES={
  'punctuation-2':{nav:'2. The missing mark',title:'Which mark is missing?'},
  'punctuation-3':{nav:'3. Complete the fable',title:'Complete the fable'},
  listening:{nav:'Listening',title:'Listen and write'},
- ...Object.fromEntries(SHEETS.map((s,i)=>['syllables-'+(i+1),{nav:`${i+1}. ${s.title}`,title:'Syllables: '+s.title.toLowerCase(),sheet:s}]))};
-const GROUPS={numbers:'Numbers',punctuation:'Punctuation marks',listening:'Listening',syllables:'Syllables'};
+ ...Object.fromEntries(SHEETS.map((s,i)=>['syllables-'+(i+1),{nav:`${i+1}. ${s.title}`,title:'Syllables: '+s.title.toLowerCase(),sheet:s}])),
+ ...Object.fromEntries(TOPICS.map((t,i)=>['prepositions-'+(i+1),{nav:t.nav,title:t.title,topic:t}]))};
+const GROUPS={numbers:'Numbers',punctuation:'Punctuation marks',listening:'Listening',syllables:'Syllables',prepositions:'Prepositions'};
 const IDS=Object.keys(PAGES),groupOf=k=>k.split('-')[0],KEY='english-practice-1';
 let store={};
 try{store=JSON.parse(localStorage.getItem(KEY))||{}}catch{}
@@ -204,6 +672,9 @@ const fmt=n=>n.toLocaleString('en-US');
 
 const player=k=>`<div class="row"><button type="button" data-say="${k}">Play</button><button type="button" class="alt" data-say="${k}" data-slow="1">Play slower</button></div>`;
 
+// Preposition exercises have three sets each; the page shows one set at a time.
+const setOf=k=>store[`${id}-${k}`]||0,setKey=k=>`${id}-${k}${setOf(k)}`;
+const sets=(k,names)=>`<div class="bar" role="group" aria-label="Choose an exercise">${names.map((x,i)=>`<button type="button" class="${i===setOf(k)?'':'alt'}" aria-pressed="${i===setOf(k)}" data-set="${k}-${i}">${x}</button>`).join('')}</div>`;
 // A group is a list of exercises: {top, type|choices, check(value), answer}
 const build=()=>{
   const p=PAGES[id];
@@ -212,6 +683,7 @@ const build=()=>{
     return {[id]:set.map(n=>({top:`<div class="big">${fmt(n)}</div>`,label:`${fmt(n)} in words`,check:v=>isWords(v,n),answer:words(n)}))};
   }
   if(p.sheet)return {[id]:p.sheet.words.map((alts,i)=>{const word=alts[0].p.join('');return {top:`<strong class="word">${i+1}. ${word}</strong>`,label:`Divide ${word}`,alts,word,answer:showSyllables(alts)}})};
+  if(p.topic)return Object.fromEntries([['quiz',quizCard],['drill',drillCard]].map(([k,make])=>[setKey(k),p.topic[k][setOf(k)].map(l=>make(l,p.topic))]));
   if(id==='listening')return {...Object.fromEntries(Object.entries(WORDS).map(([g,l])=>[g,l.map(([w,type],i)=>({
     top:`${player(g+'-'+i)}<small>${type}</small>`,label:`Word ${i+1}, ${type}`,check:v=>clean(v)===w,answer:w}))])),
     story:STORY.map(([text,example,ideas],i)=>({top:`<strong>Sentence ${i+1}</strong>${player('story-'+i)}<p class="sent">${text}</p>`,label:`Sentence ${i+1} in your own words`,open:true,text,example,ideas}))};
@@ -232,27 +704,41 @@ const card=(g,i)=>{
     :e.choices
     ?e.choices.map(c=>`<button type="button" class="alt" data-pick="${c}" ${done?'disabled':''}>${c}</button>`).join('')
     :`<input id="${key}" aria-label="${e.label}" placeholder="${id==='listening'?'Write what you hear':id==='punctuation-1'?'Write its name':'Write it in words'}" value="${esc(a.v||e.word||'')}" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" ${done?'disabled':''}>${done?'':'<button>Check</button>'}`;
+  const why=e.note?` ${e.note}`:'';
   const fb=e.open?({ok:'Correct. ',no:'Incorrect. ',}[a.s]||'')+esc(a.f||'')
-    :{ok:`Correct: ${e.answer}`,no:'Incorrect. '+esc(a.f||'Try again.'),shown:`Answer: ${e.answer}`}[a.s]||'';
+    :{ok:`Correct: ${e.answer}${why&&'.'+why}`,no:'Incorrect. '+esc(a.f||'Try again.'),shown:`Answer: ${e.answer}${why&&'.'+why}`}[a.s]||'';
   return `<form class="card ${a.s||''}" data-g="${g}" data-i="${i}">${top}<div class="row">${field}</div>${e.alts?`<div class="row stress" role="group" aria-label="Stressed syllable">${stressRow(a)}</div>`:''}<p class="fb" role="status">${fb}</p>${e.open&&done?`<p>In other words: ${e.example}</p>`:''}${a.s==='no'?'<button type="button" class="alt" data-show="1">Show the answer</button>':''}</form>`;
 };
 const score=g=>`${Object.values(answers(g)).filter(a=>a.s==='ok').length} of ${groups[g].length} correct`;
 const list=(g,reset)=>`<div class="bar"><span class="score" id="score-${g}">${score(g)}</span><button type="button" class="alt" data-reset="${g}">${reset}</button></div><ol class="grid">${groups[g].map((_,i)=>`<li id="li-${g}-${i}">${card(g,i)}</li>`).join('')}</ol>`;
 
+// The text with gaps on this page: a fable (marks) or a preposition text.
+const gapText=()=>{
+  const t=PAGES[id].topic,n=t?setOf('text'):store.fable||0,[title,text]=(t?t.texts:FABLES)[n];
+  return {t,n,title,parts:parseGaps(text),key:t?setKey('text'):'fable-'+n,options:t?t.choices:Object.values(NAMES),name:x=>t?prepName(x):NAMES[x],show:x=>x===NONE?'(none)':x==='towards'?TOWARDS:x};
+};
 const fable=()=>{
-  const f=store.fable||0,[title,text]=FABLES[f],a=answers('fable-'+f),parts=parseGaps(text),marks=parts.filter((_,i)=>i%2);
-  const count={};marks.forEach(m=>count[NAMES[m]]=(count[NAMES[m]]||0)+1);
-  const body=parts.map((t,i)=>{
-    if(i%2===0)return t;
-    const n=(i-1)/2,x=a[n]||{};
-    if(x.s==='ok'||x.s==='shown')return `<mark title="${NAMES[t]}">${t}</mark>`;
-    const bad=x.s==='no'?'<b>Incorrect</b>':'',at=`id="gap-${f}-${n}" data-gap="${n}" aria-label="Gap ${n+1}" class="${bad&&'bad'}"`;
-    return ` <select ${at}><option value="">Choose</option>${Object.values(NAMES).map(o=>`<option ${o===x.v?'selected':''}>${o}</option>`).join('')}</select>${bad}`;
+  const {t,n:f,title,parts,key,options,name,show}=gapText(),a=answers(key),marks=parts.filter((_,i)=>i%2);
+  const count={};marks.forEach(m=>count[name(m)]=(count[name(m)]||0)+1);
+  const body=parts.map((x,i)=>{
+    if(i%2===0)return x;
+    const n=(i-1)/2,y=a[n]||{};
+    if(y.s==='ok'||y.s==='shown')return `<mark title="${name(x)}">${show(x)}</mark>`;
+    const bad=y.s==='no'?'<b>Incorrect</b>':'',at=`id="gap-${f}-${n}" data-gap="${n}" aria-label="Gap ${n+1}" class="${bad&&'bad'}"`;
+    return ` <select ${at}><option value="">Choose</option>${options.map(o=>`<option ${o===y.v?'selected':''}>${o}</option>`).join('')}</select>${bad}`;
   }).join('');
   const got=marks.filter((_,i)=>a[i]?.s==='ok').length,left=marks.some((_,i)=>!['ok','shown'].includes(a[i]?.s));
-  return `<div class="bar">${FABLES.map(([t],i)=>`<button type="button" class="${i===f?'':'alt'}" aria-pressed="${i===f}" data-fable="${i}">${t}</button>`).join('')}</div>
-  <div class="text"><h3 style="margin:0;line-height:1.3">${title}</h3><p style="line-height:1.5">Marks to use: ${Object.entries(count).map(([n,c])=>`${n} × ${c}`).join(', ')}</p><p>${body}</p>
+  return `${t?'':`<div class="bar">${FABLES.map(([x],i)=>`<button type="button" class="${i===f?'':'alt'}" aria-pressed="${i===f}" data-fable="${i}">${x}</button>`).join('')}</div>`}
+  <div class="text"><h3 style="margin:0;line-height:1.3">${title}</h3>${t?'':`<p style="line-height:1.5">Marks to use: ${Object.entries(count).map(([n,c])=>`${n} × ${c}`).join(', ')}</p>`}<p>${body}</p>
   <div class="bar" style="line-height:1.5">${left?'<button type="button" data-fcheck="1">Check the text</button><button type="button" class="alt" data-fshow="1">Show the answers</button>':''}<button type="button" class="alt" data-freset="1">Start again</button><span class="score" role="status">${got} of ${marks.length} correct</span></div></div>`;
+};
+const NUMBERED=['Exercise 1','Exercise 2','Exercise 3'];
+const rulesOf=t=>{
+  const bold=x=>x.replace(new RegExp(`\\b(${t.rules.map(l=>l[0].split(':')[0].replace(' / ','|')).join('|')})\\b`,'g'),'<strong>$1</strong>');
+  return `<h2 style="margin-top:24px">How to use them</h2><div class="grid rules">${t.rules.map(([head,...uses])=>{
+  const [word,idea]=head.split(': ');
+  return `<section class="card"><h3>${word}</h3><p>${idea[0].toUpperCase()+idea.slice(1)}.</p><dl>${uses.map(u=>{const [use,ex]=u.split(' → ');return `<div><dt>${use}</dt><dd>${bold(ex)}</dd></div>`}).join('')}</dl></section>`;
+}).join('')}</div><section class="card watch"><h3>Be careful</h3><ul>${t.watch.map(w=>`<li>${bold(w)}</li>`).join('')}</ul></section>`;
 };
 
 const render=()=>{
@@ -271,6 +757,11 @@ const render=()=>{
     ?`<p>Choose the name of the missing mark.</p>${list('sentences','Start again')}`
     :id==='punctuation-3'
     ?`<p>Choose the correct mark for each gap, then check the text.</p><div id="fable">${fable()}</div>`
+    :p.topic
+    ?`${rulesOf(p.topic)}
+      <h2>Choose the correct preposition</h2><p>There are three exercises with ten questions each.</p>${sets('quiz',NUMBERED)}${list(setKey('quiz'),'Start again')}
+      <h2>Complete the text</h2><p>There are three texts. Choose the correct preposition for each gap, then check the text.</p>${sets('text',p.topic.texts.map(x=>x[0]))}<div id="fable">${fable()}</div>
+      <h2>Quick drill</h2><p>There are three short drills. Answer as fast as you can.</p>${sets('drill',NUMBERED)}${list(setKey('drill'),'Start again')}`
     :p.sheet
     ?`<p>${p.sheet.rule}</p><p>Write / between the syllables. A dot or a space also works. Then choose the stressed syllable and press Check.</p>${list(id,'Start again')}`
     :id==='listening'
@@ -341,12 +832,12 @@ main.addEventListener('submit',e=>{
 main.addEventListener('input',e=>{
   const f=e.target.closest('form');
   if(f){const a=answers(f.dataset.g);a[f.dataset.i]={...a[f.dataset.i],v:e.target.value,k:undefined};const row=f.querySelector('.stress');if(row)row.innerHTML=stressRow(a[f.dataset.i])}
-  if(e.target.dataset.gap)answers('fable-'+(store.fable||0))[e.target.dataset.gap]={v:e.target.value};
+  if(e.target.dataset.gap)answers(gapText().key)[e.target.dataset.gap]={v:e.target.value};
   save();
 });
 main.addEventListener('click',e=>{
   const b=e.target.closest('button');if(!b)return;
-  const d=b.dataset,{g,i}=b.form?.dataset||{},f='fable-'+(store.fable||0);
+  const d=b.dataset,{g,i}=b.form?.dataset||{};
   if(d.say){const [k,n]=d.say.split('-');say(n?[CLIPS[k][n]]:CLIPS[k],d.slow)}
   if(d.stop)stop();
   if(d.accent){
@@ -360,12 +851,19 @@ main.addEventListener('click',e=>{
   if(d.pick)mark(g,i,{v:d.pick,s:groups[g][i].check(d.pick)?'ok':'no'});
   if(d.show)mark(g,i,{...answers(g)[i],s:'shown',f:''});
   if(d.reset){store[d.reset]={};if(PAGES[id].range)store[id+'-set']=draw(id);save();render()}
+  if(d.set){
+    const [k,n]=d.set.split('-');store[`${id}-${k}`]=+n;save();
+    const y=b.getBoundingClientRect().top;render();
+    const now=$(`[data-set="${d.set}"]`);now.focus({preventScroll:true});scrollBy(0,now.getBoundingClientRect().top-y);
+    return;
+  }
   if(d.fable)store.fable=+d.fable;
-  if(d.freset)store[f]={};
-  if(d.fcheck||d.fshow)parseGaps(FABLES[store.fable||0][1]).filter((_,i)=>i%2).forEach((m,i)=>{
-    const a=answers(f),x=a[i];
+  const text=d.freset||d.fcheck||d.fshow?gapText():0;
+  if(d.freset)store[text.key]={};
+  if(d.fcheck||d.fshow)text.parts.filter((_,i)=>i%2).forEach((m,i)=>{
+    const a=answers(text.key),x=a[i];
     if(x?.s==='ok'||x?.s==='shown')return;
-    if(d.fshow)a[i]={s:'shown'};else if(x?.v)x.s=x.v===NAMES[m]?'ok':'no';
+    if(d.fshow)a[i]={s:'shown'};else if(x?.v)x.s=x.v===text.name(m)?'ok':'no';
   });
   if(d.fable||d.freset||d.fcheck||d.fshow){save();$('#fable').innerHTML=fable()}
 });
