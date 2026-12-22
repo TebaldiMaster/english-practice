@@ -1,0 +1,30 @@
+"""Record every clip with one Piper voice (pip install piper-tts==1.9.2).
+
+Run: python3 make-audio.py <voice .onnx, with its .json beside it> <output folder> [slowness of words]
+Voices come from huggingface.co/rhasspy/piper-voices. audio/us is en_US-kathleen-medium, audio/gb is en_GB-cori-medium.
+"""
+import json, re, subprocess, sys, wave
+from pathlib import Path
+from piper import PiperVoice, SynthesisConfig
+
+# Alone, these are read weak and clipped, so give the stressed sounds.
+STRESSED = {"they": "[[ðˈeɪ.]]", "she": "[[ʃˈiː.]]", "them": "[[ðˈɛm.]]"}
+if "en_US" in sys.argv[1]:
+    STRESSED["teacher"] = "[[tˈiːtʃɚɹ.]]"  # a clearer American final r
+js = """const s=require('fs').readFileSync('index.html','utf8').match(/\\/\\/ --- logic[^\\n]*\\n([\\s\\S]*?)\\/\\/ --- end logic/)[1];
+console.log(JSON.stringify(Object.values(new Function(s+'return CLIPS')()).flat()))"""
+clips = json.loads(subprocess.check_output(["node", "-e", js]))
+voice, out = PiperVoice.load(sys.argv[1]), Path(sys.argv[2])
+slow = float(sys.argv[3]) if len(sys.argv) > 3 else 1.5
+out.mkdir(parents=True, exist_ok=True)
+for c in clips:
+    text = STRESSED.get(c["text"]) or re.sub("[“”]", "", c["text"])
+    if not re.search(r"[.!?](\]\])?$", text):
+        text += "."  # a lone word sounds cut off without a full stop
+    chunks = list(voice.synthesize(text, SynthesisConfig(length_scale=1.25 if " " in text else slow)))
+    rate = chunks[0].sample_rate
+    quiet = bytes(2 * (rate // 5))
+    pcm = quiet + quiet.join(k.audio_int16_bytes for k in chunks) + quiet
+    with wave.open(str(out / f"{c['file']}.wav"), "wb") as w:
+        w.setnchannels(1); w.setsampwidth(2); w.setframerate(rate); w.writeframes(pcm)
+    print(c["file"], f"{len(pcm) / 2 / rate:.1f}s", "".join("".join(k.phonemes) for k in chunks)[:70])
