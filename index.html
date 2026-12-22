@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>English numbers and marks</title>
-<meta name="claude:search" content="English practice exercises for learners. Students write numbers from 0 to 2,999 in words, name punctuation marks, fill in the missing marks in an Aesop fable, and listen to common words and a fable in an American or British accent, write the words, and explain each sentence in English or Portuguese. Each answer is marked correct or incorrect. Bright yellow page with large numerals; an ESL worksheet or quiz.">
+<meta name="claude:search" content="English practice exercises for learners. Students write numbers from 0 to 2,999 in words, name punctuation marks, fill in the missing marks in an Aesop fable, divide words into syllables and find the stress, and listen to common words and a fable in an American or British accent, write the words, and explain each sentence in English or Portuguese. Each answer is marked correct or incorrect. Bright yellow page with large numerals; an ESL worksheet or quiz.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;600;800&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#ffd426,#1c1905);--ink:light-dark(#1c1a10,#fff3c0);--card:light-dark(#fff,#2d290f);--line:light-dark(#1c1a10,#8c7f3c);--hot:light-dark(#c4123f,#ff8fa6);--ok:light-dark(#0b6b3a,#7fe0a5);--btn:light-dark(#1c1a10,#ffd426);--btnink:light-dark(#fff,#1c1905)}
@@ -13,10 +13,16 @@
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Lexend,Verdana,sans-serif;overflow-x:clip}
 header,main{max-width:1240px;margin:auto;padding:20px max(4vw,16px)}
 main{padding-bottom:64px}
-nav{display:flex;flex-wrap:wrap;gap:8px}
+nav{display:flex;flex-wrap:wrap;gap:8px;position:relative}
+nav summary{list-style:none;cursor:pointer}
+nav summary::-webkit-details-marker{display:none}
+nav summary::after{content:' ▾'}
+nav details div{position:absolute;left:0;top:100%;z-index:2;display:grid;gap:4px;width:min(100%,340px);max-height:70vh;overflow:auto;margin-top:6px;padding:8px;background:var(--card);border:2px solid var(--line);border-radius:18px}
+nav details div a{border-color:transparent;border-radius:10px}
+@media(min-width:700px){nav details{position:relative}nav details div{width:340px}}
 a{color:inherit}
-nav a{padding:9px 14px;min-height:44px;border:2px solid var(--line);border-radius:22px;text-decoration:none;font-size:15px}
-nav a[aria-current]{background:var(--btn);color:var(--btnink)}
+nav a,nav summary{padding:9px 14px;min-height:44px;border:2px solid var(--line);border-radius:22px;text-decoration:none;font-size:15px}
+nav a[aria-current],nav summary.on{background:var(--btn);color:var(--btnink)}
 h1{font-size:clamp(32px,5vw,52px);line-height:1.05;margin:8px 0 12px;font-weight:800}
 h2{font-size:26px;line-height:1.2;margin:48px 0 8px}
 p{margin:0 0 12px;max-width:66ch}
@@ -34,8 +40,12 @@ input,select,button{font:inherit;font-size:16px;color:inherit;min-height:44px;bo
 input{flex:1 1 170px}
 button{cursor:pointer;background:var(--btn);color:var(--btnink);border-color:var(--btn);font-weight:600}
 button.alt{background:none;color:inherit;border-color:var(--line)}
+button[aria-pressed=true]{background:var(--btn);color:var(--btnink);border-color:var(--btn)}
 button:disabled,input:disabled,textarea:disabled{cursor:default;opacity:.75}
 :focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.word{font-size:28px;line-height:1.2}
+.stress{align-items:center;margin:0}
+.stress:empty{display:none}
 .fb{margin:0;min-height:1.55em;font-weight:600}
 .ok .fb,mark{color:var(--ok)}.no .fb{color:var(--hot)}
 mark{background:none;font-weight:800;font-size:1.3em;line-height:1}
@@ -92,6 +102,49 @@ const hasIdeas=(v,ideas)=>ideas.every(l=>l.split(' ').some(w=>` ${plain(v)} `.in
 const isCopy=(v,text)=>{const w=plain(v).split(' '),own=new Set(plain(text).split(' '));return w.length>5&&w.filter(x=>own.has(x)).length/w.length>=.9||plain(v)===plain(text)};
 const CLIPS={story:STORY.map(([text],i)=>({text,file:`fable-${i+1}`}))};
 for(const g in WORDS)CLIPS[g]=WORDS[g].map(([w])=>({text:w,file:w}));
+// [title, rule, words]. "/" divides syllables, "'" comes before the stressed one, "|" separates accepted answers; the first is shown.
+// Divisions follow American Heritage and Webster; the others are spoken divisions (Cambridge) or a second accepted stress.
+const SHEETS=[
+ ['Closed syllables','A closed syllable ends in a consonant, and its vowel is usually short: mas-cot, bas-ket.',
+  "'nap/kin 'pen/cil 'fid/get|'fidg/et 'pic/nic 'con/test|con/'test 'ban/dit 'at/las in/'vent/ed|in/'ven/ted 'in/sult|in/'sult 'plas/tic 'sand/wich 'hun/dred 'mon/ster 'trum/pet|'trump/et 'in/sect fan/'tas/tic 'splen/did 'cac/tus 'mag/net 'can/yon 'ac/tress quin/'tet 'kid/nap 'lock/er 'pump/kin sub/'tract 'fran/tic"],
+ ['Open syllables','An open syllable ends in a vowel, and that vowel is usually long: be-low.',
+  "'la/zy 'pho/to 'free/bie 'e/go 'i/vy 'ho/bo 'te/pee de/'cay 'spi/cy|'spic/y 'slow/ly pay/'ee 'gra/vy 'ze/ro 'pa/stry|'pas/try 'so/lo 'co/coa 'sli/my|'slim/y 'cu/tie|'cut/ie re/'ply 'ha/lo re/'pay 'sha/dy|'shad/y de/'ny 've/to 'ta/sty|'tast/y be/'low 'tro/phy"],
+ ['Silent final e','A silent e after one consonant usually makes the vowel before it long: late-ly. The silent e is not a syllable.',
+  "'base/ment o/'bese 'state/ment ob/'scene 'hate/ful 'ath/lete 'live/ly de/'code en/'shrine 'lone/ly 'glu/ing mis/'quote re/'lease as/'tute 'sales/man mis/'used 'mud/slide for/'sake re/'ceived su/'preme/ly on/'line|'on/line 'bride/groom 'mid/wife dis/'pute 'com/pote ex/'cite/ment 'dis/lo/cate|dis/'lo/cate com/'pete"],
+ ['Vowel teams','Vowels that work together as one sound usually stay in the same syllable: beau-ty.',
+  "'own/er/ship|'ow/ner/ship through/'out 'aw/ful 'eye/brows 'oint/ment 'cau/tious/ness 'howl/ing|'how/ling 'weight/y|'weigh/ty 'af/ter/thought 'rough/ly re/'ceipt 'boast/ful 'roost/er|'roo/ster 'cheap/skate un/der/'goes 'wood/en|'woo/den be/'tween 'rain/fall 'great/est|'grea/test 'mis/chief 'spray/ing 'death/like 'friend/ship 'sleigh/ing 'fruit/ful 'few/est 'key/stroke"],
+ ['Vowels with r','In ar, er, ir, or and ur, the r changes the sound of the vowel. The two letters usually stay together: gar-den.',
+  "'ar/gu/ment ar/'tis/tic 'bur/glar per/spi/'ra/tion er/'rat/ic ad/'mir/er cir/cum/'vent 'sur/name tor/'na/do 'for/mat ter/'rain 'firm/ly ab/'surd 'ur/gent/ly 'sul/fur er/'ro/ne/ous cig/a/'rette|'cig/a/rette 'mur/mur 'stir/ring 'herd/er|'her/der 'cur/tain 'squirm/ing|'squir/ming 'vir/tu/al 'charm/er|'char/mer e/'nor/mous im/'mor/tal un/'cer/tain/ty"],
+ ['Double consonants','When two consonants stand between two vowels, the division is usually between them: din-ner. Keep ch, sh, th and wh together. The ending -ed is a syllable only after t or d: com-mit-ted, but con-fessed.',
+  "ex/'tend/ed|ex/'ten/ded 'stop/ping 'stut/ter sin/'cere/ly 'ty/phoid 'slug/gish/ly im/'por/tant per/'mit/ted for/'got/ten star/'va/tion sub/'stan/tial re/ad/'mit/ted 'book/worm 'seam/stress 'kid/napped 'star/ring im/'print/ed|im/'prin/ted as/'ton/ished dis/'cussed 'split/ting 'fit/ness 'mad/ness 'glad/den 'stir/ring 'ship/ment pres/en/'ta/tion|pre/sen/'ta/tion 'hic/cupped 'purr/ing|'pur/ring"],
+ ['Word endings','Endings such as -s, -ed, -ing and -est change the grammar of a word. Some of them add a syllable: couch, couch-es.',
+  "'ra/di/os dis/'kette|disk/'ette 'vir/tu/ous 'ro/de/os|ro/'de/os pos/'sessed mis/be/'hav/ior|mis/be/'ha/vior 'su/per/he/roes 'un/der/tak/ing|un/der/'tak/ing|'un/der/ta/king|un/der/'ta/king be/'reave/ment 'mid/wives 'writ/ten 'neigh/bor/hood 'bud/dies 'mi/cro/scope re/'pul/sion 'mon/keys 'Mid/dle/ville mu/'ta/tion 'eye/brows 'seal/ant 'fu/ri/ous|'fur/i/ous 'couch/es|'cou/ches in/'ven/tor|in/'vent/or 'wis/dom in/'fat/u/at/ed|in/'fat/u/a/ted 'ac/tress un/'kind/est"],
+ ['The weak vowel (schwa)','A vowel without stress often has a short, weak sound, like the a in about. Any vowel letter can have this sound.',
+  "a/'bout pre/'par/a/to/ry|'prep/ar/a/to/ry 'moun/tain 'kit/ten 'cem/e/ter/y 'mis/chie/vous 'eas/i/ly|'ea/si/ly en/gi/'neer 've/hi/cle 'gal/lop/ing|'gal/lo/ping 'wel/come 'por/pois/es|'por/poi/ses ap/'pli/ca/ble|ap/'plic/a/ble|'ap/pli/ca/ble rep/re/'sen/ta/tive|rep/re/'sent/a/tive 'nat/u/ral math/e/'mat/ic 'di/a/gram 'per/se/cute dis/'cov/er/y i/'mag/i/nar/y in/'vis/i/ble 'won/der/ful 'soph/o/more 'mel/o/dy de/'lib/er/ate/ly 'sym/pho/ny 'trav/el/ing"],
+ ['Consonant + le','A consonant + le at the end of a word makes a syllable: ta-ble. The e is silent. Keep ck together: tick-le.',
+  "'han/dle 'has/sled 'trick/led 'mus/cle 'hum/ble 'cat/tle/man 'sin/gle 'pur/ple 'ri/fle 'pad/dling 'mea/sles 'tick/lish 'cir/cling 'bot/tle 'set/tle/ment 'tog/gle 'sam/ple 'sti/fle 'cra/dle 'tri/fling un/'buck/led 'un/cle 'fa/bled 'gen/tle/men en/'cir/cle 'tri/an/gle re/'shuf/fle"],
+ ['Vowel changes','A vowel can change its sound between related words: compete, competitive.',
+  "com/'pete com/'pet/i/tive com/pe/'ti/tion re/'peat/ing|re/'pea/ting re/'pet/i/tive rep/e/'ti/tious 'hyp/no/tize hyp/'not/ic hyp/'no/sis 'met/al me/'tal/lic ex/'trem/i/ty ex/'treme 'lo/cal lo/'cal/i/ty 'din/ing|'di/ning 'din/ner in/'san/i/ty in/'sane 'pleas/ant 'pleas/ing pre/'sume pre/'sump/tion de/'fin/ing|de/'fi/ning def/i/'ni/tion rec/i/'ta/tion re/'cite"],
+ ['Consonant changes','A consonant can change its sound between related words: critic, criticize.',
+  "'crit/ic 'crit/i/cize cri/'tique 'med/i/cine 'med/i/cal me/'dic/i/nal 'pol/i/tics pol/i/'ti/cian 'pol/i/cy re/'sign 'sig/na/ture e/'lec/tion e/'lect 've/hi/cle ve/'hic/u/lar con/'demn con/dem/'na/tion 'ben/e/fit ben/e/'fi/cial di/'vide di/'vi/sion 'mag/ic ma/'gi/cian 'col/lege col/'le/gi/al 'prac/ti/cal 'prac/tice"],
+ ['Stress changes','The stress can move between related words: moment, momentous.',
+  "'mo/ment mo/'men/tous ab/'strac/tion 'ab/stract|ab/'stract bi/o/'log/i/cal bi/'ol/o/gy e/'lec/tric e/lec/'tric/i/ty 'al/ler/gy al/'ler/gic con/'serve con/ser/'va/tion 'mag/net mag/'net/ic 'tran/quil tran/'quil/i/ty pho/'tog/ra/phy 'pho/to/graph re/'cede re/'ces/sion in/'ju/ri/ous|in/'jur/i/ous 'in/ju/ry|'in/jur/y 'dem/o/crat de/'moc/ra/cy"],
+ ['Prefixes','A prefix comes at the beginning of a word and changes its meaning: active, inactive.',
+  "'an/ti/dote com/'mu/ni/ty en/'gage in/'ac/tive re/'sur/gence em/'phat/ic im/'mo/bile en/er/'get/ic 'non/sense 'su/per/man un/der/'stand il/'le/gal 'ir/ri/tant 'def/i/nite/ly 'fore/word 'mid/dle pre/'scrip/tion 'o/ver/view un/'san/i/tar/y 'sem/i/cir/cle 'trans/port|trans/'port co/'op/er/ate dis/'tin/guish 'pros/per con/'ven/tion mis/'lead/ing col/'lects"],
+ ['Suffixes','A suffix comes at the end of a word and changes its meaning or its grammar: event, eventful.',
+  "dis/'a/ble ter/'rif/ic 'en/ve/lope 'au/to/mo/bile|au/to/mo/'bile|au/to/'mo/bile ex/'pen/sive 'mar/ry/ing e/'vent/ful 'ten/ta/tive 'base/ment im/'mu/ni/ty com/'pet/i/tive re/'view/er 'rar/i/ty pe/'des/tri/ans 'on/ion ad/'ven/tur/ous re/'search/es|'re/search/es 'na/tion 'cour/te/ous 'tar/get/ed cre/'a/tion 'cau/tious 'fam/i/ly am/'bi/tion re/'la/tion/al 'care/less pro/'fess"]]
+ .map(([title,rule,list])=>({title,rule,words:list.split(' ').map(x=>x.split('|').map(a=>{const p=a.split('/'),k=p.findIndex(y=>y[0]==="'");p[k]=p[k].slice(1);return {p,k}}))}));
+const splitWord=v=>v.toLowerCase().split(/[^a-z]+/).filter(Boolean);
+// Returns '' when the division and the stress are right, otherwise a hint.
+const judgeSyllables=(v,k,alts)=>{
+  const p=splitWord(v),word=alts[0].p.join('');
+  if(p.join('')!==word.toLowerCase())return `Do not change the letters. The word is “${word}”.`;
+  const same=alts.filter(a=>a.p.join('/').toLowerCase()===p.join('/'));
+  if(!same.length)return 'Check the division.';
+  if(k==null)return 'The division is right. Now choose the stressed syllable.';
+  return same.some(a=>a.k===+k)?'':'The division is right. Check the stress.';
+};
+const showSyllables=alts=>alts.map(a=>`${a.p.join('/')} (stress: ${a.p[a.k]})`).join('. Also correct: ');
 // --- end logic
 
 const NAMES={'.':'full stop',',':'comma','?':'question mark','!':'exclamation mark',':':'colon',';':'semicolon','’':'apostrophe','“':'quotation mark'};
@@ -127,9 +180,13 @@ const PAGES={
  'numbers-1':{nav:'0 to 99',title:'Write the numbers: 0 to 99',range:[0,99],set:[0,4,11,13,15,20,38,50,72,99]},
  'numbers-2':{nav:'100 to 999',title:'Write the numbers: 100 to 999',range:[100,999],set:[100,105,118,240,312,467,590,701,856,999]},
  'numbers-3':{nav:'1,000 to 2,999',title:'Write the numbers: 1,000 to 2,999',range:[1000,2999],set:[1000,1001,1015,1250,1492,1776,2000,2008,2340,2999]},
- punctuation:{nav:'Punctuation marks',title:'Name the marks'},
- listening:{nav:'Listening',title:'Listen and write'}};
-const IDS=Object.keys(PAGES),KEY='english-practice-1';
+ 'punctuation-1':{nav:'1. Name the marks',title:'What is this mark called?'},
+ 'punctuation-2':{nav:'2. The missing mark',title:'Which mark is missing?'},
+ 'punctuation-3':{nav:'3. Complete the fable',title:'Complete the fable'},
+ listening:{nav:'Listening',title:'Listen and write'},
+ ...Object.fromEntries(SHEETS.map((s,i)=>['syllables-'+(i+1),{nav:`${i+1}. ${s.title}`,title:'Syllables: '+s.title.toLowerCase(),sheet:s}]))};
+const GROUPS={numbers:'Numbers',punctuation:'Punctuation marks',listening:'Listening',syllables:'Syllables'};
+const IDS=Object.keys(PAGES),groupOf=k=>k.split('-')[0],KEY='english-practice-1';
 let store={};
 try{store=JSON.parse(localStorage.getItem(KEY))||{}}catch{}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(store))}catch{}};
@@ -154,12 +211,17 @@ const build=()=>{
     const set=store[id+'-set']||p.set;
     return {[id]:set.map(n=>({top:`<div class="big">${fmt(n)}</div>`,label:`${fmt(n)} in words`,check:v=>isWords(v,n),answer:words(n)}))};
   }
+  if(p.sheet)return {[id]:p.sheet.words.map((alts,i)=>{const word=alts[0].p.join('');return {top:`<strong class="word">${i+1}. ${word}</strong>`,label:`Divide ${word}`,alts,word,answer:showSyllables(alts)}})};
   if(id==='listening')return {...Object.fromEntries(Object.entries(WORDS).map(([g,l])=>[g,l.map(([w,type],i)=>({
     top:`${player(g+'-'+i)}<small>${type}</small>`,label:`Word ${i+1}, ${type}`,check:v=>clean(v)===w,answer:w}))])),
     story:STORY.map(([text,example,ideas],i)=>({top:`<strong>Sentence ${i+1}</strong>${player('story-'+i)}<p class="sent">${text}</p>`,label:`Sentence ${i+1} in your own words`,open:true,text,example,ideas}))};
   return {
     marks:MARKS.map(([m,ex,names])=>({top:`<div class="big">${m}</div><small>${ex}</small>`,label:'Name of this mark',check:v=>isName(v,names),answer:names[0]==='full stop'?'full stop (UK), period (US)':names[0]})),
     sentences:SENTENCES.map(([t,m,choices],i)=>({sentence:t,m,choices,check:v=>v===SENT_ANS[i],answer:SENT_ANS[i]}))};
+};
+const stressRow=a=>{
+  const p=splitWord(a.v||''),done=a.s==='ok'||a.s==='shown';
+  return p.length<2||done?'':`<span>Stress:</span>${p.map((x,k)=>`<button type="button" class="alt" aria-pressed="${a.k===k}" data-stress="${k}">${x}</button>`).join('')}`;
 };
 const card=(g,i)=>{
   const e=groups[g][i],a=answers(g)[i]||{},done=a.s==='ok'||a.s==='shown',key=`${g}-${i}`;
@@ -169,10 +231,10 @@ const card=(g,i)=>{
     ?`<textarea id="${key}" aria-label="${e.label}" placeholder="Explain it in English or Portuguese" ${done?'disabled':''}>${esc(a.v||'')}</textarea>${done?'':'<button>Check</button>'}`
     :e.choices
     ?e.choices.map(c=>`<button type="button" class="alt" data-pick="${c}" ${done?'disabled':''}>${c}</button>`).join('')
-    :`<input id="${key}" aria-label="${e.label}" placeholder="${id==='listening'?'Write what you hear':id==='punctuation'?'Write its name':'Write it in words'}" value="${esc(a.v||'')}" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" ${done?'disabled':''}>${done?'':'<button>Check</button>'}`;
+    :`<input id="${key}" aria-label="${e.label}" placeholder="${id==='listening'?'Write what you hear':id==='punctuation-1'?'Write its name':'Write it in words'}" value="${esc(a.v||e.word||'')}" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" ${done?'disabled':''}>${done?'':'<button>Check</button>'}`;
   const fb=e.open?({ok:'Correct. ',no:'Incorrect. ',}[a.s]||'')+esc(a.f||'')
-    :{ok:`Correct: ${e.answer}`,no:'Incorrect. Try again.',shown:`Answer: ${e.answer}`}[a.s]||'';
-  return `<form class="card ${a.s||''}" data-g="${g}" data-i="${i}">${top}<div class="row">${field}</div><p class="fb" role="status">${fb}</p>${e.open&&done?`<p>In other words: ${e.example}</p>`:''}${a.s==='no'?'<button type="button" class="alt" data-show="1">Show the answer</button>':''}</form>`;
+    :{ok:`Correct: ${e.answer}`,no:'Incorrect. '+esc(a.f||'Try again.'),shown:`Answer: ${e.answer}`}[a.s]||'';
+  return `<form class="card ${a.s||''}" data-g="${g}" data-i="${i}">${top}<div class="row">${field}</div>${e.alts?`<div class="row stress" role="group" aria-label="Stressed syllable">${stressRow(a)}</div>`:''}<p class="fb" role="status">${fb}</p>${e.open&&done?`<p>In other words: ${e.example}</p>`:''}${a.s==='no'?'<button type="button" class="alt" data-show="1">Show the answer</button>':''}</form>`;
 };
 const score=g=>`${Object.values(answers(g)).filter(a=>a.s==='ok').length} of ${groups[g].length} correct`;
 const list=(g,reset)=>`<div class="bar"><span class="score" id="score-${g}">${score(g)}</span><button type="button" class="alt" data-reset="${g}">${reset}</button></div><ol class="grid">${groups[g].map((_,i)=>`<li id="li-${g}-${i}">${card(g,i)}</li>`).join('')}</ol>`;
@@ -194,14 +256,23 @@ const fable=()=>{
 };
 
 const render=()=>{
-  id=IDS.includes(location.hash.slice(1))?location.hash.slice(1):IDS[0];
+  const hash=location.hash.slice(1);
+  id=IDS.includes(hash)?hash:hash==='punctuation'?'punctuation-1':IDS[0];
   groups=build();
-  const p=PAGES[id],next=IDS[IDS.indexOf(id)+1];
-  $('#nav').innerHTML=IDS.map(k=>`<a href="#${k}" ${k===id?'aria-current="page"':''}>${PAGES[k].nav}</a>`).join('');
-  $('#main').innerHTML=`<h1>${p.title}</h1>`+(id==='punctuation'
-    ?`<p>Three exercises. The last one is a real fable.</p><h2>What is this mark called?</h2><p>Write the name in English.</p>${list('marks','Start again')}
-      <h2>Which mark is missing?</h2><p>Choose the name of the missing mark.</p>${list('sentences','Start again')}
-      <h2>Complete the fable</h2><p>Choose the correct mark for each gap, then check the text.</p><div id="fable">${fable()}</div>`
+  const p=PAGES[id],mine=IDS.filter(k=>groupOf(k)===groupOf(id)),next=mine[mine.indexOf(id)+1];
+  const link=k=>`<a href="#${k}" ${k===id?'aria-current="page"':''}>${PAGES[k].nav}</a>`;
+  $('#nav').innerHTML=Object.entries(GROUPS).map(([g,name])=>{
+    const l=IDS.filter(k=>groupOf(k)===g);
+    return l.length===1?link(l[0]):`<details name="menu"><summary class="${g===groupOf(id)?'on':''}">${name}</summary><div>${l.map(link).join('')}</div></details>`;
+  }).join('');
+  $('#main').innerHTML=(next||mine.length>1?`<small>${GROUPS[groupOf(id)]}, page ${mine.indexOf(id)+1} of ${mine.length}</small>`:'')+`<h1>${p.title}</h1>`+(id==='punctuation-1'
+    ?`<p>Write the name in English.</p>${list('marks','Start again')}`
+    :id==='punctuation-2'
+    ?`<p>Choose the name of the missing mark.</p>${list('sentences','Start again')}`
+    :id==='punctuation-3'
+    ?`<p>Choose the correct mark for each gap, then check the text.</p><div id="fable">${fable()}</div>`
+    :p.sheet
+    ?`<p>${p.sheet.rule}</p><p>Write / between the syllables. A space also works. Then choose the stressed syllable and press Check.</p>${list(id,'Start again')}`
     :id==='listening'
     ?`<p>Three exercises. Press Play, listen, and write what you hear.</p><p id="audio" role="alert" class="score"></p>
       <h2>Nouns</h2>${accents()}${list('nouns','Start again')}
@@ -210,7 +281,8 @@ const render=()=>{
       <div class="bar"><button type="button" data-say="story">Play the whole fable</button><button type="button" class="alt" data-stop="1">Stop</button></div>${list('story','Start again')}`
     :`<p>Write each number in English words. You can write “one hundred and five” or “one hundred five”.</p>${list(id,'New numbers')}`)
     +(next?`<a class="next" href="#${next}">Next: ${PAGES[next].nav}</a>`:'')
-    +(!p.range?'<footer>Fables: Aesop, translated by V. S. Vernon Jones (1912), from Project Gutenberg.'+(id==='listening'?' Voices made with Piper. British voice, and base model of the American voice: Cori Samuel, Hi-Fi TTS dataset (NVIDIA), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Synthetic speech, adapted from the original recordings. American voice: Kathleen, CC0.':'')+'</footer>':'');
+    +(p.sheet?'<footer>Word lists from “Syllable Worksheets”, Teaching Reading Strategies, Pennington Publishing. Answers checked again and corrected with the American Heritage Dictionary, Webster’s Dictionary (1913), Wiktionary and the CMU Pronouncing Dictionary.</footer>':'')
+    +(id==='punctuation-3'||id==='listening'?'<footer>Fables: Aesop, translated by V. S. Vernon Jones (1912), from Project Gutenberg.'+(id==='listening'?' Voices made with Piper. British voice, and base model of the American voice: Cori Samuel, Hi-Fi TTS dataset (NVIDIA), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Synthetic speech, adapted from the original recordings. American voice: Kathleen, CC0.':'')+'</footer>':'');
 };
 const mark=(g,i,a)=>{
   answers(g)[i]=a;save();
@@ -236,6 +308,7 @@ Reply with JSON only: {"correct": true or false, "feedback": "one short, simple 
 };
 const check=async(form,g,i,v)=>{
   const e=groups[g][i];
+  if(e.alts){const k=answers(g)[i]?.k,f=judgeSyllables(v,k,e.alts);return mark(g,i,{v,k,f,s:f?'no':'ok'})}
   if(!e.open)return mark(g,i,{v,s:e.check(v)?'ok':'no'});
   const wait=answers(g)[i]={v};
   form.querySelectorAll('textarea,button:not([type])').forEach(x=>x.disabled=true);
@@ -267,7 +340,7 @@ main.addEventListener('submit',e=>{
 });
 main.addEventListener('input',e=>{
   const f=e.target.closest('form');
-  if(f){const a=answers(f.dataset.g);a[f.dataset.i]={...a[f.dataset.i],v:e.target.value}}
+  if(f){const a=answers(f.dataset.g);a[f.dataset.i]={...a[f.dataset.i],v:e.target.value,k:undefined};const row=f.querySelector('.stress');if(row)row.innerHTML=stressRow(a[f.dataset.i])}
   if(e.target.dataset.gap)answers('fable-'+(store.fable||0))[e.target.dataset.gap]={v:e.target.value};
   save();
 });
@@ -279,6 +352,10 @@ main.addEventListener('click',e=>{
   if(d.accent){
     store.accent=d.accent;save();stop();
     document.querySelectorAll('[data-accent]').forEach(x=>{const on=x.dataset.accent===d.accent;x.className=on?'':'alt';x.setAttribute('aria-pressed',on)});
+  }
+  if(d.stress){
+    answers(g)[i].k=+d.stress;save();
+    b.parentNode.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));
   }
   if(d.pick)mark(g,i,{v:d.pick,s:groups[g][i].check(d.pick)?'ok':'no'});
   if(d.show)mark(g,i,{...answers(g)[i],s:'shown',f:''});
@@ -292,6 +369,9 @@ main.addEventListener('click',e=>{
   });
   if(d.fable||d.freset||d.fcheck||d.fshow){save();$('#fable').innerHTML=fable()}
 });
+const closeMenu=()=>$('nav details[open]')?.removeAttribute('open');
+document.addEventListener('click',e=>{if(!e.target.closest('nav details')||e.target.closest('nav a'))closeMenu()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){const m=$('nav details[open] summary');closeMenu();m?.focus()}});
 addEventListener('hashchange',()=>{stop();render();scrollTo(0,0)});
 render();
 }
