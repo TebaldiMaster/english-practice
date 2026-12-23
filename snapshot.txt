@@ -24,6 +24,10 @@ in on at
 Prepositions
 Time, place and movement.
 Rules and exercises
+go → went
+Simple past
+Was and were, regular and irregular verbs, negatives and questions.
+Rules and exercises
 Vocabulary
 10:15
 Time and scheduling
@@ -47,6 +51,10 @@ Listening
 Aa
 Words and a fable
 Listen to words and a fable in an American or a British accent.
+Exercises
+did?
+Simple past
+Listen to sentences in the simple past, in an American or a British accent.
 Exercises
 
 ## phonetics-rules
@@ -2778,6 +2786,321 @@ go home, not “go to home”.
 between Ana and Leo, but among my friends.
 Next: Multiple choice
 
+## past-1
+Grammar: Simple past, topic 1 of 3
+Simple past: the verb to be
+Explanation 1. Was or were (0/10) 2. Negatives and questions (0/10) 3. Write the sentence (0/10)
+Use was and were to talk about people, places and situations in the past. They are the past forms of am, is and are.
+Affirmative
+Was or were.
+I, he, she, it
+was: I was tired. She was at work. It was cold.
+you, we, they
+were: You were right. We were at home. They were late.
+One person or thing
+My brother was sick. The store was closed.
+Two or more
+Ana and Leo were in Paris. The stores were closed.
+Sources: 1 , 2
+Negative
+Put not after was or were.
+was not
+wasn’t: He wasn’t at school yesterday.
+were not
+weren’t: The keys weren’t on the table.
+Sources: 1 , 2
+Questions
+Was or were comes first.
+Yes or no questions
+Was it expensive? Were you busy?
+With a question word
+Where were you last night? How was the party?
+Short answers
+Yes, I was. No, I wasn’t. Yes, they were. No, they weren’t.
+Sources: 1 , 2
+There was and there were
+Something existed or happened.
+One thing
+There was a problem with my phone.
+Something you cannot count
+There was milk in the fridge.
+Two or more
+There were a lot of people at the party.
+Question
+Was there a bus? Were there any seats?
+Born
+English uses was or were.
+When and where
+I was born in Brazil. She was born in 2001.
+Question
+Where were you born? When was he born?
+Sources: 2
+Be careful
+Do not use did with be: Were you tired? I wasn’t tired. Not “Did you be tired?” or “I didn’t be tired”.
+For age, English uses be, not have: I was ten years old. Not “I had ten years”.
+People is plural: The people were friendly.
+In a short answer with yes, do not use a short form of the subject and verb: Yes, I was.
+Tables
+The verb to be in the simple past
+Subject
+Affirmative
+Negative
+Question
+I
+I was
+I wasn’t
+Was I ...?
+you
+you were
+you weren’t
+Were you ...?
+he, she, it
+he was
+he wasn’t
+Was he ...?
+we
+we were
+we weren’t
+Were we ...?
+they
+they were
+they weren’t
+Were they ...?
+Words for past time
+Word
+Example
+yesterday
+I was at home yesterday.
+last
+We were in Rio last week.
+ago
+She was here ten minutes ago.
+in + year
+They were students in 2015.
+when
+I was shy when I was a child.
+Sources
+The verb be, British Council LearnEnglish
+Was and were: past simple of be, Test-English
+Next: 1. Was or were
+
+## past-2
+Grammar: Simple past, topic 2 of 3
+Simple past: action verbs
+Explanation 1. Regular verbs (0/10) 2. Irregular verbs (0/10) 3. Mixed practice (0/10)
+Use the simple past for finished actions. Regular verbs end in -ed. Irregular verbs have their own forms, and you need to learn them.
+Affirmative
+One form for all persons.
+Regular
+I worked, you worked, she worked, they worked.
+Irregular
+I went, you went, she went, they went.
+A finished action
+We watched a movie last night.
+Sources: 1
+Regular verbs
+How to write -ed .
+Most verbs
+add -ed : work, worked. play, played.
+The verb ends in e
+add -d : live, lived. like, liked.
+Consonant + y
+change y to -ied : study, studied. try, tried.
+One short stressed vowel + one consonant
+double the consonant: stop, stopped. plan, planned.
+Never double w, x or y
+show, showed. fix, fixed. play, played.
+Travel, cancel
+one l in American English, traveled. Two in British English, travelled.
+Sources: 4
+Regular verbs
+How to say -ed .
+After a voiceless sound
+/t/: worked, stopped, watched, finished.
+After a voiced sound
+/d/: played, called, lived, studied.
+After /t/ or /d/
+/ɪd/, one more syllable: wanted, needed, visited.
+Sources: 3
+Irregular verbs
+Learn the form.
+The vowel changes
+get, got. come, came. write, wrote. see, saw.
+The end is -ought or -aught
+buy, bought. think, thought. bring, brought. teach, taught.
+No change
+put, put. cut, cut. read, read (the past sounds like “red”).
+A very different form
+go, went.
+Sources: 1 , 2
+Negative
+Did not (didn’t) + base verb.
+All verbs, all persons
+I didn’t work. She didn’t go.
+The verb does not change
+He didn’t see me. Not “He didn’t saw me”.
+Sources: 1
+Questions
+Did + subject + base verb.
+Yes or no questions
+Did you like it? Did she call?
+With a question word
+Where did they go? What did you eat?
+Short answers
+Yes, I did. No, she didn’t.
+Sources: 1
+Be careful
+The past is already in did, so the other verb stays in the base form: Did you go? Not “Did you went?”
+Do not add a syllable to worked or lived. They have one syllable: /wɜːɹkt/, /lɪvd/.
+Visit becomes visited, with one t, because the stress is on the first syllable.
+When who or what is the subject, do not use did: Who called you? What happened?
+Tables
+Common irregular verbs
+Base verb
+Past
+Example
+be
+was, were
+I was at home.
+have
+had
+We had lunch at noon.
+do
+did
+I did my homework.
+say
+said
+She said hello.
+go
+went
+They went home.
+get
+got
+I got up early.
+make
+made
+He made a cake.
+know
+knew
+I knew the answer.
+think
+thought
+I thought about it.
+take
+took
+We took the bus.
+see
+saw
+I saw a movie.
+come
+came
+She came to class.
+give
+gave
+He gave me a book.
+find
+found
+I found my keys.
+tell
+told
+She told me a story.
+leave
+left
+We left at six.
+eat
+ate
+I ate pizza.
+drink
+drank
+He drank water.
+buy
+bought
+I bought a shirt.
+write
+wrote
+She wrote an email.
+read
+read
+I read that book.
+lose
+lost
+He lost his phone.
+break
+broke
+They broke the window.
+win
+won
+Our team won.
+Sources
+Past simple, British Council LearnEnglish
+Irregular verbs, British Council LearnEnglish
+-ed endings, Tools for Clear Speech, Baruch College
+Past simple: regular and irregular verbs, Test-English
+Next: 1. Regular verbs
+
+## past-3
+Grammar: Simple past, topic 3 of 3
+Simple past: to be and action verbs together
+Explanation 1. Was, were or did (0/10) 2. Complete the story (0/10) 3. Write the sentence (0/10)
+First find the main verb. If it is be, use was or were. If it is another verb, use its past form, or did with the base verb.
+Affirmative
+Be or an action verb.
+A state, a place or a description
+was, were: The food was good. We were hungry.
+An action or event
+the past form: We ate fish. They arrived at eight.
+Both in one sentence
+I was tired, so I went home.
+Sources: 1 , 2
+Negative
+Two different ways.
+be
+was or were + not: I wasn’t at work.
+Other verbs
+didn’t + base verb: I didn’t work.
+Sources: 1 , 2
+Questions
+Two different ways.
+be
+was or were + subject: Were you tired? Where were you?
+Other verbs
+did + subject + base verb: Did you sleep? Where did you go?
+Sources: 1 , 2
+Short answers
+Repeat the first word of the question.
+Were you late?
+Yes, I was. No, I wasn’t.
+Did you call her?
+Yes, I did. No, I didn’t.
+Be careful
+Do not put was or were before a base verb: I went. Not “I was go”.
+Do not use did and was together: She wasn’t happy. Not “She didn’t was happy”.
+Do can be the main verb too: What did you do? I didn’t do my homework.
+Tables
+Be and action verbs
+Form
+To be
+Action verb
+Affirmative
+She was late.
+She arrived late.
+Negative
+She wasn’t late.
+She didn’t arrive late.
+Question
+Was she late?
+Did she arrive late?
+Question word
+Why was she late?
+Why did she arrive late?
+Short answer
+Yes, she was.
+Yes, she did.
+Sources
+The verb be, British Council LearnEnglish
+Past simple, British Council LearnEnglish
+Next: 1. Was, were or did
+
 ## time-1
 Vocabulary: Time and scheduling, topic 1 of 5
 Clock times and parts of the day
@@ -5178,6 +5501,231 @@ Down came the cheese, of course, and the Fox, snatching it up, said, “You have
 In other words: The cheese fell, the fox took it and said the crow was not clever.
 Fables: Aesop, translated by V. S. Vernon Jones (1912), from Project Gutenberg. Voices made with Piper. British voice, and base model of the American voice: Cori Samuel, Hi-Fi TTS dataset (NVIDIA), CC BY 4.0 . Synthetic speech, adapted from the original recordings. American voice: Kathleen, CC0.
 
+## listenpast-1
+Listening: Simple past, page 1 of 3
+Simple past, the verb to be: which word do you hear?
+Press Play, listen, and choose the word that you hear. The rules of was and were can help you.
+Accent:
+American
+British
+0 of 10 correct
+Start again
+Sentence 1
+Play
+Play slower
+I at home last night.
+was
+were
+wasn’t
+weren’t
+Answer: wasn’t. Listen for the /n/ of n’t. The negative is also stronger and longer.
+Sentence 2
+Play
+Play slower
+They angry with me.
+was
+were
+wasn’t
+weren’t
+Answer: were. “Were” is short and weak, with no /n/ sound.
+Sentence 3
+Play
+Play slower
+The hotel expensive.
+was
+were
+wasn’t
+weren’t
+Answer: was. “Was” is short and weak, with no /n/ sound.
+Sentence 4
+Play
+Play slower
+We in the same class.
+was
+were
+wasn’t
+weren’t
+Answer: weren’t. Listen for the /n/ of n’t. The negative is also stronger and longer.
+Sentence 5
+Play
+Play slower
+It a good idea.
+was
+were
+wasn’t
+weren’t
+Answer: was. “Was” is short and weak, and its /z/ joins the next vowel.
+Sentence 6
+Play
+Play slower
+My shoes under the bed.
+was
+were
+wasn’t
+weren’t
+Answer: weren’t. Listen for the /n/ of n’t. The negative is also stronger and longer.
+Sentence 7
+Play
+Play slower
+He at the meeting.
+was
+were
+wasn’t
+weren’t
+Answer: wasn’t. Listen for the /n/ of n’t. The negative is also stronger and longer.
+Sentence 8
+Play
+Play slower
+You early today.
+was
+were
+wasn’t
+weren’t
+Answer: were. “Were” is short and weak, with no /n/ sound.
+Sentence 9
+Play
+Play slower
+The teachers in the room.
+was
+were
+wasn’t
+weren’t
+Answer: were. “Were” is short and weak, with no /n/ sound.
+Sentence 10
+Play
+Play slower
+The movie interesting.
+was
+were
+wasn’t
+weren’t
+Answer: wasn’t. Listen for the /n/ of n’t. The negative is also stronger and longer.
+Next: 2. Action verbs
+Voices made with Piper. British voice, and base model of the American voice: Cori Samuel, Hi-Fi TTS dataset (NVIDIA), CC BY 4.0 . Synthetic speech, adapted from the original recordings. American voice: Kathleen, CC0.
+
+## listenpast-2
+Listening: Simple past, page 2 of 3
+Simple past, action verbs: write the verb
+Press Play, listen, and write the missing verb. There are regular and irregular verbs. The rules of action verbs can help you.
+Accent:
+American
+British
+0 of 10 correct
+Start again
+Sentence 1
+Play
+Play slower
+She the door and sat down.
+Answer: closed. Regular. The -ed sounds like /d/.
+Sentence 2
+Play
+Play slower
+We all night.
+Answer: listened. Regular. The -ed sounds like /d/, and the t has no sound.
+Sentence 3
+Play
+Play slower
+He a good question.
+Answer: asked. Regular. The -ed sounds like /t/.
+Sentence 4
+Play
+Play slower
+They for the bus in the rain.
+Answer: waited. Regular. After /t/, the -ed sounds like /ɪd/.
+Sentence 5
+Play
+Play slower
+I all the rooms on Saturday.
+Answer: cleaned. Regular. The -ed sounds like /d/.
+Sentence 6
+Play
+Play slower
+He his wallet at the hotel.
+Answer: left. Irregular: leave, left.
+Sentence 7
+Play
+Play slower
+She me a funny story.
+Answer: told. Irregular: tell, told.
+Sentence 8
+Play
+Play slower
+We a small restaurant near the station.
+Answer: found. Irregular: find, found.
+Sentence 9
+Play
+Play slower
+I that book two years ago.
+Answer: read. Irregular: the spelling is the same, but the past sounds like “red”.
+Sentence 10
+Play
+Play slower
+My team the game.
+Answer: won. Irregular: win, won. It sounds the same as “one”.
+Next: 3. Write the sentence
+Voices made with Piper. British voice, and base model of the American voice: Cori Samuel, Hi-Fi TTS dataset (NVIDIA), CC BY 4.0 . Synthetic speech, adapted from the original recordings. American voice: Kathleen, CC0.
+
+## listenpast-3
+Listening: Simple past, page 3 of 3
+Simple past, to be and action verbs: write the sentence
+Press Play, listen, and write the whole sentence. The words on each card are in the sentence, but the verbs are in the base form. The rules can help you.
+Accent:
+American
+British
+0 of 10 correct
+Start again
+Sentence 1
+Play
+Play slower
+store / be
+Answer: The store was closed on Sunday.
+Sentence 2
+Play
+Play slower
+have / time
+Answer: We didn’t have time for lunch. After “didn’t”, use the base verb.
+Sentence 3
+Play
+Play slower
+go / night
+Answer: Where did you go last night? In fast speech, “did you” can sound like /dɪdʒə/.
+Sentence 4
+Play
+Play slower
+be / tired / stay
+Answer: I was tired, so I stayed home.
+Sentence 5
+Play
+Play slower
+be / airport
+Answer: They weren’t at the airport.
+Sentence 6
+Play
+Play slower
+be / test / difficult
+Answer: Was the test difficult? In questions with be, “was” comes first.
+Sentence 7
+Play
+Play slower
+buy / shirt
+Answer: She bought a blue shirt.
+Sentence 8
+Play
+Play slower
+eat / drink
+Answer: We ate fish and drank juice.
+Sentence 9
+Play
+Play slower
+see / happy
+Answer: He was happy when he saw her.
+Sentence 10
+Play
+Play slower
+be / late / miss
+Answer: We were late and missed the train. The -ed of “missed” sounds like /t/.
+Voices made with Piper. British voice, and base model of the American voice: Cori Samuel, Hi-Fi TTS dataset (NVIDIA), CC BY 4.0 . Synthetic speech, adapted from the original recordings. American voice: Kathleen, CC0.
+
 ## prepositions-1-quiz
 Grammar: Prepositions, topic 1 of 5
 Prepositions of time: at, in, on
@@ -5932,6 +6480,385 @@ from
 towards / toward
 Answer: towards / toward
 
+## past-1-1
+Grammar: Simple past, topic 1 of 3
+Simple past: the verb to be
+Explanation 1. Was or were (0/10) 2. Negatives and questions (0/10) 3. Write the sentence (0/10)
+Was or were?
+Choose the correct form of the verb to be.
+0 of 10 correct
+Start again
+I very tired last night.
+was
+were
+Answer: was. Use “was” with I, he, she and it.
+You right about the movie.
+was
+were
+Answer: were. Use “were” with you, we and they.
+My parents at work yesterday morning.
+was
+were
+Answer: were. My parents = they.
+The weather beautiful on Sunday.
+was
+were
+Answer: was. The weather = it.
+Ana and I in the same class in 2019.
+was
+were
+Answer: were. Ana and I = we.
+My first teacher very kind.
+was
+were
+Answer: was. My first teacher = he or she.
+The stores closed on Monday.
+was
+were
+Answer: were. The stores = they.
+There a lot of people at the party.
+was
+were
+Answer: were. “People” is plural.
+There a problem with my phone.
+was
+were
+Answer: was. One problem, so use “there was”.
+The children happy with their presents.
+was
+were
+Answer: were. “Children” is the plural of “child”.
+Next: 2. Negatives and questions
+
+## past-1-2
+Grammar: Simple past, topic 1 of 3
+Simple past: the verb to be
+Explanation 1. Was or were (0/10) 2. Negatives and questions (0/10) 3. Write the sentence (0/10)
+To be: negatives, questions and short answers
+Choose the correct word.
+0 of 10 correct
+Start again
+He at school yesterday. He was sick.
+didn’t
+wasn’t
+weren’t
+Answer: wasn’t. “He” goes with “was”. Do not use “did” with be.
+We hungry, so we didn’t eat.
+didn’t
+wasn’t
+weren’t
+Answer: weren’t. “We” goes with “were”. Do not use “did” with be.
+you at home last night?
+Did
+Was
+Were
+Answer: Were. In questions with be, “was” or “were” comes first.
+“Was the test difficult?” “No, it .”
+didn’t
+wasn’t
+weren’t
+Answer: wasn’t. The question has “was”, so the answer has “wasn’t”.
+“Were they late?” “Yes, they .”
+did
+was
+were
+Answer: were. The question has “were”, so the answer has “were”.
+Where your brother last weekend?
+did
+was
+were
+Answer: was. Your brother = he.
+How your vacation?
+did
+was
+were
+Answer: was. Your vacation = it.
+Why you angry yesterday?
+did
+was
+were
+Answer: were. “You” always goes with “were”.
+there any good restaurants near the hotel?
+Did
+Was
+Were
+Answer: Were. “Restaurants” is plural, so use “were there”.
+When you born?
+did
+was
+were
+Answer: were. English uses be: I was born, you were born.
+Next: 3. Write the sentence
+
+## past-1-3
+Grammar: Simple past, topic 1 of 3
+Simple past: the verb to be
+Explanation 1. Was or were (0/10) 2. Negatives and questions (0/10) 3. Write the sentence (0/10)
+Write sentences with was and were
+Use the words, in the same order, and the form in parentheses to write a complete sentence or question. Short forms, such as wasn’t, are also correct.
+0 of 10 correct
+Start again
+she / at work / yesterday (affirmative)
+Answer: She was at work yesterday
+we / late / for class (negative)
+Answer: We were not late for class / We weren’t late for class
+you / at home / last night (question)
+Answer: Were you at home last night. In questions, “were” comes first.
+the movie / very good (affirmative)
+Answer: The movie was very good
+they / in New York / last year (question)
+Answer: Were they in New York last year. In questions, “were” comes first.
+I / born / in Brazil (affirmative)
+Answer: I was born in Brazil. English uses be with “born”.
+the tickets / expensive (negative)
+Answer: The tickets were not expensive / The tickets weren’t expensive. The tickets = they.
+where / you / yesterday morning (question)
+Answer: Where were you yesterday morning. The question word comes first, and then “were”.
+it / cold / last night (negative)
+Answer: It was not cold last night / It wasn’t cold last night
+my grandparents / teachers (affirmative)
+Answer: My grandparents were teachers. My grandparents = they.
+Next: 2. Action verbs
+
+## past-2-1
+Grammar: Simple past, topic 2 of 3
+Simple past: action verbs
+Explanation 1. Regular verbs (0/10) 2. Irregular verbs (0/10) 3. Mixed practice (0/10)
+Regular verbs
+Write the verb in parentheses in the simple past.
+0 of 10 correct
+Start again
+We a movie last night. (watch)
+Answer: watched. Add -ed. It sounds like /t/, with no extra syllable.
+She in this office for two years. (work)
+Answer: worked. Add -ed. It sounds like /t/, with no extra syllable.
+I my homework before dinner. (finish)
+Answer: finished. Add -ed. It sounds like /t/, with no extra syllable.
+They soccer on Saturday. (play)
+Answer: played. Vowel + y: add -ed. It sounds like /d/.
+He hard for the test. (study)
+Answer: studied. Consonant + y: change y to -ied. It sounds like /d/.
+The bus in front of the school. (stop)
+Answer: stopped. Double the p. The -ed sounds like /t/.
+We in Chicago when I was a child. (live)
+Answer: lived. The verb ends in e, so add -d. It sounds like /d/.
+I a glass of water. (want)
+Answer: wanted. After /t/, the -ed sounds like /ɪd/, one more syllable.
+My mother me this morning. (call)
+Answer: called. Add -ed. It sounds like /d/, with no extra syllable.
+They a trip to Bahia. (plan)
+Answer: planned. Double the n. The -ed sounds like /d/.
+Next: 2. Irregular verbs
+
+## past-2-2
+Grammar: Simple past, topic 2 of 3
+Simple past: action verbs
+Explanation 1. Regular verbs (0/10) 2. Irregular verbs (0/10) 3. Mixed practice (0/10)
+Irregular verbs
+Write the verb in parentheses in the simple past. The table on the explanation page has all of them.
+0 of 10 correct
+Start again
+We to the beach on Sunday. (go)
+Answer: went. The past of “go” is a very different word.
+I coffee and bread for breakfast. (have)
+Answer: had. “Had” is the past for all persons.
+She an old friend at the mall. (see)
+Answer: saw. see, saw.
+They a new car last month. (buy)
+Answer: bought. The letters gh have no sound.
+My father a cake for my birthday. (make)
+Answer: made. “Made” sounds the same as “maid”.
+I the bus to work yesterday. (take)
+Answer: took. “Took” has the same vowel as “book”.
+He home late last night. (come)
+Answer: came. “Came” has the same vowel as “name”.
+We pizza for dinner. (eat)
+Answer: ate. In American English, “ate” sounds the same as “eight”.
+I up at six this morning. (get)
+Answer: got. “Get up” is to leave your bed.
+She me a long email. (write)
+Answer: wrote. The letter w has no sound here.
+Next: 3. Mixed practice
+
+## past-2-3
+Grammar: Simple past, topic 2 of 3
+Simple past: action verbs
+Explanation 1. Regular verbs (0/10) 2. Irregular verbs (0/10) 3. Mixed practice (0/10)
+Regular and irregular verbs together
+Choose the correct form. There are affirmative sentences, negatives and questions.
+0 of 10 correct
+Start again
+She French last year.
+studied
+studies
+studyed
+Answer: studied. Consonant + y: change y to -ied.
+I my keys yesterday.
+lose
+losed
+lost
+Answer: lost. “Lose” is irregular: lose, lost.
+He didn’t to the party.
+go
+goes
+went
+Answer: go. After “didn’t”, use the base verb.
+Did you the game last night?
+watch
+watched
+watches
+Answer: watch. After “did” + subject, use the base verb.
+They the window last week.
+break
+breaked
+broke
+Answer: broke. “Break” is irregular: break, broke.
+We our grandparents last weekend.
+visit
+visited
+visitted
+Answer: visited. The stress is on the first syllable, so do not double the t.
+What did she about the movie?
+said
+say
+says
+Answer: say. After “did” + subject, use the base verb.
+I him, so I didn’t say hello.
+didn’t saw
+didn’t see
+don’t saw
+Answer: didn’t see. The negative is didn’t + base verb.
+they arrive on time yesterday?
+Did
+Do
+Were
+Answer: Did. “Arrive” is an action verb in the past, so use “did”.
+Where did you that jacket?
+bought
+buy
+buys
+Answer: buy. After “did” + subject, use the base verb.
+Next: 3. To be and action verbs
+
+## past-3-1
+Grammar: Simple past, topic 3 of 3
+Simple past: to be and action verbs together
+Explanation 1. Was, were or did (0/10) 2. Complete the story (0/10) 3. Write the sentence (0/10)
+Was, were or did?
+Look at the main verb and choose the correct word.
+0 of 10 correct
+Start again
+you tired after the trip?
+Did
+Was
+Were
+Answer: Were. “Tired” is not a verb, so the question needs be.
+you sleep well last night?
+Did
+Was
+Were
+Answer: Did. “Sleep” is an action verb, so use “did”.
+Where your parents go on vacation?
+did
+was
+were
+Answer: did. The main verb is “go”, so use “did”.
+Where your parents yesterday afternoon?
+did
+was
+were
+Answer: were. There is no other verb, so use be.
+I at work yesterday. It was a holiday.
+didn’t
+wasn’t
+weren’t
+Answer: wasn’t. “At work” is a place, so use be.
+I work yesterday. It was a holiday.
+didn’t
+wasn’t
+weren’t
+Answer: didn’t. Here “work” is an action verb, so use “didn’t”.
+They like the food.
+didn’t
+wasn’t
+weren’t
+Answer: didn’t. The main verb is “like”, so use “didn’t”.
+The food very good.
+didn’t
+wasn’t
+weren’t
+Answer: wasn’t. “Good” is not a verb, so use be.
+“Did you call her?” “Yes, I .”
+did
+was
+were
+Answer: did. The question has “did”, so the answer has “did”.
+“Was the train late?” “Yes, it .”
+did
+was
+were
+Answer: was. The question has “was”, so the answer has “was”.
+Next: 2. Complete the story
+
+## past-3-2
+Grammar: Simple past, topic 3 of 3
+Simple past: to be and action verbs together
+Explanation 1. Was, were or did (0/10) 2. Complete the story (0/10) 3. Write the sentence (0/10)
+Complete the story: my birthday
+The ten sentences tell one story. Read them in order and write each verb in the simple past.
+0 of 10 correct
+Start again
+Last Saturday my birthday. (be)
+Answer: was. Last Saturday = it.
+My friends me to a restaurant near the beach. (take)
+Answer: took. “Take” is irregular.
+We at eight, and it was full. (arrive)
+Answer: arrived. The verb ends in e, so add -d.
+We very hungry, so we asked for a table. (be)
+Answer: were. “We” goes with “were”.
+The waiter us a table by the window. (give)
+Answer: gave. “Give” is irregular.
+I fish and rice. (order)
+Answer: ordered. The stress is on the first syllable, so do not double the r.
+The food great, but the music was too loud. (be)
+Answer: was. The food = it.
+After dinner, my friends a cake to the table. (bring)
+Answer: brought. “Bring” is irregular, like “buy” and “think”.
+They “Happy Birthday”, and I was a little shy. (sing)
+Answer: sang. “Sing” is irregular.
+We were tired, but we a wonderful night. (have)
+Answer: had. “Have” is irregular.
+Next: 3. Write the sentence
+
+## past-3-3
+Grammar: Simple past, topic 3 of 3
+Simple past: to be and action verbs together
+Explanation 1. Was, were or did (0/10) 2. Complete the story (0/10) 3. Write the sentence (0/10)
+Write sentences with be and action verbs
+Use the words, in the same order, and the form in parentheses to write a complete sentence or question. Short forms, such as didn’t, are also correct.
+0 of 10 correct
+Start again
+you / see / the game (question)
+Answer: Did you see the game. “See” is an action verb here: did + subject + base verb.
+he / be / at the office (negative)
+Answer: He was not at the office / He wasn’t at the office
+they / come / to class (negative)
+Answer: They did not come to class / They didn’t come to class. After “didn’t”, use the base verb.
+what time / you / get up (question)
+Answer: What time did you get up. The question word comes first, and then “did”.
+the rooms / be / clean (question)
+Answer: Were the rooms clean. The rooms = they. Do not use “did” with be.
+I / know / the answer (negative)
+Answer: I did not know the answer / I didn’t know the answer. After “didn’t”, use the base verb.
+she / leave / early (affirmative)
+Answer: She left early. “Leave” is irregular.
+why / they / be / late (question)
+Answer: Why were they late. Do not use “did” with be.
+we / do / our homework (affirmative)
+Answer: We did our homework. Here “did” is the main verb.
+how / be / your weekend (question)
+Answer: How was your weekend. Your weekend = it.
+
 ## time-1-1
 Vocabulary: Time and scheduling, topic 1 of 5
 Clock times and parts of the day
@@ -6009,12 +6936,12 @@ Answer: 9:05. “Oh” is the zero.
 2:15 p.m.
 8:15 p.m.
 8:50 p.m.
-Answer: 8:15 p.m.. Airports often use the 24-hour clock: 20:15.
+Answer: 8:15 p.m. Airports often use the 24-hour clock: 20:15.
 “It’s midnight.”
 11 p.m.
 12 a.m.
 12 p.m.
-Answer: 12 a.m.. 12 p.m. is noon.
+Answer: 12 a.m. 12 p.m. is noon.
 “It’s twenty-five after three.”
 2:35
 3:25
@@ -6064,12 +6991,12 @@ At 7 p.m., you arrive at a restaurant. What do you say?
 Good evening!
 Good morning!
 Good night!
-Answer: Good evening!. “Good evening” is a greeting.
+Answer: Good evening! “Good evening” is a greeting.
 At 11 p.m., you leave your friend’s house. What do you say?
 Good afternoon!
 Good evening!
 Good night!
-Answer: Good night!. Say “good night” when you leave or go to bed.
+Answer: Good night! Say “good night” when you leave or go to bed.
 I like to study night.
 at
 in
@@ -6250,7 +7177,7 @@ at
 for
 to
 Answer: to. The form is be + going to + verb.
-_ you going to invite them?
+you going to invite them?
 Are
 Do
 Will
@@ -6465,7 +7392,7 @@ commitment
 deadline
 schedule
 Answer: schedule. “My schedule is full this week.”
-“When _?” “At 10:30 a.m.”
+“When ?” “At 10:30 a.m.”
 the meeting will be
 will be the meeting
 will the meeting be
@@ -6514,17 +7441,17 @@ When is the deadline for the report?
 on Friday at five p.m.
 on Friday at noon
 on Thursday at five p.m.
-Answer: on Friday at five p.m.. “Due” shows the deadline.
+Answer: on Friday at five p.m. “Due” shows the deadline.
 “Ana, are you free on Thursday morning?”
 No, I have a meeting.
 No, I’ll be at the gym.
 Yes, I am.
-Answer: Yes, I am.. The gym is in the evening.
+Answer: Yes, I am. The gym is in the evening.
 “Ana, can we have lunch on Wednesday?”
 Sorry, I have a class.
 Sorry, I’ll be at the dentist.
 Yes, that works for me.
-Answer: Yes, that works for me.. She is free on Wednesday.
+Answer: Yes, that works for me. She is free on Wednesday.
 The team meeting moves to one hour later. When is it now?
 at 10:45
 at 11:15
@@ -6639,7 +7566,7 @@ What do you say on January 1?
 Happy New Year!
 Happy birthday!
 Merry Christmas!
-Answer: Happy New Year!. You can also say it at midnight on December 31.
+Answer: Happy New Year! You can also say it at midnight on December 31.
 We have a family dinner Christmas Day.
 at
 in
@@ -8228,7 +9155,7 @@ Rules for sounds 1. Minimal pairs 2. From IPA to words 3. Voice, place and manne
 Phonology
 Syllabification Rules for syllabification How to find the stress 1. Closed syllables 2. Open syllables 3. Silent final e 4. Vowel teams 5. Vowels with r 6. Double consonants 7. Word endings 8. The weak vowel (schwa) 9. Consonant + le 10. Vowel changes 11. Consonant changes 12. Stress changes 13. Prefixes 14. Suffixes Syllable weight Rules for syllable weight 1. Open or closed? 2. Light, heavy, super-heavy 3. Sonority and weight Connected speech Rules for connected speech 1. Which sound joins them? 2. Disappear, link or lengthen? 3. Find the words
 Grammar
-1. Time: at, in, on 2. Place: at, in, on 3. since, for, from 4. until, by 5. Movement, between, among
+Prepositions 1. Time: at, in, on 2. Place: at, in, on 3. since, for, from 4. until, by 5. Movement, between, among Simple past 1. The verb to be 2. Action verbs 3. To be and action verbs
 Vocabulary
 1. Clock times and parts of the day 2. Days, months, seasons and dates 3. The future 4. Appointments and schedules 5. Holidays and vacations
 Numbers and math
@@ -8236,6 +9163,7 @@ Numbers Rules for numbers 0 to 99 100 to 999 1,000 to 2,999 Math Rules for math 
 Writing
 Rules and names of the marks 1. Name the marks 2. The missing mark 3. Complete the fable 4. Mixed practice 1 5. Mixed practice 2 6. Mixed practice 3 7. Mixed practice 4 8. Mixed practice 5 9. Mixed practice 6 10. Mixed practice 7 11. Mixed practice 8 12. Mixed practice 9 13. Mixed practice 10
 Listening
+Words and a fable Listening Simple past 1. Was, were, wasn’t, weren’t 2. Action verbs 3. Write the sentence
 
 ## recordings
 us/about.wav f552ce0b19a8
@@ -8284,6 +9212,36 @@ us/name.wav 313546eb5a51
 us/napkin.wav 4dececadc589
 us/night.wav d471bbee10b0
 us/paid.wav 660d7cb8f386
+us/past-1-1.wav d22375d195bb
+us/past-1-10.wav 01d07ed421e3
+us/past-1-2.wav b36f37dc79ae
+us/past-1-3.wav 3ad66b796ffd
+us/past-1-4.wav 9867c84db0fa
+us/past-1-5.wav 12d27505259b
+us/past-1-6.wav bb88aabb96f0
+us/past-1-7.wav 9a135a7ae915
+us/past-1-8.wav a2763ef229f8
+us/past-1-9.wav c60b4cfc5bf8
+us/past-2-1.wav e224fede1fcf
+us/past-2-10.wav 39cdfabe5b82
+us/past-2-2.wav 2df43ac493de
+us/past-2-3.wav de8bafb5b40b
+us/past-2-4.wav 25ad942ed24e
+us/past-2-5.wav 2cecbff7ae51
+us/past-2-6.wav f5935b0f9b41
+us/past-2-7.wav 09d47a39d5cb
+us/past-2-8.wav 35ce059923c8
+us/past-2-9.wav b724e890a970
+us/past-3-1.wav c0f752a05cae
+us/past-3-10.wav 29df1b1ebf5d
+us/past-3-2.wav a54cf3b58673
+us/past-3-3.wav ec049930208d
+us/past-3-4.wav 8e0c6e20eed8
+us/past-3-5.wav 32be51b78d40
+us/past-3-6.wav e71ea167886c
+us/past-3-7.wav 8fbef893d86e
+us/past-3-8.wav 5c6cbbc7df99
+us/past-3-9.wav 3330df2ff7dc
 us/phone.wav 505fb9ae694e
 us/play.wav 2262f1c41ee6
 us/pleasure.wav a6c951703ea4
@@ -8362,6 +9320,36 @@ gb/name.wav 8fd5137e0b24
 gb/napkin.wav 0857a57692f7
 gb/night.wav abdc38b29c9a
 gb/paid.wav f04d9995f200
+gb/past-1-1.wav bf0ef1320901
+gb/past-1-10.wav 6ac9afb90751
+gb/past-1-2.wav 39af343e1009
+gb/past-1-3.wav 8e165b5621ea
+gb/past-1-4.wav 58c39f48ead9
+gb/past-1-5.wav e60b09e20f41
+gb/past-1-6.wav 6495db56a9a6
+gb/past-1-7.wav a68b07062444
+gb/past-1-8.wav dbad67345d7d
+gb/past-1-9.wav e8567ea06064
+gb/past-2-1.wav 5403370b26f4
+gb/past-2-10.wav b9aefc5f2a97
+gb/past-2-2.wav fb7ce754ffb4
+gb/past-2-3.wav 997ffc3729ee
+gb/past-2-4.wav 4928c53bdc79
+gb/past-2-5.wav 6b47d3b43f24
+gb/past-2-6.wav 1b22d71a8e99
+gb/past-2-7.wav 79e1843096a6
+gb/past-2-8.wav 111ed29da60d
+gb/past-2-9.wav 40a9fc708cf8
+gb/past-3-1.wav de8b69ad74c9
+gb/past-3-10.wav 44abe7245305
+gb/past-3-2.wav 3931c843d4ed
+gb/past-3-3.wav 47b740fc4f9d
+gb/past-3-4.wav 379febbbaabe
+gb/past-3-5.wav 9bc7893fe392
+gb/past-3-6.wav 91524c967215
+gb/past-3-7.wav a1dfe0c6b823
+gb/past-3-8.wav bbe35aa78a66
+gb/past-3-9.wav 6c97476ce26e
 gb/phone.wav 7fc34e5e7c1b
 gb/play.wav 65f9f1d6be5c
 gb/pleasure.wav e1ad2a0c96d7

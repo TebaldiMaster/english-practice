@@ -9,6 +9,11 @@ from piper import PiperVoice, SynthesisConfig
 
 # Alone, these are read weak and clipped, so give the stressed sounds.
 STRESSED = {"they": "[[ðˈeɪ.]]", "she": "[[ʃˈiː.]]", "them": "[[ðˈɛm.]]"}
+# The past of "read", which the voices say like the present.
+STRESSED["I read that book two years ago."] = "I [[ɹˈɛd]] that book two years ago."
+# Weren’t is read too weak in a sentence and sounds like "went".
+for t in ["We weren’t in the same class.", "My shoes weren’t under the bed.", "They weren’t at the airport."]:
+    STRESSED[t] = t.replace("weren’t", "[[wˈɜːnt]]")
 if "en_US" in sys.argv[1]:
     STRESSED["teacher"] = "[[tˈiːtʃɚɹ.]]"  # a clearer American final r
 js = """const s=require('fs').readFileSync('index.html','utf8').match(/\\/\\/ --- logic[^\\n]*\\n([\\s\\S]*?)\\/\\/ --- end logic/)[1];

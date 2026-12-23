@@ -80,10 +80,10 @@ for(const [k,g] of Object.entries(GUIDES)){
 }
 // Semi-vowels can be in the nucleus, but only in a diphthong.
 for(const k of ['syllables-rules','weight-rules'])assert(/^yes, but only together with a vowel/.test(GUIDES[k].tables[0][2][1][2]),k);
-// The five topics with three exercise pages each.
-assert.equal(Object.keys(SETS).length,29);
+// The topics with three exercise pages for each subject.
+assert.equal(Object.keys(SETS).length,41);
 for(const [k,s] of Object.entries(SETS)){
-  assert.equal(s.items.length,10,k);assert(GUIDES[k.split('-')[0]+'-rules']||GUIDES[k.slice(0,-2)].sub,k);
+  assert.equal(s.items.length,10,k);assert(GUIDES[k.split('-')[0]+'-rules']||GUIDES[k.slice(0,-2)]?.sub||k.startsWith('listenpast-'),k);
   assert.equal(new Set(s.items.map(e=>e.ask)).size,10,k);
   for(const e of s.items){
     if(e.sounds){const ok=e.sounds.map(x=>x.right);assert(judgeSounds(ok,e.sounds)===''&&judgeSounds(ok.slice(1),e.sounds)&&e.note&&e.sounds.every((x,n)=>new Set(x.options).size===3&&x.options.filter(o=>!judgeSounds(ok.with(n,o),e.sounds)).length===1),e.ask)}
@@ -97,6 +97,10 @@ assert.equal(new Set(used).size,used.length);
 const ask=(k,n)=>SETS[k].items[n-1].check;
 for(const [k,n,v] of [['time-1-1',3,'a quarter past ten'],['time-1-1',5,'ten minutes after six'],['time-1-1',1,'three oclock'],['time-1-1',4,'a quarter till nine'],['time-2-1',7,'two thousand twenty-six'],['time-2-1',8,'the 4th of July'.replace('4th','fourth')],['math-1',1,'One plus one is two'],['math-1',4,'twelve divided by two is equal to six'],['math-1',5,"two plus two isn't equal to five"],['math-1',5,'two plus two doesn’t equal five'],['math-1',3,'two multiplied by three is six'],['math-2',1,'a half'],['math-2',10,'twenty five per cent'],['connected-3',7,'What is it?'],['time-3-3',5,"He won't be late."],['time-3-3',6,'are you going to travel in July?'],['time-5-3',6,'the thirty first of october'],['time-2-2',4,'Saturday and Sunday']])assert(ask(k,n)(v),v);
 for(const [k,n,v] of [['time-1-1',4,'quarter to eight'],['time-1-1',5,'six past ten'],['time-1-1',3,'10:15'],['math-1',5,'two plus two equals five'],['math-1',6,'three is greater than seven'],['math-2',8,'nine point eighteen'],['math-2',1,'one second'],['time-2-1',2,'twelveth'],['time-3-3',8,'the train leave at six'],['time-3-3',5,'he will be late']])assert(!ask(k,n)(v),v);
+// In grammar and dictation, small words and apostrophes count, but the type of apostrophe and the final mark do not.
+for(const [k,n,v] of [['past-1-3',2,"we weren't late for class"],['past-1-3',3,'Were you at home last night?'],['past-3-3',3,'They didn`t come to class.'],['listenpast-3',3,'where did you go last night']])assert(ask(k,n)(v),v);
+for(const [k,n,v] of [['past-3-2',4,'we’re'],['past-1-3',2,'We werent late for class'],['past-3-3',1,'Did you see game'],['past-3-3',3,"They didn't came to class"],['listenpast-2',10,'one'],['listenpast-3',1,'The store is closed on Sunday']])assert(!ask(k,n)(v),v);
+assert(['past1','past2','past3'].every(k=>CLIPS[k].length===10&&CLIPS[k].every(c=>/^[A-Z][^_]+[.?]$/.test(c.text))));
 
 // Draws the real pages with a minimal document. Every page must open from the menu, and every link and recording must exist.
 const script=html.match(/<script>\n([\s\S]*?)<\/script>/)[1];
