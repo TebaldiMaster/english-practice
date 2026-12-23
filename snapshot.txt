@@ -2801,14 +2801,14 @@ One person or thing
 My brother was sick. The store was closed.
 Two or more
 Ana and Leo were in Paris. The stores were closed.
-Sources: 1 , 2
+Sources: 1 , 2 , 3
 Negative
 Put not after was or were.
 was not
 wasn’t: He wasn’t at school yesterday.
 were not
 weren’t: The keys weren’t on the table.
-Sources: 1 , 2
+Sources: 1 , 2 , 3
 Questions
 Was or were comes first.
 Yes or no questions
@@ -2817,7 +2817,7 @@ With a question word
 Where were you last night? How was the party?
 Short answers
 Yes, I was. No, I wasn’t. Yes, they were. No, they weren’t.
-Sources: 1 , 2
+Sources: 1 , 2 , 3
 There was and there were
 Something existed or happened.
 One thing
@@ -2882,6 +2882,7 @@ I was shy when I was a child.
 Sources
 The verb be, British Council LearnEnglish
 Was and were: past simple of be, Test-English
+Sidney Greenbaum, The Oxford English Grammar (Oxford University Press, 1996), sections 5.14 and 5.18
 Next: 1. Was or were
 
 ## past-2
@@ -2897,7 +2898,7 @@ Irregular
 I went, you went, she went, they went.
 A finished action
 We watched a movie last night.
-Sources: 1
+Sources: 1 , 5
 Regular verbs
 How to write -ed .
 Most verbs
@@ -2912,7 +2913,7 @@ Never double w, x or y
 show, showed. fix, fixed. play, played.
 Travel, cancel
 one l in American English, traveled. Two in British English, travelled.
-Sources: 4
+Sources: 4 , 5
 Regular verbs
 How to say -ed .
 After a voiceless sound
@@ -2921,7 +2922,7 @@ After a voiced sound
 /d/: played, called, lived, studied.
 After /t/ or /d/
 /ɪd/, one more syllable: wanted, needed, visited.
-Sources: 3
+Sources: 3 , 5
 Irregular verbs
 Learn the form.
 The vowel changes
@@ -2932,14 +2933,14 @@ No change
 put, put. cut, cut. read, read (the past sounds like “red”).
 A very different form
 go, went.
-Sources: 1 , 2
+Sources: 1 , 2 , 5
 Negative
 Did not (didn’t) + base verb.
 All verbs, all persons
 I didn’t work. She didn’t go.
 The verb does not change
 He didn’t see me. Not “He didn’t saw me”.
-Sources: 1
+Sources: 1 , 5
 Questions
 Did + subject + base verb.
 Yes or no questions
@@ -2948,7 +2949,7 @@ With a question word
 Where did they go? What did you eat?
 Short answers
 Yes, I did. No, she didn’t.
-Sources: 1
+Sources: 1 , 5
 Be careful
 The past is already in did, so the other verb stays in the base form: Did you go? Not “Did you went?”
 Do not add a syllable to worked or lived. They have one syllable: /wɜːɹkt/, /lɪvd/.
@@ -3036,6 +3037,7 @@ Past simple, British Council LearnEnglish
 Irregular verbs, British Council LearnEnglish
 -ed endings, Tools for Clear Speech, Baruch College
 Past simple: regular and irregular verbs, Test-English
+Sidney Greenbaum, The Oxford English Grammar (Oxford University Press, 1996), sections 4.17, 4.18, 5.18 and 5.21
 Next: 1. Regular verbs
 
 ## past-3
@@ -3051,21 +3053,21 @@ An action or event
 the past form: We ate fish. They arrived at eight.
 Both in one sentence
 I was tired, so I went home.
-Sources: 1 , 2
+Sources: 1 , 2 , 3
 Negative
 Two different ways.
 be
 was or were + not: I wasn’t at work.
 Other verbs
 didn’t + base verb: I didn’t work.
-Sources: 1 , 2
+Sources: 1 , 2 , 3
 Questions
 Two different ways.
 be
 was or were + subject: Were you tired? Where were you?
 Other verbs
 did + subject + base verb: Did you sleep? Where did you go?
-Sources: 1 , 2
+Sources: 1 , 2 , 3
 Short answers
 Repeat the first word of the question.
 Were you late?
@@ -3099,6 +3101,7 @@ Yes, she did.
 Sources
 The verb be, British Council LearnEnglish
 Past simple, British Council LearnEnglish
+Sidney Greenbaum, The Oxford English Grammar (Oxford University Press, 1996), sections 5.14, 5.18 and 5.21
 Next: 1. Was, were or did
 
 ## time-1
