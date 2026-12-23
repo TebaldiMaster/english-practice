@@ -68,6 +68,7 @@ button:disabled,input:disabled,textarea:disabled{cursor:default;opacity:.75}
 .rules dd::before{content:'→ ';color:var(--hot);font-weight:800}
 .watch ul{margin:0;padding-left:1.2em}
 .word{font-size:28px;line-height:1.2}
+.sounds{display:grid;gap:8px;flex:1 1 100%}.sounds .row{align-items:center;margin:0}.sounds span{min-width:72px}
 .stress{align-items:center;margin:0}
 .stress:empty{display:none}
 .fb{margin:0;min-height:1.55em;font-weight:600}
@@ -1674,6 +1675,8 @@ for(const g of Object.values(GUIDES))g.rules=g.rules.map(lines);
 // In the audio page, the question is the word that the student hears.
 const VOICE=['voiced','voiceless'],SHAPE=['open','closed'],WEIGHT=['light','heavy','super-heavy'];
 const JOIN=['add /w/','add /j/','consonant + vowel'],MEET=['the /t/ or /d/ disappears','the /t/ or /d/ links to the vowel','one long sound'];
+// Sounds that learners often mix. They are the wrong choices when a word is built sound by sound.
+const SIMILAR={t:'tʃ d',d:'t dʒ',tʃ:'t ʃ',dʒ:'d ʒ',ʃ:'tʃ s',s:'z ʃ',θ:'t s',ð:'θ d',f:'v p',k:'ɡ tʃ',ɡ:'k dʒ',p:'b f',b:'p v',ŋ:'n ɡ',ɹ:'h l',iː:'ɪ eɪ',ɪ:'iː ɛ',uː:'ʊ oʊ',ʊ:'uː ʌ',ʌ:'æ ʊ',æ:'ɛ ʌ',eɪ:'ɛ aɪ',oʊ:'uː aʊ'};
 const SETS={
 'phonetics-1':{nav:'1. Minimal pairs',title:'Minimal pairs: which word do you hear?',text:'Two words with only one different sound are a minimal pair. Press Play, listen, and choose the word.',audio:true,items:`
 sheep → sheep # ship # sheep has the long /iː/. ship has the short /ɪ/.
@@ -1708,6 +1711,28 @@ Where do we make /k/ and /ɡ/? → with the back of the tongue (velar) # with th
 Where do we make /f/ and /v/? → with the lip and the teeth (labiodental) # with the tongue between the teeth (dental) | with both lips (bilabial) # The upper teeth touch the lower lip.
 Which sound is nasal? → /m/ # /b/ | /s/ # The air of /m/, /n/ and /ŋ/ goes out through the nose.
 Which sound stops the air completely? → /t/ # /s/ | /l/ # /t/ is a stop. The air of /s/ and /l/ does not stop.`},
+'phonetics-4':{nav:'4. From words to IPA',title:'Choose the IPA of the word',text:'Say the word aloud and choose the correct sounds. The pronunciation is American.',items:`
+mouse → /maʊs/ # /maʊz/ | /moʊs/ # ou is the diphthong /aʊ/, and the last sound is the voiceless /s/.
+book → /bʊk/ # /buːk/ | /bʌk/ # The letters oo are the short, relaxed /ʊ/ here.
+food → /fuːd/ # /fʊd/ | /fuːt/ # The letters oo are the long /uː/ here, and the last sound is the voiced /d/.
+this → /ðɪs/ # /θɪs/ | /ðiːs/ # th is voiced here: /ð/. The vowel is the short /ɪ/.
+bread → /bɹɛd/ # /bɹiːd/ | /bɹæd/ # The letters ea are /ɛ/ in this word.
+cheese → /tʃiːz/ # /ʃiːz/ | /tʃiːs/ # ch is /tʃ/, and the last sound is the voiced /z/.
+name → /neɪm/ # /næm/ | /neɪn/ # The silent e makes the vowel /eɪ/. Close your lips for /m/.
+young → /jʌŋ/ # /dʒʌŋ/ | /jʌn/ # y is /j/, and ng is one sound: /ŋ/.
+phone → /foʊn/ # /poʊn/ | /faʊn/ # ph is /f/, and the vowel is the diphthong /oʊ/.
+watch → /wɑːtʃ/ # /wɑːʃ/ | /wætʃ/ # tch is /tʃ/. The letter a is /ɑː/ here.`},
+'phonetics-5':{nav:'5. Build the word, sound by sound',title:'Build the IPA, sound by sound',text:'Say the word aloud. Choose one symbol for each sound, and then press Check. Be careful: the symbols are for similar sounds. The pronunciation is American.',sounds:true,items:`
+teach → t iː tʃ # - # t is /t/, but ch is /tʃ/.
+fish → f ɪ ʃ # - # sh is /ʃ/, only air, without /t/ at the start.
+teeth → t iː θ # - # th is voiceless here: /θ/.
+juice → dʒ uː s # - # j is /dʒ/, and ce is /s/.
+good → ɡ ʊ d # - # The letters oo are the short, relaxed /ʊ/ here.
+cup → k ʌ p # - # c is /k/, and the last sound is the voiceless /p/.
+bag → b æ ɡ # - # The mouth is open for /æ/, and the last sound is the voiced /ɡ/.
+they → ð eɪ # - # th is voiced here: /ð/. The letters ey are one diphthong.
+sing → s ɪ ŋ # - # ng is one sound: /ŋ/.
+road → ɹ oʊ d # - # The letters oa are the diphthong /oʊ/.`},
 'time-1-1':{nav:'1. Write the time',title:'What time is it?',text:'Write the time in words. American and British answers are both correct.',hint:'Write the time in words',items:`
 3:00 → three o’clock | three # - # Use o’clock only for full hours.
 7:30 → seven thirty | half past seven # -
@@ -1978,9 +2003,16 @@ const said=s=>[[/\b(hundred|thousand) and\b/g,'$1'],[/\b(the|minutes?) /g,''],[/
   .reduce((x,[a,b])=>x.replace(a,b),clean(s.replace(/['’?!]/g,'')));
 for(const s of Object.values(SETS))s.items=lines(s.items).map(l=>{
   const [qa,wrong='-',note='']=l.split(' # '),[ask,right]=qa.split(' → '),names=right.split(' | ');
+  if(s.sounds)return {ask,note,answer:`/${right.replaceAll(' ','')}/`,sounds:right.split(' ').map(x=>({right:x,options:[x,...SIMILAR[x].split(' ')].sort()}))};
   const choices=s.choices||(wrong==='-'?null:[names[0],...wrong.split(' | ')].sort());
   return {ask,note,choices,answer:names.join(' / '),check:choices?v=>v===names[0]:v=>names.some(n=>said(n)===said(v))};
 });
+// The picked symbols: '' when they are all right, otherwise a hint.
+const judgeSounds=(picked,sounds)=>{
+  if(sounds.some((_,i)=>!picked[i]))return 'Choose one symbol for each sound.';
+  const bad=sounds.flatMap((x,i)=>picked[i]===x.right?[]:[i+1]);
+  return bad.length?`Check sound ${bad.join(' and sound ')}.`:'';
+};
 CLIPS.pairs=SETS['phonetics-1'].items.map(({ask})=>({text:ask,file:ask}));
 // --- end logic
 
@@ -2096,7 +2128,9 @@ const card=(g,i)=>{
   const e=groups[g][i],a=answers(g)[i]||{},done=a.s==='ok'||a.s==='shown',key=`${g}-${i}`;
   let k=0;
   const top=e.sentence?`<p class="sent">${e.sentence.replace(/_/g,()=>done?`<mark>${esc(e.m[k++])}</mark>`:'<span class="gap"></span>')}</p>`:e.top;
-  const field=e.open
+  const field=e.sounds
+    ?`<div class="sounds">${e.sounds.map((x,n)=>`<div class="row" role="group" aria-label="Sound ${n+1}"><span>Sound ${n+1}</span>${x.options.map(o=>`<button type="button" class="alt" aria-pressed="${(a.s==='shown'?x.right:a.p?.[n])===o}" data-sound="${n}" data-symbol="${o}" ${done?'disabled':''}>/${o}/</button>`).join('')}</div>`).join('')}</div>${done?'':'<button>Check</button>'}`
+    :e.open
     ?`<textarea id="${key}" aria-label="${e.label}" placeholder="Explain it in English or Portuguese" ${done?'disabled':''}>${esc(a.v||'')}</textarea>${done?'':'<button>Check</button>'}`
     :e.choices
     ?e.choices.map(c=>`<button type="button" class="alt" data-pick="${esc(c)}" ${done?'disabled':''}>${esc(c)}</button>`).join('')
@@ -2204,7 +2238,7 @@ const mark=(g,i,a)=>{
   answers(g)[i]=a;save();
   if(!groups[g])return;
   $(`#li-${g}-${i}`).innerHTML=card(g,i);$('#score-'+g).textContent=score(g);showCounts();
-  if(a.s==='no'){$(`#li-${g}-${i} :is(input,textarea), #li-${g}-${i} [data-pick="${a.v}"]`)?.focus();return}
+  if(a.s==='no'){$(`#li-${g}-${i} :is(input,textarea), #li-${g}-${i} :is([data-pick="${a.v}"],[data-sound])`)?.focus();return}
   document.querySelector(`#li-${g}-${+i+1} form :is(input,textarea,button):not(:disabled)`)?.focus();
 };
 let sample;
@@ -2225,6 +2259,7 @@ Reply with JSON only: {"correct": true or false, "feedback": "one short, simple 
 const check=async(form,g,i,v)=>{
   const e=groups[g][i];
   if(e.alts){const k=answers(g)[i]?.k,f=judgeSyllables(v,k,e.alts);return mark(g,i,{v,k,f,s:f?'no':'ok'})}
+  if(e.sounds){const p=answers(g)[i]?.p||[],f=judgeSounds(p,e.sounds);return mark(g,i,{p,f,s:f?'no':'ok'})}
   if(!e.open)return mark(g,i,{v,s:e.check(v)?'ok':'no'});
   const wait=answers(g)[i]={v};
   form.querySelectorAll('textarea,button:not([type])').forEach(x=>x.disabled=true);
@@ -2252,7 +2287,7 @@ const main=$('#main');
 main.addEventListener('submit',e=>{
   e.preventDefault();
   const {g,i}=e.target.dataset,v=e.target.querySelector('input,textarea')?.value;
-  if(v?.trim())check(e.target,g,i,v);
+  if(v?.trim()||groups[g][i].sounds)check(e.target,g,i,v);
 });
 main.addEventListener('input',e=>{
   const f=e.target.closest('form');
@@ -2271,6 +2306,10 @@ main.addEventListener('click',e=>{
   }
   if(d.stress){
     answers(g)[i].k=+d.stress;save();
+    b.parentNode.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+  }
+  if(d.sound){
+    const p=(answers(g)[i]??={}).p??=[];p[d.sound]=d.symbol;save();
     b.parentNode.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));
   }
   if(d.pick)mark(g,i,{v:d.pick,s:groups[g][i].check(d.pick)?'ok':'no'});
