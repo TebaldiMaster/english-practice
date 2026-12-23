@@ -74,6 +74,8 @@ for(const [k,g] of Object.entries(GUIDES)){
   for(const [title,cols,rows] of g.tables)assert(rows.length&&rows.every(r=>r.length===cols.length&&r.every(Boolean)),title);
   for(const s of g.sources)assert(s[1].startsWith('https://'),s[0]);
 }
+// Semi-vowels can be in the nucleus, but only in a diphthong.
+for(const k of ['syllables-rules','weight-rules'])assert(/^yes, but only together with a vowel/.test(GUIDES[k].tables[0][2][1][2]),k);
 // The five topics with three exercise pages each.
 assert.equal(Object.keys(SETS).length,27);
 for(const [k,s] of Object.entries(SETS)){
