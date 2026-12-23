@@ -2828,6 +2828,7 @@ Two or more
 There were a lot of people at the party.
 Question
 Was there a bus? Were there any seats?
+Sources: 3
 Born
 English uses was or were.
 When and where
@@ -2882,7 +2883,7 @@ I was shy when I was a child.
 Sources
 The verb be, British Council LearnEnglish
 Was and were: past simple of be, Test-English
-Sidney Greenbaum, The Oxford English Grammar (Oxford University Press, 1996), sections 5.14 and 5.18
+Sidney Greenbaum, The Oxford English Grammar (Oxford University Press, 1996), sections 4.39, 5.14 and 5.18
 Next: 1. Was or were
 
 ## past-2
@@ -3074,6 +3075,7 @@ Were you late?
 Yes, I was. No, I wasn’t.
 Did you call her?
 Yes, I did. No, I didn’t.
+Sources: 3
 Be careful
 Do not put was or were before a base verb: I went. Not “I was go”.
 Do not use did and was together: She wasn’t happy. Not “She didn’t was happy”.
