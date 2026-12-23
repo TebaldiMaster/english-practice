@@ -5089,7 +5089,7 @@ Be careful
 It’s means it is. Its shows possession: The dog ate its food.
 Do not write a space before . , ? ! : or ;
 A comma cannot join two complete sentences. Use a period, a semicolon, or a comma with and, but, so.
-A hyphen (-) joins. A dash (– or —) separates or shows a range.
+A hyphen (-) joins. A dash (– or —) separates or shows a range. In everyday English, many people also call the hyphen a dash.
 Tables
 Punctuation
 Sign
