@@ -2934,7 +2934,7 @@ No change
 put, put. cut, cut. read, read (the past sounds like “red”).
 A very different form
 go, went.
-Sources: 1 , 2 , 5
+Sources: 1 , 2 , 5 , 6 , 7
 Negative
 Did not (didn’t) + base verb.
 All verbs, all persons
@@ -2956,8 +2956,12 @@ The past is already in did, so the other verb stays in the base form: Did you go
 Do not add a syllable to worked or lived. They have one syllable: /wɜːɹkt/, /lɪvd/.
 Visit becomes visited, with one t, because the stress is on the first syllable.
 When who or what is the subject, do not use did: Who called you? What happened?
+If the irregular verb tables show two forms, both are used. The first one is a good choice in American English.
+Born is only for birth: I was born in Brazil. For the other meanings of bear, the participle is borne.
+Lie has two meanings: lie, lay, lain (in bed) and the regular lie, lied, lied (not tell the truth).
+The spelling does not always show the sound. The past of read is /ɹɛd/, and the past of wind (/waɪnd/) is wound (/waʊnd/).
 Tables
-Common irregular verbs
+The most common irregular verbs, with examples
 Base verb
 Past
 Example
@@ -3033,12 +3037,527 @@ They broke the window.
 win
 won
 Our team won.
+Irregular verbs, A to F
+Base verb
+Simple past
+Past participle
+arise
+arose
+arisen
+awake
+awoke
+awoken
+be
+was, were
+been
+bear
+bore
+born, borne
+beat
+beat
+beaten
+become
+became
+become
+begin
+began
+begun
+bend
+bent
+bent
+bet
+bet
+bet
+bind
+bound
+bound
+bite
+bit
+bitten
+bleed
+bled
+bled
+blow
+blew
+blown
+break
+broke
+broken
+breed
+bred
+bred
+bring
+brought
+brought
+broadcast
+broadcast
+broadcast
+build
+built
+built
+burn
+burned, burnt
+burned, burnt
+burst
+burst
+burst
+buy
+bought
+bought
+cast
+cast
+cast
+catch
+caught
+caught
+choose
+chose
+chosen
+cling
+clung
+clung
+come
+came
+come
+cost
+cost
+cost
+creep
+crept
+crept
+cut
+cut
+cut
+deal
+dealt
+dealt
+dig
+dug
+dug
+dive
+dived, dove
+dived
+do
+did
+done
+draw
+drew
+drawn
+dream
+dreamed, dreamt
+dreamed, dreamt
+drink
+drank
+drunk
+drive
+drove
+driven
+eat
+ate
+eaten
+fall
+fell
+fallen
+feed
+fed
+fed
+feel
+felt
+felt
+fight
+fought
+fought
+find
+found
+found
+fit
+fit, fitted
+fit, fitted
+flee
+fled
+fled
+fly
+flew
+flown
+forbid
+forbade
+forbidden
+forecast
+forecast
+forecast
+foresee
+foresaw
+foreseen
+forget
+forgot
+forgotten
+forgive
+forgave
+forgiven
+freeze
+froze
+frozen
+Irregular verbs, G to R
+Base verb
+Simple past
+Past participle
+get
+got
+gotten, got
+give
+gave
+given
+go
+went
+gone
+grind
+ground
+ground
+grow
+grew
+grown
+hang
+hung
+hung
+have
+had
+had
+hear
+heard
+heard
+hide
+hid
+hidden
+hit
+hit
+hit
+hold
+held
+held
+hurt
+hurt
+hurt
+keep
+kept
+kept
+kneel
+knelt, kneeled
+knelt, kneeled
+knit
+knit, knitted
+knit, knitted
+know
+knew
+known
+lay
+laid
+laid
+lead
+led
+led
+lean
+leaned, leant
+leaned, leant
+leap
+leaped, leapt
+leaped, leapt
+learn
+learned, learnt
+learned, learnt
+leave
+left
+left
+lend
+lent
+lent
+let
+let
+let
+lie
+lay
+lain
+light
+lit, lighted
+lit, lighted
+lose
+lost
+lost
+make
+made
+made
+mean
+meant
+meant
+meet
+met
+met
+mislead
+misled
+misled
+mistake
+mistook
+mistaken
+mow
+mowed
+mowed, mown
+overcome
+overcame
+overcome
+overhear
+overheard
+overheard
+oversleep
+overslept
+overslept
+overtake
+overtook
+overtaken
+pay
+paid
+paid
+prove
+proved
+proved, proven
+put
+put
+put
+quit
+quit
+quit
+read
+read
+read
+redo
+redid
+redone
+rid
+rid
+rid
+ride
+rode
+ridden
+ring
+rang
+rung
+rise
+rose
+risen
+run
+ran
+run
+Irregular verbs, S to W
+Base verb
+Simple past
+Past participle
+saw
+sawed
+sawed, sawn
+say
+said
+said
+see
+saw
+seen
+seek
+sought
+sought
+sell
+sold
+sold
+send
+sent
+sent
+set
+set
+set
+sew
+sewed
+sewn, sewed
+shake
+shook
+shaken
+shed
+shed
+shed
+shine
+shone
+shone
+shoot
+shot
+shot
+show
+showed
+shown, showed
+shrink
+shrank
+shrunk
+shut
+shut
+shut
+sing
+sang
+sung
+sink
+sank
+sunk
+sit
+sat
+sat
+sleep
+slept
+slept
+slide
+slid
+slid
+smell
+smelled, smelt
+smelled, smelt
+sneak
+sneaked, snuck
+sneaked, snuck
+sow
+sowed
+sown, sowed
+speak
+spoke
+spoken
+speed
+sped, speeded
+sped, speeded
+spell
+spelled, spelt
+spelled, spelt
+spend
+spent
+spent
+spill
+spilled, spilt
+spilled, spilt
+spin
+spun
+spun
+spit
+spit, spat
+spit, spat
+split
+split
+split
+spoil
+spoiled, spoilt
+spoiled, spoilt
+spread
+spread
+spread
+spring
+sprang
+sprung
+stand
+stood
+stood
+steal
+stole
+stolen
+stick
+stuck
+stuck
+sting
+stung
+stung
+stink
+stank
+stunk
+strike
+struck
+struck
+strive
+strove, strived
+striven, strived
+swear
+swore
+sworn
+sweat
+sweat, sweated
+sweat, sweated
+sweep
+swept
+swept
+swell
+swelled
+swollen, swelled
+swim
+swam
+swum
+swing
+swung
+swung
+take
+took
+taken
+teach
+taught
+taught
+tear
+tore
+torn
+tell
+told
+told
+think
+thought
+thought
+throw
+threw
+thrown
+tread
+trod
+trodden, trod
+undergo
+underwent
+undergone
+understand
+understood
+understood
+undo
+undid
+undone
+upset
+upset
+upset
+wake
+woke
+woken
+wear
+wore
+worn
+weave
+wove
+woven
+weep
+wept
+wept
+wet
+wet, wetted
+wet, wetted
+win
+won
+won
+wind
+wound
+wound
+withdraw
+withdrew
+withdrawn
+write
+wrote
+written
 Sources
 Past simple, British Council LearnEnglish
 Irregular verbs, British Council LearnEnglish
 -ed endings, Tools for Clear Speech, Baruch College
 Past simple: regular and irregular verbs, Test-English
 Sidney Greenbaum, The Oxford English Grammar (Oxford University Press, 1996), sections 4.17, 4.18, 5.18 and 5.21
+Irregular verbs, poster of English Grammar in Use, Cambridge University Press
+List of English irregular verbs, Wikipedia
 Next: 1. Regular verbs
 
 ## past-3
@@ -6660,7 +7179,7 @@ Grammar: Simple past, topic 2 of 3
 Simple past: action verbs
 Explanation 1. Regular verbs (0/10) 2. Irregular verbs (0/10) 3. Mixed practice (0/10)
 Irregular verbs
-Write the verb in parentheses in the simple past. The table on the explanation page has all of them.
+Write the verb in parentheses in the simple past. The tables on the explanation page have all of them.
 0 of 10 correct
 Start again
 We to the beach on Sunday. (go)

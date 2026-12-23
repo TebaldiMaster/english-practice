@@ -101,6 +101,11 @@ for(const [k,n,v] of [['time-1-1',4,'quarter to eight'],['time-1-1',5,'six past 
 for(const [k,n,v] of [['past-1-3',2,"we weren't late for class"],['past-1-3',3,'Were you at home last night?'],['past-3-3',3,'They didn`t come to class.'],['listenpast-3',3,'where did you go last night']])assert(ask(k,n)(v),v);
 for(const [k,n,v] of [['past-3-2',4,'we’re'],['past-1-3',2,'We werent late for class'],['past-3-3',1,'Did you see game'],['past-3-3',3,"They didn't came to class"],['listenpast-2',10,'one'],['listenpast-3',1,'The store is closed on Sunday']])assert(!ask(k,n)(v),v);
 assert(['past1','past2','past3'].every(k=>CLIPS[k].length===10&&CLIPS[k].every(c=>/^[A-Z][^_]+[.?]$/.test(c.text))));
+// The irregular verb tables are in order, have no repeated verbs, and agree with the short table and the exercises.
+const verbs=GUIDES['past-2'].tables.slice(1).flatMap(t=>t[2]),past=Object.fromEntries(verbs);
+assert.equal(verbs.length,167);assert.deepEqual(verbs.map(v=>v[0]),[...new Set(verbs.map(v=>v[0]))].sort());
+for(const [b,p] of GUIDES['past-2'].tables[0][2])assert.equal(past[b],p,b);
+for(const e of SETS['past-2-2'].items)assert.equal(past[e.ask.match(/\((.+)\)/)[1]],e.answer,e.ask);
 
 // Draws the real pages with a minimal document. Every page must open from the menu, and every link and recording must exist.
 const script=html.match(/<script>\n([\s\S]*?)<\/script>/)[1];
