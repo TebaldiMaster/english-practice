@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>English practice</title>
 <meta name="claude:search" content="English practice exercises for learners. Students write numbers from 0 to 2,999 in words, name punctuation marks, fill in the missing marks in an Aesop fable, divide words into syllables and find the stress, practise prepositions of time, place and movement, and listen to common words and a fable in an American or British accent, write the words, and explain each sentence in English or Portuguese. Each answer is marked correct or incorrect. Bright yellow page with large numerals; an ESL worksheet or quiz.">
-<meta name="description" content="Free English exercises: numbers, punctuation marks, listening, syllables and prepositions.">
+<meta name="description" content="Free English exercises: numbers, punctuation, listening, syllables, prepositions, phonetics, time, math and connected speech.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://tebaldimaster.github.io/english-practice/">
 <meta property="og:title" content="English practice">
-<meta property="og:description" content="Free English exercises: numbers, punctuation marks, listening, syllables and prepositions.">
+<meta property="og:description" content="Free English exercises: numbers, punctuation, listening, syllables, prepositions, phonetics, time, math and connected speech.">
 <meta property="og:image" content="https://tebaldimaster.github.io/english-practice/cover.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -32,6 +32,11 @@ nav details div{position:absolute;left:0;top:100%;z-index:2;display:grid;gap:4px
 nav details div a{border-color:transparent;border-radius:10px}
 @media(min-width:700px){nav details{position:relative}nav details div{width:340px}}
 a{color:inherit}
+/* On a phone, the menu shows Home and the open topic; the home page shows every topic. */
+@media(max-width:699px){nav .other{display:none}}
+.home .big{font-size:52px;color:var(--hot);white-space:nowrap}
+.home h2{margin:0}.home p{flex:1}
+.home .row a{padding:9px 16px;min-height:44px;border:2px solid var(--btn);border-radius:10px;background:var(--btn);color:var(--btnink);font-weight:600;text-decoration:none}
 nav a,nav summary{padding:9px 14px;min-height:44px;border:2px solid var(--line);border-radius:22px;text-decoration:none;font-size:15px}
 nav a[aria-current],nav summary.on{background:var(--btn);color:var(--btnink)}
 h1{font-size:clamp(32px,5vw,52px);line-height:1.05;margin:8px 0 12px;font-weight:800}
@@ -83,8 +88,8 @@ th,td{text-align:left;vertical-align:top;padding:8px 10px 8px 0;border-top:1px s
 th{font-size:15px;border-top:0}
 @media(max-width:500px){table{font-size:15px}th{font-size:14px}}
 .nb{white-space:nowrap}
-td:first-child{font-weight:600;white-space:nowrap}
-.sign td:first-child{font-size:24px;line-height:1.2}
+td:first-child{font-weight:600}
+.sign td:first-child{white-space:nowrap;font-size:24px;line-height:1.2}
 .guide ol{margin:0;padding-left:1.4em;display:grid;gap:8px;max-width:75ch}
 .guide .rules small{margin-top:auto}
 .next{display:inline-block;margin-top:36px;font-weight:600;font-size:20px}
@@ -1147,7 +1152,831 @@ Numbers and -self words: listen to the end
 watch:['Stress moves in word families: PHO-to-graph, pho-TOG-ra-phy, pho-to-GRAPH-ic.','Long words can have a second, weaker stress. Dictionaries show it with ˌ : in-for-MA-tion is /ˌɪn.fɚˈmeɪ.ʃən/.','A teen number before a noun often moves the stress to the start: THIR-teen DOL-lars.','No idea? Try the first syllable. In a study of English conversation, about 90% of the main words started with a strong syllable (source 9).'],
 tables:[],
 sources:[['Using Parts of Speech to Predict Stress, University of Michigan (from Linda Grant, Well Said, 2nd ed.)','https://www.lrc.lsa.umich.edu/eli-538/pg-010.html'],['Using Suffixes to Predict Stress, University of Michigan (from Linda Grant, Well Said, 2nd ed.)','https://www.lrc.lsa.umich.edu/eli-538/pg-014.html'],['The Rules of Word Stress, Part 1, Alice Bryant, VOA Learning English (2019)','https://learningenglish.voanews.com/a/the-rules-of-word-stress-part-1/4767400.html'],['The Rules of Word Stress, Part 2, Alice Bryant, VOA Learning English (2019)','https://learningenglish.voanews.com/a/the-rules-of-word-stress-part-2/4777534.html'],['Word stress in English: the main rules, Linguapress','https://linguapress.com/grammar/word-stress.htm'],['Stress Placement in English, Craig Shrives, Grammar Monster','https://www.grammar-monster.com/lessons/stress-placement-in-English.htm'],['What Are the Rules for Word Stress in English?, Espresso English','https://www.espressoenglish.net/what-are-the-rules-for-word-stress-in-english/'],['Stress and vowel reduction in English, Wikipedia','https://en.wikipedia.org/wiki/Stress_and_vowel_reduction_in_English'],['The predominance of strong initial syllables in the English vocabulary, Anne Cutler and David Carter, Computer Speech and Language (1987)','https://www.mpi.nl/node/50041'],['Initial-stress-derived noun, Wikipedia','https://en.wikipedia.org/wiki/Initial-stress-derived_noun'],['Teens versus Tens, Pronuncian (podcast 69)','https://pronuncian.com/podcasts/episode69']]}};
+const COURSE=['Phonetics & Phonology, Teacher Tebaldi, based on Nimer Abusalim’s course','https://www.youtube.com/playlist?list=PLINYK44rUHkOY7HYV-j3kbPxCeyU6Nqf3'];
+Object.assign(GUIDES,{
+'phonetics-rules':{nav:'Rules for sounds',title:'The sounds of English',intro:'English spelling does not always show the sound. The International Phonetic Alphabet (IPA) has one sign for each sound. We write sounds between slashes: tea is /tiː/.',
+rules:[`
+Phoneme: the smallest sound that can change the meaning of a word
+One different sound makes a new word → ship /ʃɪp/, sheep /ʃiːp/
+Two words like this are a minimal pair → bad and bed, think and sink
+Letters are not sounds → though has six letters and two sounds: /ðoʊ/
+^ 1 5`,`
+Reading IPA: each sign always has the same sound
+The sign ː makes a vowel long → tea /tiː/
+The sign ˈ comes before the stressed syllable → father /ˈfɑːðəɹ/
+Slashes / / show the phonemes of a word → /naɪt/ is night or knight
+^ 1 3`,`
+Voiced and voiceless: do your vocal cords vibrate?
+Put your hand on your throat → say zzz (it vibrates) and sss (it does not)
+Voiceless consonants → /p t k f θ s ʃ tʃ h/
+Voiced consonants → /b d ɡ v ð z ʒ dʒ m n ŋ l ɹ j w/
+All vowels are voiced → /iː/, /æ/, /ə/
+^ 1 2`,`
+Place: where do you make the sound?
+Bilabial: both lips → /p b m w/
+Labiodental: teeth and lower lip → /f v/
+Dental: tongue between the teeth → /θ ð/
+Alveolar: tongue behind the upper teeth → /t d s z n l/
+Post-alveolar: a little further back → /ʃ ʒ tʃ dʒ ɹ/
+Palatal: tongue and hard palate → /j/
+Velar: back of the tongue and soft palate → /k ɡ ŋ/
+Glottal: in the throat → /h/
+^ 1 2`,`
+Manner: what happens to the air?
+Stop: the air stops completely → /p b t d k ɡ/
+Fricative: the air passes with friction → /f v θ ð s z ʃ ʒ h/
+Affricate: a stop and then a fricative → /tʃ dʒ/
+Nasal: the air goes out through the nose → /m n ŋ/
+Approximant: the air passes almost freely → /l ɹ j w/
+^ 1 2`,`
+Tense and lax vowels: Portuguese speakers often mix them
+Tense /iː/: smile, longer → sheep, beat, feel
+Lax /ɪ/: relaxed, shorter → ship, bit, fill
+Tense /uː/: round lips → fool, pool
+Lax /ʊ/: relaxed lips → full, pull
+^ 1 4`,`
+Endings with -s: the last sound decides
+After a voiceless sound: /s/ → cats, books, maps
+After a voiced sound: /z/ → dogs, cars, days
+After /s z ʃ ʒ tʃ dʒ/: a new syllable, /ɪz/ → buses, watches
+^ 1`,`
+The flap /ɾ/: American t and d between vowels
+It is like the r in the Portuguese word caro → water, city, better
+Some pairs sound the same → metal and medal
+^ 1`],
+watch:['Do not add a vowel at the end: cab is /kæb/, not “cabi”.','th is not t, d, f or s. Put the tongue between the teeth: /θ/ in think, /ð/ in this.','The English h is only air: hat. The English r does not touch the mouth: rat.','chip starts with /tʃ/ and ship starts with /ʃ/.'],
+tables:[['Consonants',['Sound','Examples','Voice'],rows(`
+/p/ | people, tap | voiceless
+/b/ | baby, tab | voiced
+/t/ | tell, mint | voiceless
+/d/ | dog, dad | voiced
+/k/ | cat, key, queen | voiceless
+/ɡ/ | go, egg | voiced
+/f/ | father, phone, rough | voiceless
+/v/ | van, five, of | voiced
+/θ/ | think, tooth, birthday | voiceless
+/ð/ | this, mother, breathe | voiced
+/s/ | sit, science, listen | voiceless
+/z/ | zoo, crazy, his | voiced
+/ʃ/ | ship, ocean, station | voiceless
+/ʒ/ | pleasure, division | voiced
+/tʃ/ | church, watch, future | voiceless
+/dʒ/ | jam, George, edge | voiced
+/h/ | hat, who | voiceless
+/m/ | mother, some, comb | voiced
+/n/ | need, know | voiced
+/ŋ/ | sing, pink, tongue | voiced
+/l/ | lion, well | voiced
+/ɹ/ | red, write, car | voiced
+/j/ | yes, you, onion | voiced
+/w/ | water, what, quick | voiced
+/ɾ/ | water, city, ladder (US) | voiced`)],
+['Vowels (American English)',['Sound','Examples'],rows(`
+/iː/ | key, meet, beach
+/ɪ/ | sit, busy, gym
+/ɛ/ | bet, bread, many
+/æ/ | cat, mad, hat
+/ɑː/ | hot, father, arm
+/ɔː/ | fork, horse; also law and call for some speakers
+/ʊ/ | book, put, would
+/uː/ | too, blue, fruit
+/ʌ/ | cut, blood, come
+/ɜː/ | bird, word, burn (always with r in the US)
+/ə/ | about, computer, today (only without stress)`)],
+['Diphthongs: two vowel sounds together',['Sound','Examples'],rows(`
+/aɪ/ | I, buy, my
+/aʊ/ | now, loud, round
+/ɔɪ/ | boy, join
+/eɪ/ | say, hate, able
+/oʊ/ | no, boat, know`)]],
+sources:[COURSE,['English phonology, Wikipedia','https://en.wikipedia.org/wiki/English_phonology'],['International Phonetic Alphabet, Wikipedia','https://en.wikipedia.org/wiki/International_Phonetic_Alphabet'],['Tenseness, Wikipedia','https://en.wikipedia.org/wiki/Tenseness'],['Minimal pair, Wikipedia','https://en.wikipedia.org/wiki/Minimal_pair']]},
+'time-1':{nav:'1. Clock times and parts of the day',title:'Clock times and parts of the day',sub:true,intro:'How to ask for the time, how to say it, and the names of the parts of the day. American English comes first; British differences are marked UK.',
+rules:[`
+Ask for the time: three useful questions
+Now → What time is it? Could you tell me the time, please?
+An event → What time does the flight leave? When does the concert begin?
+A meeting → When is our meeting? What time is it scheduled for?
+^ -`,`
+Clock times, the simple way: say the hour and then the minutes
+Any time → 7:30: seven thirty; 8:45: eight forty-five
+Minutes from 01 to 09: say “oh” → 9:05: nine oh five
+Full hours: use o’clock → 3:00: three o’clock, or just three
+Not o’clock with minutes → ten past seven, not “ten past seven o’clock”
+^ 1 2`,`
+Clock times, the other way: say the minutes first
+From 1 to 29 minutes → 6:10: ten after six (US), ten past six (UK)
+From 31 to 59 minutes, count to the next hour → 11:50: ten to twelve
+15 minutes → 10:15: a quarter after ten (US), a quarter past ten (UK)
+30 minutes → 7:30: half past seven
+45 minutes → 8:45: a quarter to nine
+^ 1 2`,`
+Parts of the day: morning, afternoon, evening or night?
+Formal: a.m. and p.m. → 9 a.m. is in the morning; 9 p.m. is in the evening
+Informal → four o’clock in the afternoon, eleven thirty at night
+12:00 in the day → noon, midday
+12:00 at night → midnight
+Do not repeat → 9 a.m. or nine in the morning, not “9 a.m. in the morning”
+^ 1 2`,`
+Morning, afternoon, evening, night: the limits are not exact
+morning → from sunrise to noon
+afternoon → from noon to about 6 p.m.
+evening → from about 6 p.m., or sunset, until bedtime
+night → when it is dark and people sleep
+^ 4`,`
+The light of the day: four words for the sun
+dawn → the first light, before sunrise
+sunrise → the sun comes up
+sunset → the sun goes down
+dusk → the last light, after sunset
+^ 3`,`
+The 24-hour clock: it is mainly for timetables
+In conversation, use 12 hours → 20:15: eight fifteen, or a quarter after eight
+In a timetable or an announcement → 20:15: twenty fifteen
+^ 1 2`],
+watch:['Good evening is a greeting. Good night is for the end: when you leave or go to bed.','Say in the morning, in the afternoon, in the evening, but at night.','“Half seven” in the UK means 7:30. In some other languages it means 6:30.','12 a.m. and 12 p.m. can confuse people. Say midnight and noon.'],
+tables:[['One time, two ways',['Time','Simple way','Other way (US / UK)'],rows(`
+4:00 | four o’clock | four o’clock
+4:05 | four oh five | five after / past four
+4:10 | four ten | ten after / past four
+4:15 | four fifteen | a quarter after / past four
+4:20 | four twenty | twenty after / past four
+4:30 | four thirty | half past four
+4:40 | four forty | twenty to five
+4:45 | four forty-five | a quarter to five
+4:50 | four fifty | ten to five
+4:55 | four fifty-five | five to five`)]],
+sources:[['What time is it? How to say the time, Liz Walter, Cambridge Dictionary blog (2018)','https://dictionaryblog.cambridge.org/2018/02/14/what-time-is-it-how-to-say-the-time'],['Time, ego4u','https://www.ego4u.com/en/cram-up/vocabulary/time'],['Dusk, Wikipedia','https://en.wikipedia.org/wiki/Dusk'],['Evening, Wikipedia','https://en.wikipedia.org/wiki/Evening']]},
+'time-2':{nav:'2. Days, months, seasons and dates',title:'Days, months, seasons and dates',sub:true,intro:'How to say and write dates, and where the names of the days and months come from.',
+rules:[`
+Dates: write a number, but say an ordinal
+American English → July 4, 2026: July fourth, twenty twenty-six
+British English → 4 July 2026: the fourth of July, twenty twenty-six
+Only numbers → 03/04/2026 is March 4 in the US and 3 April in the UK
+With readers from many countries → write the name of the month
+^ 1 2`,`
+Years: read two numbers of two digits
+Most years → 1995: nineteen ninety-five; 2026: twenty twenty-six
+01 to 09 → 1904: nineteen oh four
+2000 to 2009 → 2000: two thousand; 2007: two thousand seven
+^ 1 3`,`
+Decades: use a plural
+Complete → the 1960s: the nineteen sixties
+Short → the ’60s: the sixties
+A short year (informal) → 2026: ’26
+^ 2`,`
+Weekdays and weekend: two parts of the week
+Weekdays, or business days → Monday to Friday
+Weekend → Saturday and Sunday
+Every week → on Mondays, every Monday
+^ -`,`
+Seasons: four parts of the year
+In order → spring, summer, fall, winter
+UK → autumn, not fall
+Opposite in the south → In December, it is winter in the US and summer in Brazil.
+Preposition → in spring, in the winter
+^ 4`,`
+Quarters: companies divide the year into four parts
+Q1 → January, February, March
+Q2 → April, May, June
+Q3 → July, August, September
+Q4 → October, November, December
+^ -`,`
+Prepositions: on or in?
+on: days and dates → on Monday, on May 3
+in: months, seasons and years → in May, in summer, in 2026
+Nothing before next, last and every → next Friday, last year
+^ 4`],
+watch:['Days and months always start with a capital letter: Monday, March. Seasons do not: summer.','Wednesday has a silent d: /ˈwɛnzdeɪ/.','Do not mix Tuesday and Thursday. Thursday starts with /θ/.','03/04/2026 is not the same day in the US and in the UK. Write the month in letters.'],
+tables:[['Days of the week',['Day','The name comes from'],rows(`
+Monday | the Moon
+Tuesday | Týr (Tiw), a Germanic god of war
+Wednesday | Woden (Odin)
+Thursday | Thor
+Friday | Frigg, a Germanic goddess
+Saturday | Saturn, a Roman god
+Sunday | the Sun`)],['Months of the year',['Month','The name comes from'],rows(`
+January | Janus, the Roman god of doors and beginnings
+February | Februus, a Roman god of purification
+March | Mars, the Roman god of war
+April | the Latin Aprilis, perhaps from Aphrodite
+May | Maia, a goddess of spring and growth
+June | Juno, the Roman goddess of marriage
+July | Julius Caesar
+August | the emperor Augustus
+September | septem, seven in Latin
+October | octo, eight in Latin
+November | novem, nine in Latin
+December | decem, ten in Latin`)]],
+sources:[['Dates in English, Linguapress','https://linguapress.com/grammar/dates.htm'],['How to Write Dates, Grammarly','https://www.grammarly.com/blog/writing-tips/how-to-write-dates/'],['How to say numbers (2), Liz Walter, Cambridge Dictionary blog (2016)','https://dictionaryblog.cambridge.org/2016/09/14/three-and-three-quarters-how-to-say-numbers-2'],['Prepositions of time, British Council LearnEnglish','https://learnenglish.britishcouncil.org/grammar/a1-a2-grammar/prepositions-time'],['Names of the days of the week, Wikipedia','https://en.wikipedia.org/wiki/Names_of_the_days_of_the_week'],['Month, Wikipedia','https://en.wikipedia.org/wiki/Month']]},
+'time-3':{nav:'3. The future',title:'Talk about the future',sub:true,intro:'English has more than one way to talk about the future. The situation helps you choose.',
+rules:[`
+Will: you decide now, promise or offer
+Form → subject + will + verb: I will call you. I’ll call you.
+You decide now → The phone is ringing. I’ll answer it.
+Promises and offers → I will always be with you. I’ll help you.
+Negative → I will not (won’t) be late.
+Question → Will you be available at midday?
+^ 1 2`,`
+Be going to: the plan already exists
+Form → subject + am, is, are + going to + verb: She is going to travel.
+Plan → We’re going to visit Rome in May.
+You can see it coming → Look at the clouds! It’s going to rain.
+Negative → I’m not going to buy it.
+Question → Are you going to study tonight?
+^ 1 2`,`
+Present continuous: an arrangement with another person
+The time and place are fixed → I’m meeting Ana on Friday at noon.
+Appointments → I’m seeing the dentist tomorrow.
+^ 1 2`,`
+Simple present: a fixed schedule
+Transport → The train leaves at 7:15. What time does the flight leave?
+Events → The concert begins at 8 p.m.
+^ 1`,`
+Future continuous: an action in progress at a future time
+Form → subject + will be + verb with -ing: We will be having a meeting.
+At a future moment → Don’t call at ten. I’ll be working.
+For a period → It will be raining all day tomorrow.
+^ 3`,`
+When, as soon as, before, after: no will in this part
+when → I’ll call you when I get home.
+as soon as → She will go to bed as soon as she gets home.
+before → I’ll finish before you arrive.
+^ -`,`
+Informal speech: short forms that you hear
+going to → gonna: I’m gonna be late.
+got to → gotta: I gotta go.
+Do not write them in formal texts → I am going to be late.
+^ -`],
+watch:['After will, the verb never changes: she will go, not “she will goes”.','I’m going to go to the mall is correct, but people often say I’m going to the mall.','Sometimes will and going to are both possible. The situation shows which one is better.','Do not forget be: I’m going to study, not “I going to study”.'],
+tables:[['Which form?',['Situation','Form','Example'],rows(`
+You decide now | will | I’ll help you.
+Promise | will | I won’t tell anyone.
+Plan | going to | I’m going to study law.
+You can see it coming | going to | It’s going to rain.
+Arrangement | present continuous | I’m meeting Leo at six.
+Fixed schedule | simple present | The bus leaves at noon.
+In progress at a future time | future continuous | I’ll be sleeping at 11.`)]],
+sources:[['Talking about the future, British Council LearnEnglish','https://learnenglish.britishcouncil.org/grammar/english-grammar-reference/talking-about-future'],['Future forms: will, be going to, present continuous, British Council LearnEnglish','https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/future-forms-will-be-going-present-continuous'],['Future continuous and future perfect, British Council LearnEnglish','https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/future-continuous-future-perfect']]},
+'time-4':{nav:'4. Appointments and schedules',title:'Appointments and schedules',sub:true,intro:'Words and sentences to make, change and cancel plans.',
+rules:[`
+Schedule: a noun and a verb
+Noun: the list of your activities → My schedule is full today.
+Verb: to choose a time → Let’s schedule a meeting for Monday.
+UK → a timetable for classes and trains, a diary for appointments
+^ -`,`
+Appointment, meeting, date, commitment: not the same
+appointment: a fixed time with a professional → a doctor’s appointment
+meeting: people talk about work or a topic → a team meeting
+date: a romantic meeting, or a day of the month → We’re going on a date.
+commitment: a serious promise for a long time → marriage, a long-term project
+^ -`,`
+Due and deadline: the last moment
+due + on or at → The report is due on Friday. It’s due at 5 p.m.
+due + by → The homework is due by tomorrow.
+deadline → The deadline is May 10.
+For events, use scheduled for → The meeting is scheduled for Tuesday, not “due to Tuesday”.
+^ -`,`
+Prepositions in a schedule: at, on, in, from, to, by
+at: clock times → at 2:30, at noon
+on: days and dates → on Tuesday, on May 3
+in: months, years, parts of the day → in June, in 2026, in the morning
+from ... to: start and end → from 9 a.m. to 5 p.m.
+by: not later than → by Friday
+^ 1`,`
+Making plans: useful sentences
+Ask → Are you free on Friday at ten?
+Suggest → How about Tuesday afternoon? Let’s meet at noon.
+Accept → Yes, that works for me.
+Refuse → I’m sorry, I can’t come on Monday.
+Change → Can we move the meeting to Wednesday?
+^ -`,`
+Change or cancel: four useful verbs
+postpone, or put off: a later time → Can we postpone the meeting?
+move: a new time → Can we move it to Friday?
+cancel: it will not happen → I need to cancel my appointment.
+confirm: it is certain → I’m calling to confirm our meeting.
+^ -`],
+watch:['American schedule starts with /sk/. British schedule often starts with /ʃ/.','When will the meeting be? The subject comes after will. Do not say “When will be the meeting?”','by Friday means on Friday or before. until Friday means that it continues up to Friday.','An appointment is not for friends. With friends, say I’m meeting my friends.'],
+tables:[],
+sources:[['Prepositions of time, British Council LearnEnglish','https://learnenglish.britishcouncil.org/grammar/a1-a2-grammar/prepositions-time']]},
+'time-5':{nav:'5. Holidays and vacations',title:'Holidays and vacations',sub:true,intro:'The most important holidays in the United States and in Brazil, and the words to talk about them.',
+rules:[`
+Holiday or vacation: it depends on the country
+US: a holiday is a special day → Christmas Day is a holiday.
+US: a vacation is a longer time without work or school → I’m on vacation.
+UK: holiday is used for both → I’m on holiday in Spain.
+^ 3`,`
+Fixed holidays: the same date every year
+Christmas Day → December 25
+Independence Day → July 4 in the US, September 7 in Brazil
+^ 1 2`,`
+Moving holidays: a day of the week, not a number
+Thanksgiving → the fourth Thursday of November
+Labor Day (US) → the first Monday of September
+^ 1`,`
+Easter and Carnival: the dates change together
+Easter → a Sunday in March or April
+Carnival Tuesday → 47 days before Easter Sunday
+Corpus Christi → 60 days after Easter Sunday
+^ 2 4`,`
+Eve: the day before
+Christmas Eve → December 24
+New Year’s Eve → December 31
+^ -`,`
+Prepositions: one day or the whole period?
+on + day → on Christmas Day, on New Year’s Eve, on July 4
+at + period → at Christmas, at Easter
+in + month → in December
+^ 5`,`
+What to say: good wishes for each day
+January 1 → Happy New Year!
+December 25 → Merry Christmas!
+Many different holidays → Happy holidays!
+^ -`],
+watch:['Labor Day is in September in the US, but on May 1 in Brazil and in many other countries.','Halloween and Valentine’s Day are popular, but people normally go to work.','The names of holidays start with capital letters: Thanksgiving, Easter.','Write the apostrophe: New Year’s Day, Presidents’ Day, All Souls’ Day.'],
+tables:[['Holidays in the United States',['Holiday','Date'],rows(`
+New Year’s Day | January 1
+Martin Luther King Jr. Day | third Monday of January
+Presidents’ Day | third Monday of February
+Memorial Day | last Monday of May
+Juneteenth | June 19
+Independence Day | July 4
+Labor Day | first Monday of September
+Columbus Day, or Indigenous Peoples’ Day | second Monday of October
+Veterans Day | November 11
+Thanksgiving | fourth Thursday of November
+Christmas Day | December 25`)],['National holidays in Brazil',['Holiday','Date'],rows(`
+New Year’s Day | January 1
+Good Friday | the Friday before Easter
+Tiradentes Day | April 21
+Labor Day | May 1
+Independence Day | September 7
+Our Lady of Aparecida | October 12
+All Souls’ Day | November 2
+Republic Day | November 15
+Black Consciousness Day | November 20
+Christmas Day | December 25`)],['Other popular days',['Day','Date'],rows(`
+Valentine’s Day (US) | February 14
+Carnival | February or March
+April Fools’ Day | April 1
+Halloween | October 31
+All Saints’ Day | November 1
+Black Friday | the day after Thanksgiving
+Christmas Eve | December 24
+New Year’s Eve | December 31`)]],
+sources:[['Federal holidays in the United States, Wikipedia','https://en.wikipedia.org/wiki/Federal_holidays_in_the_United_States'],['Public holidays in Brazil, Wikipedia','https://en.wikipedia.org/wiki/Public_holidays_in_Brazil'],['Holiday, Wikipedia','https://en.wikipedia.org/wiki/Holiday'],['Lent, Wikipedia','https://en.wikipedia.org/wiki/Lent'],['Prepositions of time, British Council LearnEnglish','https://learnenglish.britishcouncil.org/grammar/a1-a2-grammar/prepositions-time']]},
+'math-rules':{nav:'Rules for math',title:'How to say math in English',intro:'Read math from left to right, and say a word for each sign.',
+rules:[`
+The four operations: plus, minus, times, divided by
+Add → 1 + 1 = 2: one plus one equals two
+Subtract → 9 − 4 = 5: nine minus four equals five
+Multiply → 2 × 3 = 6: two times three equals six
+Divide → 12 ÷ 2 = 6: twelve divided by two equals six
+^ 1 2 4`,`
+Equal or not: many ways to say =
+The sign = → equals, is equal to, is
+The sign ≠ → 2 + 2 ≠ 5: two plus two is not equal to five
+The sign ≈ → is approximately equal to
+^ 1 4`,`
+Comparisons: the open side is next to the larger number
+The sign > → 7 > 3: seven is greater than three
+The sign < → 4 < 10: four is less than ten
+The sign ≥ → 10 ≥ x: ten is greater than or equal to x
+The sign ≤ → x ≤ 10: x is less than or equal to ten
+^ 1 4`,`
+Fractions: a cardinal number and then an ordinal number
+One part → 1/3: one third, or a third
+More than one part: add -s → 2/3: two thirds; 3/8: three eighths
+Two special names → 1/2: one half; 1/4: one quarter, or one fourth (US)
+With a whole number, say “and” → 2½: two and a half
+Large numbers: say “over” → 15/33: fifteen over thirty-three
+^ 1 2 3`,`
+Decimals: say “point”, and then each digit
+After the point → 9.18: nine point one eight
+Zero after the point → 4.05: four point oh five, or four point zero five
+Below 1 → 0.5: zero point five (US), nought point five (UK)
+^ 2`,`
+Percentages: the number and then “percent”
+No -s → 25%: twenty-five percent
+Decimals → 3.5%: three point five percent
+A part of a number → 15% of 200 is 30: fifteen percent of two hundred is thirty
+^ 1 3`,`
+Powers and roots: squared, cubed, to the power of
+² → 5²: five squared
+³ → 2³: two cubed
+Other powers → 3⁴: three to the power of four
+√ → √9: the square root of nine
+^ 2 4`,`
+Negative numbers: two words for one sign
+Say minus or negative → −5: minus five, or negative five
+Temperatures → −10°: minus ten degrees, or ten below zero
+^ 2`,`
+Names of the results: a word for each operation
+Add → the sum of four and six is ten
+Subtract → the difference between nine and four is five
+Multiply → the product of two and three is six
+Divide → the quotient of twelve and two is six
+^ -`],
+watch:['1/2 is one half, not “one second”.','A point is for decimals and a comma is for thousands: 1,500.75.','Say two times three equals six. The verb is singular: equals.','“Twice” means two times: twice five is ten.'],
+tables:[GUIDES['numbers-rules'].tables.at(-1)],
+sources:[COURSE,['How to say numbers (2), Liz Walter, Cambridge Dictionary blog (2016)','https://dictionaryblog.cambridge.org/2016/09/14/three-and-three-quarters-how-to-say-numbers-2'],['Writing Numbers, GrammarBook.com','https://www.grammarbook.com/numbers/numbers.asp'],['Glossary of mathematical symbols, Wikipedia','https://en.wikipedia.org/wiki/Glossary_of_mathematical_symbols']]},
+'weight-rules':{nav:'Rules for syllable weight',title:'Syllable weight and sonority',intro:'Syllables can be light or heavy. We measure the weight in morae (one mora, two morae). The sign is µ. Always look at the sounds, not the letters.',
+steps:['Write the sounds of the syllable: paid is /peɪd/.','Find the nucleus, the sound with the highest sonority. It is usually the vowel: /eɪ/.','Do not count the onset, the consonants before the nucleus: /p/ is 0 µ.','Count the nucleus: a short vowel is 1 µ, and a long vowel or a diphthong is 2 µ. /eɪ/ is 2 µ.','Add 1 µ if there is a coda, a consonant after the nucleus: /d/ is 1 µ.','Add the numbers: 2 + 1 = 3 µ. Paid is super-heavy.'],
+rules:[`
+Open and closed syllables: look at the last sound
+Open: it ends in a vowel sound → go /ɡoʊ/, tea /tiː/
+Closed: it ends in a consonant sound → cat /kæt/, ship /ʃɪp/
+The silent e is not a sound → late /leɪt/ is closed
+^ 1 2`,`
+Light syllable: 1 µ
+Short vowel, no coda → a in a-bout /ə/, di in di-plo-ma /dɪ/
+^ 1 2 3`,`
+Heavy syllable: 2 µ
+Short vowel + coda → cat /kæt/, bed /bɛd/
+Long vowel or diphthong, no coda → tea /tiː/, say /seɪ/
+^ 1 2 3`,`
+Super-heavy syllable: 3 µ
+Long vowel + coda → seat /siːt/, green /ɡɹiːn/
+Diphthong + coda → paid /peɪd/, time /taɪm/
+^ 1 2 3`,`
+Sonority: how open and strong a sound is
+Highest → vowels: 7
+In the middle → semi-vowels: 6; liquids: 5; nasals: 4
+Lowest → fricatives: 3; affricates: 2; stops: 1
+^ 1 5`,`
+The sonority rule: go up to the nucleus, and then go down
+Up in the onset → plant: /p/ 1, /l/ 5, /æ/ 7
+Down in the coda → plant: /æ/ 7, /n/ 4, /t/ 1
+Not possible in English → /lp/ at the start, /pm/ at the end
+^ 1 4`,`
+The exception /s/: it can come before a stop
+At the start → stop, spin, sky: /s/ is 3, but the stop is 1
+At the end → cats: /t/ is 1, but /s/ is 3
+^ 1 4 5`,`
+A consonant as nucleus: it must have high sonority
+Nasals and liquids can do it → but-ton /ˈbʌt.n̩/, bot-tle /ˈbɑː.ɾl̩/
+Stops, affricates and fricatives do not do it in English → every normal syllable needs a higher sound
+^ 1`,`
+Weight and stress: heavy syllables attract the stress
+Heavy before the last syllable → a-GEN-da, mo-MEN-tous
+Heavy last syllable in many verbs → e-VADE, ex-IST
+Light last syllable in many verbs → REL-ish, COV-et
+^ 6`],
+watch:['The onset has no weight: tea, tree and three all have 2 µ.','Double letters are one sound: in ap-praise, you hear one /p/: /ə.ˈpɹeɪz/.','Books do not always agree about the coda. On this page, any coda is 1 µ. For the stress rules of verbs, one final consonant does not make the syllable heavy.'],
+tables:GUIDES['syllables-rules'].tables,
+sources:[COURSE,['Syllable weight, Wikipedia','https://en.wikipedia.org/wiki/Syllable_weight'],['Mora (linguistics), Wikipedia','https://en.wikipedia.org/wiki/Mora_(linguistics)'],['Sonority sequencing principle, Wikipedia','https://en.wikipedia.org/wiki/Sonority_sequencing_principle'],['Sonority hierarchy, Wikipedia','https://en.wikipedia.org/wiki/Sonority_hierarchy'],['English Stress, John Coleman, University of Oxford','https://www.phon.ox.ac.uk/jcoleman/ENGLISH_STRESS.htm']]},
+'connected-rules':{nav:'Rules for connected speech',title:'Rules for connected speech',intro:'In natural speech, there is no pause between words. The last sound of one word meets the first sound of the next word.',
+steps:['Find the last sound of the first word and the first sound of the next word. Look at sounds, not letters.','Consonant + vowel? Link them: pick up.','Vowel + vowel? Add /w/ or /j/: go(w)out, see(j)it.','/t/ or /d/ between consonants? It often disappears: nex(t) door.','The same consonant two times? Say one long sound: black cat.'],
+rules:[`
+Consonant + vowel: the consonant moves to the next word
+Two words → an apple: a-napple; turn off: tur-noff
+Three words → pick it up: pi-ki-tup; what is it: wha-ti-zit
+^ 1 2 3 4`,`
+Add /w/: after a vowel with round lips
+After /uː/ → do it: do(w)it; blue ink: blue(w)ink
+After /oʊ/ → go out: go(w)out; no art: no(w)art
+After /aʊ/ → now is: now(w)is; how old: how(w)old
+^ 1 2 3 4`,`
+Add /j/, the y sound of “yes”: after a vowel with a smile
+After /iː/ → see it: see(j)it; be able: be(j)able
+After /aɪ/ → I agree: I(j)agree; tie it: tie(j)it
+After /eɪ/ → say it: say(j)it; pay it: pay(j)it
+^ 1 2 3 4`,`
+/t/ and /d/ disappear: when they are between consonants
+/t/ → next door: nex-door; must be: mus-be; last night: las-night
+/d/ → old man: ol-man; stand by: stan-by
+Inside a word → Christmas, sandwich
+^ 1 2 3 4`,`
+/t/ and /d/ stay: when the next word starts with a vowel
+They link to the vowel → just enough: jus-tenough; find out: fin-dout
+^ 2`,`
+The same consonant two times: make one long sound
+Do not stop between them → black cat, big game, same money
+With t and d: hold, and open only one time → hot tea, bad dog
+^ 1 3`,`
+/t/ or /d/ + /j/: they become a new sound
+/t/ + /j/ → meet you: mee-/tʃ/-ou; don’t you: don-/tʃ/-ou
+/d/ + /j/ → did you: di-/dʒ/-ou; would you: woul-/dʒ/-ou
+^ 3`],
+watch:['Look at the sound, not the letter: one apple links with /n/, but “use it” links with /z/.','you starts with a consonant sound, /j/. hour starts with a vowel sound: an hour.','Do not make /w/ and /j/ too strong. They are short.','In British English, an r sound can also join vowels: law(r)and order.'],
+tables:[['Practice: read these sentences aloud',['Sentence','What happens'],rows(`
+Let’s eat out and watch a movie. | link: let’s‿eat‿out‿an(d) watch‿a movie
+I will oven cook apple cake and Annie will oven bake enchiladas. | link: will‿oven cook‿apple cake‿and‿Annie will‿oven bake‿enchiladas
+Lovely Annie, let’s just do it. | add and delete: lovely(j)Annie, let’s jus(t) do(w)it`)]],
+sources:[COURSE,['Connected speech, part 2, British Council TeachingEnglish','https://www.teachingenglish.org.uk/professional-development/teachers/knowing-subject/connected-speech-part-2'],['Connected Speech, RMIT University Pathways (2020)','https://www.rmit.edu.au/up/news/blog/connected-speech'],['5 Features of Connected Speech, ESLbase','https://www.eslbase.com/tefl-a-z/connected-speech'],['Connected speech (video used in the course)','https://www.youtube.com/watch?v=DORdusbMrrE']]}});
 for(const g of Object.values(GUIDES))g.rules=g.rules.map(lines);
+// Exercise pages with ten questions each. "question → answer | other correct answers # wrong choices, or - to write the answer # explanation".
+// In the audio page, the question is the word that the student hears.
+const VOICE=['voiced','voiceless'],SHAPE=['open','closed'],WEIGHT=['light','heavy','super-heavy'];
+const JOIN=['add /w/','add /j/','consonant + vowel'],MEET=['the /t/ or /d/ disappears','the /t/ or /d/ links to the vowel','one long sound'];
+const SETS={
+'phonetics-1':{nav:'1. Minimal pairs',title:'Minimal pairs: which word do you hear?',text:'Two words with only one different sound are a minimal pair. Press Play, listen, and choose the word.',audio:true,items:`
+sheep → sheep # ship # sheep has the long /iː/. ship has the short /ɪ/.
+full → full # fool # full has the short /ʊ/. fool has the long /uː/.
+bad → bad # bed # bad has /æ/, with the mouth more open. bed has /ɛ/.
+three → three # tree # three starts with /θ/, with the tongue between the teeth. tree starts with /t/.
+think → think # sink # think starts with /θ/. sink starts with /s/.
+very → very # berry # very starts with /v/, with the teeth on the lip. berry starts with /b/.
+light → light # right # light starts with /l/. right starts with /ɹ/.
+hat → hat # rat # hat starts with /h/, only air. rat starts with /ɹ/.
+catch → catch # cash # catch ends in /tʃ/. cash ends in /ʃ/.
+cap → cap # cab # cap ends in the voiceless /p/. cab ends in the voiced /b/, and its vowel is longer.`},
+'phonetics-2':{nav:'2. From IPA to words',title:'Read the IPA and write the word',text:'Read the sounds between the slashes and write the word in normal spelling.',hint:'Write the word',items:`
+/tiː/ → tea | tee # - # /iː/ is the long vowel of “see”.
+/ʃɪp/ → ship # - # /ʃ/ is usually written sh.
+/θɪŋk/ → think # - # /θ/ is written th, and /ŋk/ is written nk.
+/ʃuː/ → shoe | shoo # - # /uː/ is the long vowel of “blue”.
+/dʒʌmp/ → jump # - # /dʒ/ is often written j.
+/naɪt/ → night | knight # - # The letters gh, and the k of knight, have no sound.
+/bɔɪ/ → boy | buoy # - # /ɔɪ/ is written oy or oi.
+/tʃɛɹ/ → chair # - # /tʃ/ is usually written ch.
+/ˈfɑːðəɹ/ → father # - # /ð/ is the voiced th.
+/ˈplɛʒəɹ/ → pleasure # - # /ʒ/ is written s in this word.`},
+'phonetics-3':{nav:'3. Voice, place and manner',title:'How do we make the sounds?',text:'Choose the correct answer. Say the sound and feel your throat, lips and tongue.',items:`
+The first sound of “zoo” → voiced # voiceless # /z/ makes your throat vibrate.
+The first sound of “ship” → voiceless # voiced # /ʃ/ is only air. Your throat does not vibrate.
+The last sound of “dogs” → voiced # voiceless # After the voiced /ɡ/, the s sounds like /z/.
+The last sound of “cats” → voiceless # voiced # After the voiceless /t/, the s sounds like /s/.
+Where do we make /p/ and /b/? → with both lips (bilabial) # with the tongue between the teeth (dental) | with the back of the tongue (velar) # Your lips close and open.
+Where do we make the first sound of “think”? → with the tongue between the teeth (dental) # with both lips (bilabial) | with the back of the tongue (velar) # /θ/ and /ð/ are the two dental sounds of English.
+Where do we make /k/ and /ɡ/? → with the back of the tongue (velar) # with the lip and the teeth (labiodental) | with both lips (bilabial) # The back of the tongue touches the soft palate.
+Where do we make /f/ and /v/? → with the lip and the teeth (labiodental) # with the tongue between the teeth (dental) | with both lips (bilabial) # The upper teeth touch the lower lip.
+Which sound is nasal? → /m/ # /b/ | /s/ # The air of /m/, /n/ and /ŋ/ goes out through the nose.
+Which sound stops the air completely? → /t/ # /s/ | /l/ # /t/ is a stop. The air of /s/ and /l/ does not stop.`},
+'time-1-1':{nav:'1. Write the time',title:'What time is it?',text:'Write the time in words. American and British answers are both correct.',hint:'Write the time in words',items:`
+3:00 → three o’clock | three # - # Use o’clock only for full hours.
+7:30 → seven thirty | half past seven # -
+10:15 → ten fifteen | quarter after ten | quarter past ten # - # Say “after” in the US and “past” in the UK.
+8:45 → eight forty-five | quarter to nine | quarter of nine # - # After half past, count the minutes to the next hour.
+6:10 → six ten | ten after six | ten past six # -
+5:20 → five twenty | twenty after five | twenty past five # -
+9:05 → nine oh five | nine o five | five after nine | five past nine # - # Say “oh” for the zero.
+11:50 → eleven fifty | ten to twelve | ten of twelve # -
+12:00 (in the day) → noon | twelve o’clock | twelve | midday | twelve noon | twelve pm # - # 12:00 at night is midnight.
+1:35 → one thirty-five | twenty-five to two | twenty-five of two # -`},
+'time-1-2':{nav:'2. Understand the time',title:'Which time is it?',text:'Read the words and choose the time.',items:`
+“It’s a quarter after four.” → 4:15 # 3:45 | 4:45 # A quarter is 15 minutes.
+“It’s ten to nine.” → 8:50 # 9:10 | 9:50 # “To” counts the minutes before the next hour.
+“It’s half past eleven.” → 11:30 # 10:30 | 12:30 # Half past means 30 minutes after.
+“It’s twenty past two.” → 2:20 # 1:40 | 2:12 # “Past” is mainly British. Americans often say “after”.
+“It’s five to one.” → 12:55 # 1:05 | 5:01 # It is five minutes before one.
+“It’s a quarter to seven.” → 6:45 # 7:15 | 7:45 # It is 15 minutes before seven.
+“It’s nine oh five.” → 9:05 # 9:50 | 5:09 # “Oh” is the zero.
+“The flight leaves at twenty fifteen.” → 8:15 p.m. # 2:15 p.m. | 8:50 p.m. # Airports often use the 24-hour clock: 20:15.
+“It’s midnight.” → 12 a.m. # 12 p.m. | 11 p.m. # 12 p.m. is noon.
+“It’s twenty-five after three.” → 3:25 # 2:35 | 3:52 # “After” is American. In the UK, say “twenty-five past three”.`},
+'time-1-3':{nav:'3. Parts of the day',title:'Parts of the day',text:'Choose the correct answer.',items:`
+The first light of the day, before the sun comes up → dawn # dusk | noon # Dawn is before sunrise.
+The sun comes up → sunrise # sunset | midnight # The sun rises in the morning.
+The sun goes down → sunset # sunrise | noon # After sunset, there is still some light: dusk.
+The last light of the day, after the sun goes down → dusk # dawn | noon # Dusk is after sunset and before night.
+12:00 in the day → noon # midnight | dawn # “Midday” is another word for noon.
+3:00 p.m. → afternoon # morning | night # The afternoon starts after noon.
+At 7 p.m., you arrive at a restaurant. What do you say? → Good evening! # Good night! | Good morning! # “Good evening” is a greeting.
+At 11 p.m., you leave your friend’s house. What do you say? → Good night! # Good evening! | Good afternoon! # Say “good night” when you leave or go to bed.
+I like to study _ night. → at # in | on # Say at night, but in the morning.
+It’s six o’clock _ the morning. → in # at | on # Say in the morning, in the afternoon and in the evening.`},
+'time-2-1':{nav:'1. Dates and years',title:'Write the dates and years in words',text:'Write how you say each date, year or ordinal number.',hint:'Write it in words',items:`
+21st → twenty-first # - # Only the last part changes.
+12th → twelfth # - # Be careful: ve changes to f.
+40th → fortieth # - # The y changes to ie.
+the year 1995 → nineteen ninety-five | nineteen hundred and ninety-five # - # Read two numbers of two digits.
+the year 1904 → nineteen oh four | nineteen o four | nineteen hundred and four # - # Say “oh” for the zero.
+the year 2000 → two thousand | the year two thousand # -
+the year 2026 → twenty twenty-six | two thousand and twenty-six # -
+July 4 → July fourth | the fourth of July | July the fourth # - # We write 4, but we say “fourth”.
+December 25 → December twenty-fifth | the twenty-fifth of December | December the twenty-fifth # -
+the 1980s → the nineteen eighties | the eighties # - # A decade is a plural.`},
+'time-2-2':{nav:'2. Days, months and seasons',title:'Days, months and seasons',text:'Write the answer. Remember the capital letter for days and months.',hint:'Write the answer',items:`
+The day after Tuesday → Wednesday # - # The first d has no sound: /ˈwɛnzdeɪ/.
+The day before Friday → Thursday # - # It starts with /θ/.
+The first day of the working week → Monday # - # Monday to Friday are weekdays.
+The two days of the weekend → Saturday and Sunday | Sunday and Saturday # -
+The month after January → February # - # The first r is often silent.
+The eighth month of the year → August # -
+The last month of the second quarter (Q2) → June # - # Q2 is April, May and June.
+The first month of the fourth quarter (Q4) → October # - # Q4 is October, November and December.
+The British word for fall → autumn # - # The final n is silent.
+The season after winter → spring # -`},
+'time-2-3':{nav:'3. American or British date?',title:'Dates, names and prepositions',text:'Choose the correct answer.',items:`
+04/01/2026 in the US → April 1 # January 4 | January 1 # The month comes first.
+04/01/2026 in the UK → 4 January # 1 April | 4 April # The day comes first.
+Which day has its name from the Moon? → Monday # Sunday | Saturday # Sunday is the day of the Sun, and Saturday is the day of Saturn.
+Which day has its name from Thor? → Thursday # Tuesday | Friday # Tuesday comes from Týr, and Friday comes from Frigg.
+Which month has its name from Julius Caesar? → July # June | August # August has its name from Augustus.
+“October” comes from a Latin number. Which one? → eight # ten | nine # It was the eighth month of the old Roman calendar.
+1965 was in ... → the sixties # the fifties | the seventies # The sixties are 1960 to 1969.
+The course starts _ October. → in # on | at # Use “in” for months.
+The course starts _ October 5. → on # in | at # Use “on” for dates.
+Monday to Friday are ... → weekdays # weekends | holidays # They are also called business days.`},
+'time-3-1':{nav:'1. Will or going to',title:'Will or going to?',text:'Choose the correct answer.',items:`
+“The phone is ringing.” “OK, I _ answer it.” → will # am going to | am # You decide now, so use “will”.
+We have the tickets. We _ fly to Lisbon in May. → are going to # will | are # The plan already exists, so use “going to”.
+Look at those black clouds! It _ rain. → is going to # will | is # You can see it now, so use “going to”.
+“I’m cold.” “I _ close the window for you.” → will # am going to | am # You offer now, so use “will”.
+Don’t worry. I _ tell anyone. I promise! → won’t # don’t | am not # Use “will” or “won’t” for promises.
+They _ going to move to a new house. → are # will | do # The form is be + going to + verb.
+He will _ home soon. → come # comes | coming # After “will”, use the base verb.
+I’m going _ study tonight. → to # at | for # The form is be + going to + verb.
+_ you going to invite them? → Are # Will | Do # In questions, “be” comes first.
+In informal speech, “gonna” means ... → going to # got to | want to # “Gotta” is “got to”, and “wanna” is “want to”.`},
+'time-3-2':{nav:'2. Future actions and schedules',title:'Future actions and schedules',text:'Choose the correct verb.',items:`
+This time tomorrow, I _ on the beach. → will be lying # lie | will lying # Use will be + -ing for an action in progress at a future time.
+Don’t call at ten. We _ a meeting. → will be having # had | will having # At ten, the meeting is in progress.
+It will be _ all day tomorrow. → raining # rain | rains # The form is will be + -ing.
+At 9 p.m. tonight, they _ from home. → will be working # worked | will working # The form is will be + -ing.
+The concert _ at 8 p.m. It’s on the program. → begins # begin | beginning # Use the simple present for schedules.
+What time _ the flight to New York leave? → does # is | do # Use the simple present for schedules: does + base verb.
+The bus from London _ at midday every day. → arrives # arrive | arriving # Use the simple present for schedules.
+I _ the dentist tomorrow at three. I have an appointment. → am seeing # saw | seeing # Use the present continuous for an arrangement.
+I’ll call you when I _ home. → get # will get | getting # After “when”, do not use “will”.
+She will go to bed as soon as she _ home. → gets # will get | getting # After “as soon as”, do not use “will”.`},
+'time-3-3':{nav:'3. Write the sentence',title:'Write the future sentence',text:'Use the words and the form in parentheses to write a complete sentence or question.',hint:'Write the sentence',items:`
+she / arrive / at noon (will) → She will arrive at noon | She’ll arrive at noon # -
+I / study / tonight (going to) → I am going to study tonight | I’m going to study tonight # -
+they / work / all day (will be -ing) → They will be working all day | They’ll be working all day # -
+we / visit / Rome (going to) → We are going to visit Rome | We’re going to visit Rome # -
+he / be / late (will, negative) → He will not be late | He won’t be late # - # The short form of will not is won’t.
+you / travel / in July (going to, question) → Are you going to travel in July # - # In questions, “be” comes first.
+it / rain / tomorrow (will, question) → Will it rain tomorrow # - # In questions, “will” comes first.
+the train / leave / at six (simple present) → The train leaves at six | The train leaves at 6 # - # Remember the -s.
+I / wait / for you (will be -ing) → I will be waiting for you | I’ll be waiting for you # -
+they / buy / a car (going to, negative) → They are not going to buy a car | They aren’t going to buy a car | They’re not going to buy a car # -`},
+'time-4-1':{nav:'1. Plans and schedules',title:'Make plans and read schedules',text:'Choose the correct answer.',items:`
+“The class starts at a quarter to six.” What time is that? → 5:45 # 6:15 | 6:45 # It is fifteen minutes before six.
+An American friend writes 03/04/2026. Which day is it? → March 4 # April 3 | April 4 # In the US, the month comes first.
+A British company writes 05/06/2026. Which day is it? → 5 June # 6 May | 6 June # In the UK, the day comes first.
+The doctor can see you _ Tuesday _ 2:30. → on, at # at, on | in, at # Use “on” for days and “at” for clock times.
+The office is open from 9 a.m. _ 5 p.m. → to # at | on # We say from ... to ...
+“Please send the report by Friday.” When is it too late? → on Saturday # on Thursday | on Friday # “By Friday” means on Friday or before.
+The train _ at 7:15 every morning. → leaves # leave | leaving # Use the simple present for schedules.
+“Let’s move the meeting from 3:00 to 3:30.” What is the new time? → 3:30 # 3:00 | 2:30 # “Move from ... to ...”: the new time comes after “to”.
+Which time is noon? → 12:00 in the day # 12:00 at night | 6:00 in the evening # 12:00 at night is midnight.
+“I can’t come on Monday. Can we _ the meeting to Wednesday?” → move # cancel | finish # “Move a meeting” means to change its day or time.`},
+'time-4-2':{nav:'2. Schedule vocabulary',title:'Words for schedules and appointments',text:'Choose the correct word.',items:`
+A fixed time to see a doctor or a dentist → appointment # commitment | deadline # “I have an appointment at three.”
+The last day or time to finish something → deadline # holiday | meeting # “The deadline is Friday.”
+My homework is _ on Friday. → due # schedule | do # “Due on Friday” means that Friday is the deadline.
+The meeting is scheduled _ Tuesday at 11 a.m. → for # to | by # Say scheduled for + the day or the time.
+Marriage, a long-term job or a big project → commitment # appointment | deadline # A commitment is a serious promise for a long time.
+To change an event to a later date → postpone # cancel | confirm # “Put off” has the same meaning.
+To decide that an event will not happen → cancel # postpone | schedule # “The meeting is canceled.” (UK: cancelled)
+To say that a plan is certain → confirm # cancel | postpone # “Can you confirm the time, please?”
+A list of your classes, meetings and their times → schedule # deadline | commitment # “My schedule is full this week.”
+“When _?” “At 10:30 a.m.” → will the meeting be # will be the meeting | the meeting will be # In questions, the subject comes after “will”.`},
+'time-4-3':{nav:'3. Read a schedule',title:'Read Ana’s schedule',text:'<strong>Monday:</strong> 9:00 a.m. English class (90 minutes); 2:30 p.m. dentist. <strong>Tuesday:</strong> 10:15 a.m. team meeting. <strong>Wednesday:</strong> free. <strong>Thursday:</strong> 6:00 p.m. gym. <strong>Friday:</strong> report due at 5:00 p.m.',items:`
+What does Ana have on Monday morning? → an English class # a dentist appointment | a team meeting # The class is at 9:00 a.m. on Monday.
+When is her dentist appointment? → on Monday at half past two # on Monday at half past three | on Tuesday at half past two # 2:30 is half past two.
+What time does the English class end? → at 10:30 # at 9:30 | at 11:00 # Ninety minutes is one hour and a half.
+What time is the team meeting? → at a quarter after ten # at a quarter to ten | at half past ten # 10:15 is a quarter after ten.
+Which day is Ana free all day? → Wednesday # Thursday | Friday # There is nothing on Wednesday.
+When does she go to the gym? → on Thursday evening # on Thursday morning | on Wednesday evening # 6:00 p.m. is in the evening.
+When is the deadline for the report? → on Friday at five p.m. # on Friday at noon | on Thursday at five p.m. # “Due” shows the deadline.
+“Ana, are you free on Thursday morning?” → Yes, I am. # No, I have a meeting. | No, I’ll be at the gym. # The gym is in the evening.
+“Ana, can we have lunch on Wednesday?” → Yes, that works for me. # Sorry, I have a class. | Sorry, I’ll be at the dentist. # She is free on Wednesday.
+The team meeting moves to one hour later. When is it now? → at 11:15 # at 9:15 | at 10:45 # 10:15 + one hour = 11:15.`},
+'time-5-1':{nav:'1. When is it?',title:'When is the holiday?',text:'Choose the correct date.',items:`
+Christmas Day → December 25 # December 24 | January 1 # December 24 is Christmas Eve.
+New Year’s Eve → December 31 # January 1 | December 24 # January 1 is New Year’s Day.
+Halloween → October 31 # November 1 | October 12 # November 1 is All Saints’ Day.
+April Fools’ Day → April 1 # April 21 | May 1 # People play jokes on this day.
+Independence Day in the US → July 4 # June 19 | September 7 # September 7 is Independence Day in Brazil.
+Labor Day in the US → the first Monday of September # May 1 | the last Monday of May # Brazil and many other countries celebrate workers on May 1.
+Thanksgiving in the US → the fourth Thursday of November # the fourth Friday of November | December 25 # The next day is Black Friday.
+Martin Luther King Jr. Day → the third Monday of January # the first Monday of January | the third Monday of February # Presidents’ Day is the third Monday of February.
+Memorial Day in the US → the last Monday of May # May 1 | the first Monday of June # It remembers soldiers who died.
+Tiradentes Day in Brazil → April 21 # April 1 | November 15 # November 15 is Republic Day.`},
+'time-5-2':{nav:'2. Holiday or vacation?',title:'Words for holidays and vacations',text:'Choose the correct answer.',items:`
+In the US, two weeks without work in July are a ... → vacation # holiday | weekend # Americans say “I’m on vacation”.
+In the UK, two weeks without work in July are a ... → holiday # vacation | weekend # The British say “I’m on holiday”.
+One special day, such as Christmas Day, is a ... → holiday # vacation | weekday # “Holiday” comes from “holy day”.
+The evening or the day before a holiday → eve # dusk | dawn # Christmas Eve and New Year’s Eve are the most common.
+The Friday after Thanksgiving → Black Friday # Good Friday | Casual Friday # Many stores have low prices.
+Juneteenth remembers ... → the end of slavery in the US # the end of a war | the first president # It is on June 19.
+Easter Sunday is always ... → in March or April # in May | in December # The date changes every year.
+What do you say on January 1? → Happy New Year! # Merry Christmas! | Happy birthday! # You can also say it at midnight on December 31.
+We have a family dinner _ Christmas Day. → on # at | in # Use “on” for one day.
+Many people travel _ Christmas. → at # on | by # Use “at” for the whole holiday period.`},
+'time-5-3':{nav:'3. Say the dates',title:'Say the dates of the holidays',text:'Write the date in words, as you say it.',hint:'Write the date in words',items:`
+New Year’s Day: January 1 → January first | the first of January | January the first # - # We write 1, but we say “first”.
+Valentine’s Day: February 14 → February fourteenth | the fourteenth of February | February the fourteenth # - # It is a day for love, but it is not a day off.
+Juneteenth: June 19 → June nineteenth | the nineteenth of June | June the nineteenth # - # The name comes from June + nineteenth.
+Independence Day in Brazil: September 7 → September seventh | the seventh of September | September the seventh # - # In the US, Independence Day is July 4.
+Our Lady of Aparecida: October 12 → October twelfth | the twelfth of October | October the twelfth # - # Be careful with the spelling: ve changes to f.
+Halloween: October 31 → October thirty-first | the thirty-first of October | October the thirty-first # - # 31 ends in “first”.
+All Souls’ Day: November 2 → November second | the second of November | November the second # - # It is a national holiday in Brazil.
+Republic Day in Brazil: November 15 → November fifteenth | the fifteenth of November | November the fifteenth # - # Be careful: fifteenth, with -teen.
+Black Consciousness Day in Brazil: November 20 → November twentieth | the twentieth of November | November the twentieth # - # The y of twenty changes to ie.
+Christmas Eve: December 24 → December twenty-fourth | the twenty-fourth of December | December the twenty-fourth # - # “Eve” is the day before.`},
+'math-1':{nav:'1. Operations',title:'Say the operation',text:'Write each operation in words.',hint:'Write it in words',items:`
+1 + 1 = 2 → one plus one equals two # -
+9 − 4 = 5 → nine minus four equals five # -
+2 × 3 = 6 → two times three equals six | two multiplied by three equals six # -
+12 ÷ 2 = 6 → twelve divided by two equals six # -
+2 + 2 ≠ 5 → two plus two is not equal to five | two plus two does not equal five | two plus two is not five # -
+7 > 3 → seven is greater than three | seven is more than three | seven is bigger than three # - # The open side is next to the larger number.
+4 < 10 → four is less than ten | four is smaller than ten # - # The open side is next to the larger number.
+5² = 25 → five squared equals twenty-five | five to the power of two equals twenty-five | five to the second power equals twenty-five # - # For ², say “squared”.
+2³ = 8 → two cubed equals eight | two to the power of three equals eight | two to the third power equals eight # - # For ³, say “cubed”.
+√9 = 3 → the square root of nine equals three # -`},
+'math-2':{nav:'2. Fractions, decimals, percentages',title:'Say the fraction, the decimal or the percentage',text:'Write each number in words.',hint:'Write it in words',items:`
+1/2 → one half | half | one over two # - # Do not say “one second”.
+1/3 → one third | one over three # -
+3/4 → three quarters | three fourths | three over four # - # “Fourths” is American.
+2/3 → two thirds | two over three # - # With more than one part, add -s.
+3/8 → three eighths | three over eight # -
+2½ → two and a half | two and one half # -
+3.2 → three point two # -
+9.18 → nine point one eight # - # After the point, say each digit.
+0.5 → zero point five | nought point five | naught point five | point five | oh point five # - # “Nought” is British.
+25% → twenty-five percent # -`},
+'math-3':{nav:'3. Understand the math',title:'Read the words and find the math',text:'Choose the correct answer.',items:`
+“Six times seven” → 6 × 7 # 6 + 7 | 6 ÷ 7 # “Times” means multiplication.
+“Twenty divided by five is four” → 20 ÷ 5 = 4 # 20 − 5 = 4 | 5 ÷ 20 = 4 # The number that you divide comes first.
+“Two thirds” → 2/3 # 3/2 | 2.3 # Say the top number first.
+“Ten is greater than or equal to x” → 10 ≥ x # 10 ≤ x | 10 > x # The open side is next to the larger number.
+“Four point oh five” → 4.05 # 4.5 | 405 # “Oh” is the zero.
+“Negative five” → −5 # 0.5 | 1/5 # “Minus five” is also correct.
+“Three to the power of four” → 3⁴ # 3 × 4 | 4³ # 3⁴ = 3 × 3 × 3 × 3.
+“Fifteen percent of two hundred is ...” → thirty # fifteen | two hundred and fifteen # Ten percent is 20, and five percent is 10.
+“A half plus a quarter equals ...” → three quarters # two sixths | one eighth # A half is two quarters.
+“The sum of four and six is ...” → ten # twenty-four | two # A sum is the result when you add.`},
+'weight-1':{nav:'1. Open or closed?',title:'Open or closed syllable?',text:'Look at the sounds, not the letters. Does the syllable end in a vowel sound (open) or in a consonant sound (closed)?',choices:SHAPE,items:`
+go /ɡoʊ/ → open # - # It ends in a vowel sound.
+cat /kæt/ → closed # - # It ends in /t/.
+tea /tiː/ → open # - # It ends in /iː/.
+late /leɪt/ → closed # - # The e is silent, so the last sound is /t/.
+la in la-zy /leɪ/ → open # - # The /z/ starts the next syllable.
+bas in bas-ket /bæs/ → closed # - # It ends in /s/.
+di in di-plo-ma /dɪ/ → open # - # The /pl/ starts the next syllable.
+ship /ʃɪp/ → closed # - # It ends in /p/.
+play /pleɪ/ → open # - # The y is part of the vowel sound /eɪ/.
+nap in nap-kin /næp/ → closed # - # The /k/ starts the next syllable.`},
+'weight-2':{nav:'2. Light, heavy, super-heavy',title:'Light, heavy or super-heavy?',text:'Count the morae (µ): a short vowel is 1, a long vowel or a diphthong is 2, and the coda is 1. Light is 1, heavy is 2, super-heavy is 3.',choices:WEIGHT,items:`
+a in a-bout /ə/ → light # - # Short vowel: 1 µ.
+cat /kæt/ → heavy # - # Short vowel + coda: 1 + 1 = 2 µ.
+say /seɪ/ → heavy # - # Diphthong: 2 µ.
+paid /peɪd/ → super-heavy # - # Diphthong + coda: 2 + 1 = 3 µ.
+di in di-plo-ma /dɪ/ → light # - # Short vowel: 1 µ.
+seat /siːt/ → super-heavy # - # Long vowel + coda: 2 + 1 = 3 µ.
+bed /bɛd/ → heavy # - # Short vowel + coda: 1 + 1 = 2 µ.
+tree /tɹiː/ → heavy # - # Long vowel: 2 µ. The onset /tɹ/ does not count.
+the /ðə/ → light # - # Short vowel: 1 µ. The onset does not count.
+time /taɪm/ → super-heavy # - # Diphthong + coda: 2 + 1 = 3 µ.`},
+'weight-3':{nav:'3. Sonority and weight',title:'Use sonority and weight together',text:'Use the sonority scale and the weight of the syllables to choose the answer.',items:`
+Which sound has the highest sonority? → /l/ # /t/ | /s/ # /l/ is a liquid: level 5. /s/ is level 3 and /t/ is level 1.
+Which sound has the lowest sonority? → /p/ # /m/ | /w/ # /p/ is a stop: level 1.
+Which sound is the peak (nucleus) of “plant” /plænt/? → /æ/ # /l/ | /n/ # Vowels have the highest sonority.
+Which group can start an English syllable? → /pl/ # /lp/ | /ɹt/ # Before the vowel, sonority goes up: /p/ is 1 and /l/ is 5.
+Which group can end an English syllable? → /mp/ # /pm/ | /kl/ # After the vowel, sonority goes down: /m/ is 4 and /p/ is 1.
+Why is “stop” an exception to the sonority rule? → /s/ has higher sonority than /t/ # /t/ has higher sonority than /s/ | it has no vowel # Before the vowel, sonority should go up, but from /s/ to /t/ it goes down.
+What is the nucleus of the second syllable of “button” /ˈbʌt.n̩/? → /n/ # /t/ | /ʌ/ # There is no vowel sound there, and /n/ has higher sonority than /t/.
+Which part gives weight to “train” /tɹeɪn/? → /eɪn/ # /tɹ/ | /tɹeɪn/ # Only the nucleus and the coda have weight.
+Which syllable is the heaviest? → green /ɡɹiːn/ # tree /tɹiː/ | the /ðə/ # green has 3 µ, tree has 2 µ, and the has 1 µ.
+a-gen-da /ə.dʒɛn.də/: which syllable is heavy and takes the stress? → gen # a | da # gen has a coda: 2 µ. The other two are light.`},
+'connected-1':{nav:'1. Which sound joins them?',title:'Which sound joins the words?',text:'Say the words together, without a pause. Do you add /w/, add /j/ (the y sound of “yes”), or link a consonant to a vowel?',choices:JOIN,items:`
+go out → add /w/ # - # After /oʊ/, add /w/.
+see it → add /j/ # - # After /iː/, add /j/.
+pick up → consonant + vowel # - # The /k/ joins the vowel: pi-ckup.
+I agree → add /j/ # - # After /aɪ/, add /j/.
+how old → add /w/ # - # After /aʊ/, add /w/.
+an apple → consonant + vowel # - # The /n/ joins the vowel: a-napple.
+say it → add /j/ # - # After /eɪ/, add /j/.
+who is → add /w/ # - # After /uː/, add /w/.
+three apples → add /j/ # - # After /iː/, add /j/.
+you are → add /w/ # - # After /uː/, add /w/.`},
+'connected-2':{nav:'2. Disappear, link or lengthen?',title:'What happens between the words?',text:'Look at the last sound of the first word and the first sound of the second word. What happens in natural speech?',choices:MEET,items:`
+next door → the /t/ or /d/ disappears # - # The /t/ is between consonants: nex-door.
+black cat → one long sound # - # /k/ and /k/ are the same consonant.
+just enough → the /t/ or /d/ links to the vowel # - # The next word starts with a vowel: jus-tenough.
+old man → the /t/ or /d/ disappears # - # The /d/ is between consonants: ol-man.
+big game → one long sound # - # /ɡ/ and /ɡ/ are the same consonant.
+first of all → the /t/ or /d/ links to the vowel # - # The next word starts with a vowel: firs-tof-all.
+must be → the /t/ or /d/ disappears # - # The /t/ is between consonants: mus-be.
+find out → the /t/ or /d/ links to the vowel # - # The next word starts with a vowel: fin-dout.
+last night → the /t/ or /d/ disappears # - # The /t/ is between consonants: las-night.
+same money → one long sound # - # /m/ and /m/ are the same consonant.`},
+'connected-3':{nav:'3. Find the words',title:'Find the words in connected speech',text:'This is how the words sound together. Write them in normal spelling.',hint:'Write the words',items:`
+/duːwɪt/ → do it # - # Add /w/ between the vowels.
+/tɜːɹnɔːf/ → turn off # - # The /n/ joins the vowel.
+/ɡoʊwəweɪ/ → go away # - # Add /w/ between the vowels.
+/ənɛɡ/ → an egg # - # The /n/ joins the vowel.
+/taɪjɪt/ → tie it # - # Add /j/ between the vowels.
+/nɛkswiːk/ → next week # - # The /t/ disappears between consonants.
+/wʌtɪzɪt/ → what is it # - # Each consonant joins the next vowel.
+/miːtʃuː/ → meet you # - # /t/ + /j/ become /tʃ/.
+/dɪdʒuː/ → did you # - # /d/ + /j/ become /dʒ/.
+/pɪkɪtʌp/ → pick it up # - # Each consonant joins the next vowel.`}};
+// Small differences that are also correct: "one hundred (and) five", "is" or "is equal to", "ten minutes past", "9 a.m.".
+const said=s=>[[/\b(hundred|thousand) and\b/g,'$1'],[/\b(the|minutes?) /g,''],[/\bo clock\b/,'oclock'],[/\bper cent\b/,'percent'],[/\b([ap]) m\b/,'$1m'],[/\b(until|till?)\b/,'to'],
+  [/\bmultiplied by\b/,'times'],[/\bisnt\b/,'is not'],[/\bdoesnt\b/,'does not'],[/\bis(?! (not|equal|greater|more|less|bigger|smaller|it)\b)/,'equals'],[/\b(is )?equals?( to)?\b/,'equals'],[/^one quarter\b/,'quarter']]
+  .reduce((x,[a,b])=>x.replace(a,b),clean(s.replace(/['’?!]/g,'')));
+for(const s of Object.values(SETS))s.items=lines(s.items).map(l=>{
+  const [qa,wrong='-',note='']=l.split(' # '),[ask,right]=qa.split(' → '),names=right.split(' | ');
+  const choices=s.choices||(wrong==='-'?null:[names[0],...wrong.split(' | ')].sort());
+  return {ask,note,choices,answer:names.join(' / '),check:choices?v=>v===names[0]:v=>names.some(n=>said(n)===said(v))};
+});
+CLIPS.pairs=SETS['phonetics-1'].items.map(({ask})=>({text:ask,file:ask}));
 // --- end logic
 
 const NAMES={'.':'full stop',',':'comma','?':'question mark','!':'exclamation mark',':':'colon',';':'semicolon','’':'apostrophe','“':'quotation mark'};
@@ -1180,9 +2009,13 @@ const FABLES=[
  ['The Bat and the Weasels','A Bat fell to the ground and was caught by a Weasel, and was just going to be killed and eaten when it begged to be let go[.] The Weasel said he couldn[’]t do that because he was an enemy of all birds on principle. “Oh, but,” said the Bat, “I’m not a bird at all[:] I’m a mouse.” “So you are,” said the Weasel, “now I come to look at you”[;] and he let it go. Some time after this the Bat was caught in just the same way by another Weasel, and, as before, begged for its life[.] “No[,]” said the Weasel, “I never let a mouse go by any chance.” “But I[’]m not a mouse,” said the Bat; [“]I’m a bird.” “Why, so you are,” said the Weasel[;] and he too let the Bat go.']];
 
 // Each preposition topic has four sub-pages; the rules page keeps the topic's own address.
+const groupOf=k=>k.split('-')[0];
 const PARTS={rules:'How to use them',quiz:'Multiple choice',text:'Complete the text',drill:'Quick drill'};
 const guidesOf=g=>Object.fromEntries(Object.entries(GUIDES).filter(([k])=>k.startsWith(g)).map(([k,guide])=>[k,{...guide,guide}]));
+// The home page: one card for each topic, with a sample and a short description.
+const HOME={numbers:['42','Write numbers from 0 to 2,999 in words.'],punctuation:['?!','Name the marks and put them in sentences.'],listening:['Aa','Listen to words and a fable in an American or a British accent.'],syllables:['syl·la·ble','Divide words and find the stressed syllable.'],prepositions:['in on at','Time, place and movement.'],phonetics:['/θ/','The sounds of English, the IPA and minimal pairs.'],time:['10:15','Clock times, dates, the future, plans and holidays.'],math:['2½','Say operations, fractions and percentages.'],weight:['µ','Open and closed, light and heavy syllables, and sonority.'],connected:['do‿it','How words join in natural speech.']};
 const PAGES={
+ home:{nav:'Home',title:'English practice'},
  ...guidesOf('numbers'),
  'numbers-1':{nav:'0 to 99',title:'Write the numbers: 0 to 99',range:[0,99],set:[0,4,11,13,15,20,38,50,72,99]},
  'numbers-2':{nav:'100 to 999',title:'Write the numbers: 100 to 999',range:[100,999],set:[100,105,118,240,312,467,590,701,856,999]},
@@ -1195,9 +2028,10 @@ const PAGES={
  listening:{nav:'Listening',title:'Listen and write'},
  ...guidesOf('syllables'),
  ...Object.fromEntries(SHEETS.map((s,i)=>['syllables-'+(i+1),{nav:`${i+1}. ${s.title}`,title:'Syllables: '+s.title.toLowerCase(),sheet:s}])),
- ...Object.fromEntries(TOPICS.flatMap((t,i)=>Object.keys(PARTS).map(k=>[`prepositions-${i+1}${k==='rules'?'':'-'+k}`,{nav:t.nav,title:t.title,topic:t,part:k}])))};
-const GROUPS={numbers:'Numbers',punctuation:'Punctuation marks',listening:'Listening',syllables:'Syllables',prepositions:'Prepositions'};
-const IDS=Object.keys(PAGES),groupOf=k=>k.split('-')[0],topicOf=k=>k.split('-').slice(0,2).join('-'),KEY='english-practice-1';
+ ...Object.fromEntries(TOPICS.flatMap((t,i)=>Object.keys(PARTS).map(k=>[`prepositions-${i+1}${k==='rules'?'':'-'+k}`,{nav:t.nav,title:t.title,topic:t,part:k}]))),
+ ...Object.fromEntries(['phonetics','time','math','weight','connected'].flatMap(g=>[...Object.entries(guidesOf(g)),...Object.entries(SETS).filter(([k])=>groupOf(k)===g).map(([k,quiz])=>[k,{...quiz,quiz,part:k.split('-')[2]}])].sort((a,b)=>g==='time'?a[0].localeCompare(b[0]):0)))};
+const GROUPS={home:'Home',numbers:'Numbers',punctuation:'Punctuation marks',listening:'Listening',syllables:'Syllables',prepositions:'Prepositions',phonetics:'Phonetics',time:'Time and scheduling',math:'Math',weight:'Syllable weight',connected:'Connected speech'};
+const IDS=Object.keys(PAGES),topicOf=k=>k.split('-').slice(0,2).join('-'),KEY='english-practice-1';
 let store={};
 try{store=JSON.parse(localStorage.getItem(KEY))||{}}catch{}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(store))}catch{}};
@@ -1217,14 +2051,18 @@ const player=k=>`<div class="row"><button type="button" data-say="${k}">Play</bu
 
 // Preposition exercises have three sets each; the page shows one set at a time.
 const setOf=k=>store[`${topicOf(id)}-${k}`]||0,setKey=(k,n=setOf(k))=>`${topicOf(id)}-${k}${n}`;
-const showCounts=()=>document.querySelectorAll('[data-count]').forEach(x=>{
+// Correct answers of an exercise page, for the buttons of its topic.
+const tally=k=>{const n=Object.values(store[k]||{}).filter(a=>a.s==='ok').length;return ` (${n}/${PAGES[k].items.length})${n===PAGES[k].items.length?' ✓':''}`};
+const showCounts=()=>{
+ const here=PAGES[id].quiz&&$('.steps [aria-current] span');if(here)here.textContent=tally(id);
+ document.querySelectorAll('[data-count]').forEach(x=>{
   const [k,n]=x.dataset.count.split('-'),t=PAGES[id].topic,sum=[0,0];
   (n?[+n]:[0,1,2]).forEach(i=>{
     sum[0]+=Object.values(store[setKey(k,i)]||{}).filter(a=>a.s==='ok').length;
     sum[1]+=k==='text'?(parseGaps(t.texts[i][1]).length-1)/2:t[k][i].length;
   });
   x.textContent=` (${sum[0]}/${sum[1]})${sum[0]===sum[1]?' ✓':''}`;
-});
+})};
 const sets=(k,names)=>`<div class="bar" role="group" aria-label="Choose an exercise">${names.map((x,i)=>`<button type="button" class="${i===setOf(k)?'':'alt'}" aria-pressed="${i===setOf(k)}" data-set="${k}-${i}">${x}<span data-count="${k}-${i}"></span></button>`).join('')}</div>`;
 // A group is a list of exercises: {top, type|choices, check(value), answer}
 const build=()=>{
@@ -1233,7 +2071,8 @@ const build=()=>{
     const set=store[id+'-set']||p.set;
     return {[id]:set.map(n=>({top:`<div class="big">${fmt(n)}</div>`,label:`${fmt(n)} in words`,check:v=>isWords(v,n),answer:words(n)}))};
   }
-  if(p.guide)return {};
+  if(p.guide||id==='home')return {};
+  if(p.quiz)return {[id]:p.items.map((e,i)=>({...e,top:p.audio?`<strong>Word ${i+1}</strong>${player('pairs-'+i)}`:`<p class="${p.items.every(x=>x.ask.length<34)?'word':'sent'}">${esc(e.ask).replace(/ _(?= )/g,' <span class="gap"></span>')}</p>`,label:esc(e.ask),answer:esc(e.answer),note:esc(e.note)}))};
   if(p.mixed)return {[id]:p.mixed.map(l=>{const c=mixedCard(l);return c.big?{...c,top:`<div class="big">${esc(c.big)}</div><small>${esc(c.example)}</small>`,label:'Name of this mark'}:{...c,sentence:esc(c.sentence)}})};
   if(p.sheet)return {[id]:p.sheet.words.map((alts,i)=>{const word=alts[0].p.join('');return {top:`<strong class="word">${i+1}. ${word}</strong>`,label:`Divide ${word}`,alts,word,answer:showSyllables(alts)}})};
   if(p.topic){const k=p.part,make={quiz:quizCard,drill:drillCard}[k];return make?{[setKey(k)]:p.topic[k][setOf(k)].map(l=>make(l,p.topic))}:{}}
@@ -1255,8 +2094,8 @@ const card=(g,i)=>{
   const field=e.open
     ?`<textarea id="${key}" aria-label="${e.label}" placeholder="Explain it in English or Portuguese" ${done?'disabled':''}>${esc(a.v||'')}</textarea>${done?'':'<button>Check</button>'}`
     :e.choices
-    ?e.choices.map(c=>`<button type="button" class="alt" data-pick="${c}" ${done?'disabled':''}>${c}</button>`).join('')
-    :`<input id="${key}" aria-label="${e.label}" placeholder="${id==='listening'?'Write what you hear':groupOf(id)==='punctuation'?'Write its name':'Write it in words'}" value="${esc(a.v||e.word||'')}" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" ${done?'disabled':''}>${done?'':'<button>Check</button>'}`;
+    ?e.choices.map(c=>`<button type="button" class="alt" data-pick="${esc(c)}" ${done?'disabled':''}>${esc(c)}</button>`).join('')
+    :`<input id="${key}" aria-label="${e.label}" placeholder="${PAGES[id].hint?PAGES[id].hint:id==='listening'?'Write what you hear':groupOf(id)==='punctuation'?'Write its name':'Write it in words'}" value="${esc(a.v||e.word||'')}" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" ${done?'disabled':''}>${done?'':'<button>Check</button>'}`;
   const why=e.note?` ${e.note}`:'';
   const fb=e.open?({ok:'Correct. ',no:'Incorrect. ',}[a.s]||'')+esc(a.f||'')
     :{ok:`Correct: ${e.answer}${why&&'.'+why}`,no:'Incorrect. '+esc(a.f||'Try again.'),shown:`Answer: ${e.answer}${why&&'.'+why}`}[a.s]||'';
@@ -1299,7 +2138,7 @@ const nb=s=>esc(s).replace(/(?:\w*-)+\w+/g,'<span class="nb">$&</span>');
 const guidePage=g=>`<div class="guide"><p>${g.intro}</p>${g.steps?`<section class="card"><h3 style="margin:0">Step by step</h3><ol>${g.steps.map(s=>`<li>${nb(s)}</li>`).join('')}</ol></section>`:''}
   <div class="grid rules">${g.rules.map(([head,...uses])=>{
     const at=head.lastIndexOf(': '),src=uses.at(-1).slice(2).split(' ');
-    return `<section class="card"><h3>${nb(head.slice(0,at))}</h3><p>${nb(head[at+2].toUpperCase()+head.slice(at+3))}.</p><dl>${uses.slice(0,-1).map(u=>{const [use,ex]=u.split(' → ');return `<div><dt>${nb(use)}</dt><dd>${nb(ex)}</dd></div>`}).join('')}</dl><small>Sources: ${src.map(n=>`<a href="${g.sources[n-1][1]}">${n}</a>`).join(', ')}</small></section>`;
+    return `<section class="card"><h3>${nb(head.slice(0,at))}</h3><p>${nb(head[at+2].toUpperCase()+head.slice(at+3))}.</p><dl>${uses.slice(0,-1).map(u=>{const [use,ex]=u.split(' → ');return `<div><dt>${nb(use)}</dt><dd>${nb(ex)}</dd></div>`}).join('')}</dl>${src[0]==='-'?'':`<small>Sources: ${src.map(n=>`<a href="${g.sources[n-1][1]}">${n}</a>`).join(', ')}</small>`}</section>`;
   }).join('')}</div>
   <section class="card watch"><h3>Be careful</h3><ul>${g.watch.map(w=>`<li>${nb(w)}</li>`).join('')}</ul></section>
   ${g.tables.length?`<h2>Tables</h2><div class="tables">${g.tables.map(([title,cols,rows])=>`<section><table class="${cols[0]==='Sign'?'sign':''}"><caption>${title}</caption><thead><tr>${cols.map(c=>`<th scope="col">${c}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr>${r.map(c=>`<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></section>`).join('')}</div>`:''}
@@ -1307,15 +2146,16 @@ const guidePage=g=>`<div class="guide"><p>${g.intro}</p>${g.steps?`<section clas
 
 const render=()=>{
   const hash=location.hash.slice(1);
-  id=IDS.includes(hash)?hash:hash==='punctuation'?'punctuation-1':'numbers-1';
+  id=IDS.includes(hash)?hash:hash==='punctuation'?'punctuation-1':'home';
   groups=build();
-  const p=PAGES[id],menu=g=>IDS.filter(k=>groupOf(k)===g&&(PAGES[k].part||'rules')==='rules'),mine=menu(groupOf(id)),count=mine.filter(k=>!PAGES[k].guide),all=IDS.filter(k=>groupOf(k)===groupOf(id)),next=all[all.indexOf(id)+1];
+  const p=PAGES[id],menu=g=>IDS.filter(k=>groupOf(k)===g&&(PAGES[k].part||'rules')==='rules'),mine=menu(groupOf(id)),count=mine.filter(k=>!PAGES[k].guide||PAGES[k].sub),sub=PAGES[topicOf(id)]?.sub,all=IDS.filter(k=>groupOf(k)===groupOf(id)),next=all[all.indexOf(id)+1];
   const link=k=>`<a href="#${k}" ${k===topicOf(id)?'aria-current="page"':''}>${PAGES[k].nav}</a>`;
+  const here=g=>g===groupOf(id)||g==='home'?'':'other';
   $('#nav').innerHTML=Object.entries(GROUPS).map(([g,name])=>{
     const l=menu(g);
-    return l.length===1?link(l[0]):`<details name="menu"><summary class="${g===groupOf(id)?'on':''}">${name}</summary><div>${l.map(link).join('')}</div></details>`;
+    return l.length===1?link(l[0]).replace('<a ',`<a class="${here(g)}" `):`<details name="menu" class="${here(g)}"><summary class="${g===groupOf(id)?'on':''}">${name}</summary><div>${l.map(link).join('')}</div></details>`;
   }).join('');
-  $('#main').innerHTML=(!p.guide&&(next||mine.length>1)?`<small>${GROUPS[groupOf(id)]}, ${p.topic?'topic':'page'} ${count.indexOf(topicOf(id))+1} of ${count.length}</small>`:'')+`<h1>${p.title}</h1>`+(!p.guide&&GUIDES[groupOf(id)+'-rules']?`<p><a href="#${groupOf(id)}-rules">Read the rules first</a></p>`:'')+(id==='punctuation-1'
+  $('#main').innerHTML=((sub||!p.guide)&&(next||mine.length>1)?`<small>${GROUPS[groupOf(id)]}, ${p.topic||sub?'topic':'page'} ${count.indexOf(topicOf(id))+1} of ${count.length}</small>`:'')+`<h1>${sub?PAGES[topicOf(id)].title:p.title}</h1>`+(sub?`<nav class="steps" aria-label="Pages of this topic">${all.filter(k=>topicOf(k)===topicOf(id)).map(k=>`<a href="#${k}" ${k===id?'aria-current="page"':''}>${PAGES[k].guide?'Explanation':PAGES[k].nav}${PAGES[k].quiz?`<span>${tally(k)}</span>`:''}</a>`).join('')}</nav>${p.quiz?`<h2>${p.title}</h2>`:''}`:'')+(!p.guide&&GUIDES[groupOf(id)+'-rules']?`<p><a href="#${groupOf(id)}-rules">Read the rules first</a></p>`:'')+(id==='punctuation-1'
     ?`<p>Write the name in English.</p>${list('marks','Start again')}`
     :id==='punctuation-2'
     ?`<p>Choose the name of the missing mark.</p>${list('sentences','Start again')}`
@@ -1330,8 +2170,15 @@ const render=()=>{
       quiz:()=>`<p>Choose the correct preposition. There are three exercises with ten questions each.</p>${sets('quiz',NUMBERED)}${list(setKey('quiz'),'Start again')}`,
       text:()=>`<p>There are three texts. Choose the correct preposition for each gap, then check the text.</p>${sets('text',p.topic.texts.map(x=>x[0]))}<div id="fable">${fable()}</div>`,
       drill:()=>`<p>There are three short drills. Answer as fast as you can.</p>${sets('drill',NUMBERED)}${list(setKey('drill'),'Start again')}`}[p.part]()}`
+    :id==='home'
+    ?`<p>Free exercises for learners of English. Choose a topic. Read the rules first, and then practise.</p><div class="grid home">${Object.entries(HOME).map(([g,[sample,about]])=>{
+        const l=menu(g),rules=GUIDES[g+'-rules'],first=l.find(k=>!PAGES[k].guide)||l[0];
+        return `<section class="card"><div class="big" aria-hidden="true">${sample}</div><h2>${GROUPS[g]}</h2><p>${about}</p><div class="row">${rules?`<a href="#${g}-rules">Rules</a>`:''}<a href="#${first}">${PAGES[first].topic||PAGES[first].sub?'Rules and exercises':'Exercises'}</a></div></section>`;
+      }).join('')}</div>`
     :p.guide
     ?guidePage(p.guide)
+    :p.quiz
+    ?`<p>${p.text}</p>${p.audio?accents()+'<p id="audio" role="alert" class="score"></p>':''}${list(id,'Start again')}`
     :p.mixed
     ?`<p>Write the name of the mark, or choose the name of the missing mark. Common marks appear more often.</p>${list(id,'Start again')}`
     :p.sheet
@@ -1343,9 +2190,9 @@ const render=()=>{
       <h2>The Fox and the Crow</h2><p>Play each sentence and read it. Then explain what it says in your own words, in English or in Portuguese.</p>${accents()}
       <div class="bar"><button type="button" data-say="story">Play the whole fable</button><button type="button" class="alt" data-stop="1">Stop</button></div>${list('story','Start again')}`
     :`<p>Write each number in English words. You can write “one hundred and five” or “one hundred five”.</p>${list(id,'New numbers')}`)
-    +(next?`<a class="next" href="#${next}">Next: ${PAGES[next].part&&PAGES[next].part!=='rules'?PARTS[PAGES[next].part]:PAGES[next].nav}</a>`:'')
+    +(next?`<a class="next" href="#${next}">Next: ${PARTS[PAGES[next].part]&&PAGES[next].part!=='rules'?PARTS[PAGES[next].part]:PAGES[next].nav}</a>`:'')
     +(p.sheet?'<footer>Word lists from “Syllable Worksheets”, Teaching Reading Strategies, Pennington Publishing. Answers checked again and corrected with the American Heritage Dictionary, Webster’s Dictionary (1913), Wiktionary and the CMU Pronouncing Dictionary.</footer>':'')
-    +(id==='punctuation-3'||id==='listening'?'<footer>Fables: Aesop, translated by V. S. Vernon Jones (1912), from Project Gutenberg.'+(id==='listening'?' Voices made with Piper. British voice, and base model of the American voice: Cori Samuel, Hi-Fi TTS dataset (NVIDIA), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Synthetic speech, adapted from the original recordings. American voice: Kathleen, CC0.':'')+'</footer>':'');
+    +(id==='punctuation-3'||id==='listening'||p.audio?'<footer>'+(p.audio?'':'Fables: Aesop, translated by V. S. Vernon Jones (1912), from Project Gutenberg. ')+(id==='punctuation-3'?'':'Voices made with Piper. British voice, and base model of the American voice: Cori Samuel, Hi-Fi TTS dataset (NVIDIA), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Synthetic speech, adapted from the original recordings. American voice: Kathleen, CC0.')+'</footer>':'');
   showCounts();
 };
 const mark=(g,i,a)=>{
