@@ -5308,10 +5308,10 @@ It’s late.
 Answer: apostrophe
 “ ”
 “Hello,” she said.
-Answer: quotation marks
+Answer: quotation marks, quotes
 -
 twenty-one
-Answer: hyphen
+Answer: hyphen, dash
 ( )
 Leo (my cat) is old.
 Answer: parentheses

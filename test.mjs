@@ -68,6 +68,10 @@ for(const page of MIXED){
 }
 const order='. , “” ’ - ? : ! ; ()'.split(' ').map(k=>times[k]);
 assert(order.every((n,i)=>!i||n<=order[i-1])&&Object.values(times).every(n=>n>0)&&times['()']>times['§'],JSON.stringify(times));
+// Punctuation page 1: every name in the answer shown is accepted.
+const MARKS=new Function('return '+html.match(/const MARKS=(\[[\s\S]*?\]\]);/)[1])();
+for(const [m,,names,shown=names[0]] of MARKS)assert(shown.replace(/ \(U.\)/g,'').split(', ').every(n=>isName(n,names)),m);
+assert(['quotes','dash'].every(n=>MARKS.some(m=>m[3]?.includes(n)&&isName(n,m[2]))));
 // Explanation pages: every line has a use and an example, and every source number exists.
 assert.equal(ORDINALS.length,COUNT.length);
 for(const [k,g] of Object.entries(GUIDES)){

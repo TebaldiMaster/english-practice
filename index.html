@@ -2460,16 +2460,17 @@ for(const n of [1,2,3])CLIPS['past'+n]=SETS['listenpast-'+n].items.map(({ask,ans
 // --- end logic
 
 const NAMES={'.':'full stop',',':'comma','?':'question mark','!':'exclamation mark',':':'colon',';':'semicolon','’':'apostrophe','“':'quotation mark'};
+// Sign, example, accepted names, and the answer to show when it is not only the first name.
 const MARKS=[
- ['.','Good morning.',['full stop','period']],
+ ['.','Good morning.',['full stop','period'],'full stop (UK), period (US)'],
  [',','red, white and blue',['comma']],
  ['?','Where are you?',['question mark']],
  ['!','Look out!',['exclamation mark','exclamation point']],
  [':','Bring this: a pen.',['colon']],
  [';','I cook; he cleans.',['semicolon','semi colon']],
  ['’','It’s late.',['apostrophe']],
- ['“ ”','“Hello,” she said.',['quotation marks','quotation mark','quotes','quote marks','speech marks','inverted commas']],
- ['-','twenty-one',['hyphen']],
+ ['“ ”','“Hello,” she said.',['quotation marks','quotation mark','quotes','quote marks','speech marks','inverted commas'],'quotation marks, quotes'],
+ ['-','twenty-one',['hyphen','dash'],'hyphen, dash'],
  ['( )','Leo (my cat) is old.',['parentheses','parenthesis','brackets','round brackets']]];
 const SENTENCES=[
  ['What time does the shop open_',['?'],['full stop','question mark','comma']],
@@ -2566,7 +2567,7 @@ const build=()=>{
     top:`${player(g+'-'+i)}<small>${type}</small>`,label:`Word ${i+1}, ${type}`,check:v=>clean(v)===w,answer:w}))])),
     story:STORY.map(([text,example,ideas],i)=>({top:`<strong>Sentence ${i+1}</strong>${player('story-'+i)}<p class="sent">${text}</p>`,label:`Sentence ${i+1} in your own words`,open:true,text,example,ideas}))};
   return {
-    marks:MARKS.map(([m,ex,names])=>({top:`<div class="big">${m}</div><small>${ex}</small>`,label:'Name of this mark',check:v=>isName(v,names),answer:names[0]==='full stop'?'full stop (UK), period (US)':names[0]})),
+    marks:MARKS.map(([m,ex,names,shown=names[0]])=>({top:`<div class="big">${m}</div><small>${ex}</small>`,label:'Name of this mark',check:v=>isName(v,names),answer:shown})),
     sentences:SENTENCES.map(([t,m,choices],i)=>({sentence:t,m,choices,check:v=>v===SENT_ANS[i],answer:SENT_ANS[i]}))};
 };
 const stressRow=a=>{
