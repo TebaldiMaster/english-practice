@@ -29,13 +29,14 @@ nav summary{list-style:none;cursor:pointer}
 nav summary::-webkit-details-marker{display:none}
 nav summary::after{content:' ▾'}
 nav details div{position:absolute;left:0;top:100%;z-index:2;display:grid;gap:4px;width:min(100%,340px);max-height:70vh;overflow:auto;margin-top:6px;padding:8px;background:var(--card);border:2px solid var(--line);border-radius:18px}
+nav details div strong{padding:12px 14px 0;font-size:15px;color:var(--hot)}
 nav details div a{border-color:transparent;border-radius:10px}
 @media(min-width:700px){nav details{position:relative}nav details div{width:340px}}
 a{color:inherit}
 /* On a phone, the menu shows Home and the open topic; the home page shows every topic. */
 @media(max-width:699px){nav .other{display:none}}
 .home .big{font-size:52px;color:var(--hot);white-space:nowrap}
-.home h2{margin:0}.home p{flex:1}
+.home h3{margin:0;font-size:24px}.home p{flex:1}
 .home .row a{padding:9px 16px;min-height:44px;border:2px solid var(--btn);border-radius:10px;background:var(--btn);color:var(--btnink);font-weight:600;text-decoration:none}
 nav a,nav summary{padding:9px 14px;min-height:44px;border:2px solid var(--line);border-radius:22px;text-decoration:none;font-size:15px}
 nav a[aria-current],nav summary.on{background:var(--btn);color:var(--btnink)}
@@ -1010,7 +1011,7 @@ colon : | 3.4
 exclamation mark ! | 3.3
 semicolon ; | 3.2`)]],
 sources:[['English punctuation, Wikipedia. It has the frequency table of Vivian Cook (2013), “Standard punctuation and the punctuation of the street”','https://en.wikipedia.org/wiki/English_punctuation'],['British versus American Style, The Punctuation Guide','https://www.thepunctuationguide.com/british-versus-american-style.html'],['British vs. American English, University of Nevada, Reno','https://www.unr.edu/writing-speaking-center/writing-speaking-resources/british-american-english'],['Semicolon, The Punctuation Guide','https://www.thepunctuationguide.com/semicolon.html'],['En dash, The Punctuation Guide','https://www.thepunctuationguide.com/en-dash.html'],['Letter and punctuation frequency, Michael Dickens (order of the less common signs)','https://mdickens.me/typing/letter_frequency.html']]},
-'syllables-rules':{nav:'Rules for syllables',title:'Rules for syllables',intro:'A syllable is a part of a word with one vowel sound. Dots, slashes or hyphens separate syllables: syl.la.ble.',
+'syllables-rules':{nav:'Rules for syllabification',title:'Rules for syllabification',intro:'A syllable is a part of a word with one vowel sound. Dots, slashes or hyphens separate syllables: syl.la.ble.',
 steps:['Say the word and count the vowel sounds, not the vowel letters. Each vowel sound is one syllable: late has one, di-plo-ma has three.','Find prefixes and suffixes: un-kind-est.','Look at the consonants between two vowels. One consonant often starts the next syllable: di-plo-ma. Two consonants usually divide: din-ner.','Keep together the letters that make one sound: ch, sh, th, ck, and vowel teams such as eau.','Check the word in a dictionary.'],
 rules:[`
 Parts of a syllable: onset + nucleus + coda
@@ -1932,7 +1933,7 @@ Christmas Eve: December 24 → December twenty-fourth | the twenty-fourth of Dec
 “Fifteen percent of two hundred is ...” → thirty # fifteen | two hundred and fifteen # Ten percent is 20, and five percent is 10.
 “A half plus a quarter equals ...” → three quarters # two sixths | one eighth # A half is two quarters.
 “The sum of four and six is ...” → ten # twenty-four | two # A sum is the result when you add.`},
-'weight-1':{nav:'1. Open or closed?',title:'Open or closed syllable?',text:'Look at the sounds, not the letters. Does the syllable end in a vowel sound (open) or in a consonant sound (closed)?',choices:SHAPE,items:`
+'weight-1':{listen:true,nav:'1. Open or closed?',title:'Open or closed syllable?',text:'Look at the sounds, not the letters. Does the syllable end in a vowel sound (open) or in a consonant sound (closed)? Press US or UK to listen. For a part of a word, you hear the whole word.',choices:SHAPE,items:`
 go /ɡoʊ/ → open # - # It ends in a vowel sound.
 cat /kæt/ → closed # - # It ends in /t/.
 tea /tiː/ → open # - # It ends in /iː/.
@@ -1943,14 +1944,14 @@ di in di-plo-ma /dɪ/ → open # - # The /pl/ starts the next syllable.
 ship /ʃɪp/ → closed # - # It ends in /p/.
 play /pleɪ/ → open # - # The y is part of the vowel sound /eɪ/.
 nap in nap-kin /næp/ → closed # - # The /k/ starts the next syllable.`},
-'weight-2':{nav:'2. Light, heavy, super-heavy',title:'Light, heavy or super-heavy?',text:'Count the morae (µ): a short vowel is 1, a long vowel or a diphthong is 2, and the coda is 1. Light is 1, heavy is 2, super-heavy is 3.',choices:WEIGHT,items:`
+'weight-2':{listen:true,nav:'2. Light, heavy, super-heavy',title:'Light, heavy or super-heavy?',text:'Count the morae (µ): a short vowel is 1, a long vowel or a diphthong is 2, and the coda is 1. Light is 1, heavy is 2, super-heavy is 3. Press US or UK to listen. For a part of a word, you hear the whole word.',choices:WEIGHT,items:`
 a in a-bout /ə/ → light # - # Short vowel: 1 µ.
 cat /kæt/ → heavy # - # Short vowel + coda: 1 + 1 = 2 µ.
 say /seɪ/ → heavy # - # Diphthong: 2 µ.
 paid /peɪd/ → super-heavy # - # Diphthong + coda: 2 + 1 = 3 µ.
 di in di-plo-ma /dɪ/ → light # - # Short vowel: 1 µ.
 seat /siːt/ → super-heavy # - # Long vowel + coda: 2 + 1 = 3 µ.
-bed /bɛd/ → heavy # - # Short vowel + coda: 1 + 1 = 2 µ.
+cup /kʌp/ → heavy # - # Short vowel + coda: 1 + 1 = 2 µ.
 tree /tɹiː/ → heavy # - # Long vowel: 2 µ. The onset /tɹ/ does not count.
 the /ðə/ → light # - # Short vowel: 1 µ. The onset does not count.
 time /taɪm/ → super-heavy # - # Diphthong + coda: 2 + 1 = 3 µ.`},
@@ -2015,7 +2016,8 @@ const judgeSounds=(picked,sounds)=>{
   return bad.length?`Check sound ${bad.join(' and sound ')}.`:'';
 };
 // The word of each card that has US and UK buttons. Words with the same sound (tea, tee) use the first one.
-const heard=e=>/\//.test(e.ask)?e.answer.split(' / ')[0]:e.ask;
+// For a syllable (la in la-zy /leɪ/), it is the whole word: lazy.
+const heard=e=>e.ask[0]==='/'?e.answer.split(' / ')[0]:e.ask.replace(/^.* in /,'').split(' /')[0].replaceAll('-','');
 CLIPS.ipa=Object.values(SETS).filter(p=>p.listen).flatMap(p=>p.items.map(e=>({text:heard(e),file:heard(e)})));
 CLIPS.pairs=SETS['phonetics-1'].items.map(({ask})=>({text:ask,file:ask}));
 // --- end logic
@@ -2068,10 +2070,12 @@ const PAGES={
  ...Object.fromEntries(MIXED.map((mixed,i)=>['punctuation-'+(i+4),{nav:`${i+4}. Mixed practice ${i+1}`,title:`Punctuation marks: mixed practice ${i+1}`,mixed}])),
  listening:{nav:'Listening',title:'Listen and write'},
  ...guidesOf('syllables'),
- ...Object.fromEntries(SHEETS.map((s,i)=>['syllables-'+(i+1),{nav:`${i+1}. ${s.title}`,title:'Syllables: '+s.title.toLowerCase(),sheet:s}])),
+ ...Object.fromEntries(SHEETS.map((s,i)=>['syllables-'+(i+1),{nav:`${i+1}. ${s.title}`,title:'Syllabification: '+s.title.toLowerCase(),sheet:s}])),
  ...Object.fromEntries(TOPICS.flatMap((t,i)=>Object.keys(PARTS).map(k=>[`prepositions-${i+1}${k==='rules'?'':'-'+k}`,{nav:t.nav,title:t.title,topic:t,part:k}]))),
  ...Object.fromEntries(['phonetics','time','math','weight','connected'].flatMap(g=>[...Object.entries(guidesOf(g)),...Object.entries(SETS).filter(([k])=>groupOf(k)===g).map(([k,quiz])=>[k,{...quiz,quiz,part:k.split('-')[2]}])].sort((a,b)=>g==='time'?a[0].localeCompare(b[0]):0)))};
-const GROUPS={home:'Home',numbers:'Numbers',punctuation:'Punctuation marks',listening:'Listening',syllables:'Syllables',prepositions:'Prepositions',phonetics:'Phonetics',time:'Time and scheduling',math:'Math',weight:'Syllable weight',connected:'Connected speech'};
+// The modules, in menu order, and the topics of each one. A topic's key is the first part of its page addresses, so it never changes.
+const MODULES={Phonetics:{phonetics:'Sounds and the IPA'},Phonology:{syllables:'Syllabification',weight:'Syllable weight',connected:'Connected speech'},Grammar:{prepositions:'Prepositions'},Vocabulary:{time:'Time and scheduling'},'Numbers and math':{numbers:'Numbers',math:'Math'},Writing:{punctuation:'Punctuation marks'},Listening:{listening:'Words and a fable'}};
+const GROUPS=Object.assign({},...Object.values(MODULES)),moduleOf=k=>Object.keys(MODULES).find(m=>MODULES[m][groupOf(k)]);
 const IDS=Object.keys(PAGES),topicOf=k=>k.split('-').slice(0,2).join('-'),KEY='english-practice-1';
 let store={};
 try{store=JSON.parse(localStorage.getItem(KEY))||{}}catch{}
@@ -2194,12 +2198,11 @@ const render=()=>{
   groups=build();
   const p=PAGES[id],menu=g=>IDS.filter(k=>groupOf(k)===g&&(PAGES[k].part||'rules')==='rules'),mine=menu(groupOf(id)),count=mine.filter(k=>!PAGES[k].guide||PAGES[k].sub),sub=PAGES[topicOf(id)]?.sub,all=IDS.filter(k=>groupOf(k)===groupOf(id)),next=all[all.indexOf(id)+1];
   const link=k=>`<a href="#${k}" ${k===topicOf(id)?'aria-current="page"':''}>${PAGES[k].nav}</a>`;
-  const here=g=>g===groupOf(id)||g==='home'?'':'other';
-  $('#nav').innerHTML=Object.entries(GROUPS).map(([g,name])=>{
-    const l=menu(g);
-    return l.length===1?link(l[0]).replace('<a ',`<a class="${here(g)}" `):`<details name="menu" class="${here(g)}"><summary class="${g===groupOf(id)?'on':''}">${name}</summary><div>${l.map(link).join('')}</div></details>`;
+  $('#nav').innerHTML=link('home')+Object.entries(MODULES).map(([m,topics])=>{
+    const l=Object.keys(topics).map(menu),on=m===moduleOf(id),other=on?'':'other';
+    return l.flat().length===1?link(l[0][0]).replace('<a ',`<a class="${other}" `):`<details name="menu" class="${other}"><summary class="${on?'on':''}">${m}</summary><div>${l.map((pages,i)=>(l.length>1?`<strong>${Object.values(topics)[i]}</strong>`:'')+pages.map(link).join('')).join('')}</div></details>`;
   }).join('');
-  $('#main').innerHTML=((sub||!p.guide)&&(next||mine.length>1)?`<small>${GROUPS[groupOf(id)]}, ${p.topic||sub?'topic':'page'} ${count.indexOf(topicOf(id))+1} of ${count.length}</small>`:'')+`<h1>${sub?PAGES[topicOf(id)].title:p.title}</h1>`+(sub?`<nav class="steps" aria-label="Pages of this topic">${all.filter(k=>topicOf(k)===topicOf(id)).map(k=>`<a href="#${k}" ${k===id?'aria-current="page"':''}>${PAGES[k].guide?'Explanation':PAGES[k].nav}${PAGES[k].quiz?`<span>${tally(k)}</span>`:''}</a>`).join('')}</nav>${p.quiz?`<h2>${p.title}</h2>`:''}`:'')+(!p.guide&&GUIDES[groupOf(id)+'-rules']?`<p><a href="#${groupOf(id)}-rules">Read the rules first</a></p>`:'')+(id==='punctuation-1'
+  $('#main').innerHTML=((sub||!p.guide)&&(next||mine.length>1)?`<small>${moduleOf(id)}: ${GROUPS[groupOf(id)]}, ${p.topic||sub?'topic':'page'} ${count.indexOf(topicOf(id))+1} of ${count.length}</small>`:'')+`<h1>${sub?PAGES[topicOf(id)].title:p.title}</h1>`+(sub?`<nav class="steps" aria-label="Pages of this topic">${all.filter(k=>topicOf(k)===topicOf(id)).map(k=>`<a href="#${k}" ${k===id?'aria-current="page"':''}>${PAGES[k].guide?'Explanation':PAGES[k].nav}${PAGES[k].quiz?`<span>${tally(k)}</span>`:''}</a>`).join('')}</nav>${p.quiz?`<h2>${p.title}</h2>`:''}`:'')+(!p.guide&&GUIDES[groupOf(id)+'-rules']?`<p><a href="#${groupOf(id)}-rules">Read the rules first</a></p>`:'')+(id==='punctuation-1'
     ?`<p>Write the name in English.</p>${list('marks','Start again')}`
     :id==='punctuation-2'
     ?`<p>Choose the name of the missing mark.</p>${list('sentences','Start again')}`
@@ -2215,10 +2218,10 @@ const render=()=>{
       text:()=>`<p>There are three texts. Choose the correct preposition for each gap, then check the text.</p>${sets('text',p.topic.texts.map(x=>x[0]))}<div id="fable">${fable()}</div>`,
       drill:()=>`<p>There are three short drills. Answer as fast as you can.</p>${sets('drill',NUMBERED)}${list(setKey('drill'),'Start again')}`}[p.part]()}`
     :id==='home'
-    ?`<p>Free exercises for learners of English. Choose a topic. Read the rules first, and then practise.</p><div class="grid home">${Object.entries(HOME).map(([g,[sample,about]])=>{
-        const l=menu(g),rules=GUIDES[g+'-rules'],first=l.find(k=>!PAGES[k].guide)||l[0];
-        return `<section class="card"><div class="big" aria-hidden="true">${sample}</div><h2>${GROUPS[g]}</h2><p>${about}</p><div class="row">${rules?`<a href="#${g}-rules">Rules</a>`:''}<a href="#${first}">${PAGES[first].topic||PAGES[first].sub?'Rules and exercises':'Exercises'}</a></div></section>`;
-      }).join('')}</div>`
+    ?`<p>Free exercises for learners of English. Choose a topic. Read the rules first, and then practise.</p>${Object.entries(MODULES).map(([m,topics])=>`<h2>${m}</h2><div class="grid home">${Object.keys(topics).map(g=>{
+        const [sample,about]=HOME[g],l=menu(g),rules=GUIDES[g+'-rules'],first=l.find(k=>!PAGES[k].guide)||l[0];
+        return `<section class="card"><div class="big" aria-hidden="true">${sample}</div><h3>${GROUPS[g]}</h3><p>${about}</p><div class="row">${rules?`<a href="#${g}-rules">Rules</a>`:''}<a href="#${first}">${PAGES[first].topic||PAGES[first].sub?'Rules and exercises':'Exercises'}</a></div></section>`;
+      }).join('')}</div>`).join('')}`
     :p.guide
     ?guidePage(p.guide)
     :p.quiz
@@ -2339,6 +2342,13 @@ main.addEventListener('click',e=>{
 });
 const closeMenu=()=>$('nav details[open]')?.removeAttribute('open');
 document.addEventListener('click',e=>{if(!e.target.closest('nav details')||e.target.closest('nav a'))closeMenu()});
+// An open menu stays inside the window and starts at the current page.
+$('#nav').addEventListener('toggle',e=>{
+  if(!e.target.open)return;
+  const box=e.target.querySelector('div'),now=box.querySelector('[aria-current]');
+  box.style.translate='';box.style.translate=Math.min(0,document.documentElement.clientWidth-16-box.getBoundingClientRect().right)+'px';
+  if(now)box.scrollTop=now.offsetTop-90;
+},true);
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){const m=$('nav details[open] summary');closeMenu();m?.focus()}});
 addEventListener('hashchange',()=>{stop();render();scrollTo(0,0)});
 render();

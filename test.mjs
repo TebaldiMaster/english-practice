@@ -1,7 +1,11 @@
 // Run: node test.mjs
+// It runs before every push (.githooks/pre-push) and on GitHub after every push (.github/workflows/test.yml).
+// After an intended change to the content: node test.mjs --update, then read the changes of snapshot.txt with git diff.
 import assert from 'node:assert';
-import {readFileSync,existsSync} from 'node:fs';
-const src=readFileSync(new URL('index.html',import.meta.url),'utf8').match(/\/\/ --- logic[^\n]*\n([\s\S]*?)\/\/ --- end logic/)[1];
+import {readFileSync,writeFileSync,existsSync,readdirSync} from 'node:fs';
+import {createHash} from 'node:crypto';
+const html=readFileSync(new URL('index.html',import.meta.url),'utf8');
+const src=html.match(/\/\/ --- logic[^\n]*\n([\s\S]*?)\/\/ --- end logic/)[1];
 const {words,isWords,isName,CLIPS,STORY,hasIdeas,isCopy,SHEETS,judgeSyllables,TOPICS,NONE,parseGaps,prepName,isPrep,quizCard,drillCard,SIGNS,MIXED,mixedCard,GUIDES,ORDINALS,COUNT,SETS,said,judgeSounds}=new Function(src+'return {words,isWords,isName,CLIPS,STORY,hasIdeas,isCopy,SHEETS,judgeSyllables,TOPICS,NONE,parseGaps,prepName,isPrep,quizCard,drillCard,SIGNS,MIXED,mixedCard,GUIDES,ORDINALS,COUNT,SETS,said,judgeSounds}')();
 assert.equal(words(0),'zero');
 assert.equal(words(40),'forty');
@@ -93,4 +97,55 @@ assert.equal(new Set(used).size,used.length);
 const ask=(k,n)=>SETS[k].items[n-1].check;
 for(const [k,n,v] of [['time-1-1',3,'a quarter past ten'],['time-1-1',5,'ten minutes after six'],['time-1-1',1,'three oclock'],['time-1-1',4,'a quarter till nine'],['time-2-1',7,'two thousand twenty-six'],['time-2-1',8,'the 4th of July'.replace('4th','fourth')],['math-1',1,'One plus one is two'],['math-1',4,'twelve divided by two is equal to six'],['math-1',5,"two plus two isn't equal to five"],['math-1',5,'two plus two doesn’t equal five'],['math-1',3,'two multiplied by three is six'],['math-2',1,'a half'],['math-2',10,'twenty five per cent'],['connected-3',7,'What is it?'],['time-3-3',5,"He won't be late."],['time-3-3',6,'are you going to travel in July?'],['time-5-3',6,'the thirty first of october'],['time-2-2',4,'Saturday and Sunday']])assert(ask(k,n)(v),v);
 for(const [k,n,v] of [['time-1-1',4,'quarter to eight'],['time-1-1',5,'six past ten'],['time-1-1',3,'10:15'],['math-1',5,'two plus two equals five'],['math-1',6,'three is greater than seven'],['math-2',8,'nine point eighteen'],['math-2',1,'one second'],['time-2-1',2,'twelveth'],['time-3-3',8,'the train leave at six'],['time-3-3',5,'he will be late']])assert(!ask(k,n)(v),v);
-console.log('ok');
+
+// Draws the real pages with a minimal document. Every page must open from the menu, and every link and recording must exist.
+const script=html.match(/<script>\n([\s\S]*?)<\/script>/)[1];
+const site=saved=>{
+  const el={'#main':{},'#nav':{}},location={hash:''},on={};
+  for(const e of Object.values(el))e.addEventListener=()=>{};
+  const document={querySelector:s=>el[s]||null,querySelectorAll:()=>[],addEventListener(){}};
+  new Function('document','location','localStorage','window','addEventListener','scrollTo',script)(document,location,{getItem:()=>JSON.stringify(saved),setItem(){}},{},(k,f)=>on[k]=f,()=>{});
+  return k=>{location.hash='#'+k;on.hashchange();return {nav:el['#nav'].innerHTML,main:el['#main'].innerHTML}};
+};
+const text=h=>h.replace(/<(?!\/?(?:strong|b|mark|span|a|small)\b)[^>]*>/g,'\n').replace(/<[^>]*>/g,' ').replace(/&#(\d+);/g,(_,n)=>String.fromCharCode(n)).split('\n').map(l=>l.replace(/\s+/g,' ').trim()).filter(Boolean);
+const list=(s,re)=>[...s.matchAll(re)].map(m=>m[1]);
+const pages=new Set(['home']),now=new Map;
+const blank=site({}),homeText=blank('home').main;
+for(const k of pages){
+  const {nav,main}=blank(k);
+  assert(k==='home'||main!==homeText,`The link #${k} does not open a page.`);
+  assert(!/undefined|NaN|\[object/.test(nav+main),k);
+  for(const to of list(nav+main,/href="#([^"]*)"/g))pages.add(to);
+  for(const w of list(main,/data-word="([^"]*)"/g))assert(existsSync(new URL(`audio/us/${w}.wav`,import.meta.url))&&existsSync(new URL(`audio/gb/${w}.wav`,import.meta.url)),`${k}: no recording of ${w}`);
+}
+// Every word on these pages has a US and a UK button.
+for(const k of ['phonetics-2','phonetics-4','phonetics-5','weight-1','weight-2'])for(const d of ['us','gb'])assert.equal(list(blank(k).main,new RegExp(`data-word="([^"]*)" data-dir="${d}"`,'g')).length,10,k);
+// The text of every page, with all the answers shown. Some pages have three sets of exercises.
+for(const n of [0,1,2]){
+  const saved={fable:n};
+  for(const k of pages)for(const x of ['quiz','text','drill'])if(k.endsWith('-'+x))saved[k]=n;
+  const empty=site(saved),shown={...saved},all=()=>Object.fromEntries(Array.from({length:60},(_,i)=>[i,{s:'shown'}]));
+  for(const k of pages){
+    for(const g of list(empty(k).main,/<form class="card[^>]* data-g="([^"]*)"/g))shown[g]=all();
+    if(k.endsWith('-text'))shown[k+n]=all();
+  }
+  shown['fable-'+n]=all();
+  const full=site(shown);
+  for(const k of pages)if(!n||/-(quiz|text|drill)$|^punctuation-3$/.test(k))now.set(n?`${k} (set ${n+1})`:k,text(full(k).main));
+}
+now.set('menu',text(blank('home').nav));
+now.set('recordings',['us','gb'].flatMap(d=>readdirSync(new URL(`audio/${d}/`,import.meta.url)).sort().map(f=>`${d}/${f} ${createHash('sha256').update(readFileSync(new URL(`audio/${d}/${f}`,import.meta.url))).digest('hex').slice(0,12)}`)));
+const file=new URL('snapshot.txt',import.meta.url);
+if(process.argv.includes('--update'))writeFileSync(file,[...now].map(([k,l])=>`## ${k}\n${l.join('\n')}\n`).join('\n'));
+const before=new Map(readFileSync(file,'utf8').trim().split(/\n*^## /m).filter(Boolean).map(s=>{const [k,...l]=s.split('\n');return [k,l.filter(Boolean)]}));
+const changes=[...new Set([...before.keys(),...now.keys()])].flatMap(k=>{
+  const a=before.get(k)||[],b=now.get(k)||[];
+  if(a.join('\n')===b.join('\n'))return [];
+  const d=[...a.filter(l=>!b.includes(l)).map(l=>'  was: '+l),...b.filter(l=>!a.includes(l)).map(l=>'  now: '+l)];
+  return [`${k}${now.has(k)?'':' (this page is gone)'}`,...(d.length?d:['  the order or the number of lines is different'])];
+});
+if(changes.length){
+  console.error(`The content is different from snapshot.txt:\n${changes.slice(0,40).join('\n')}${changes.length>40?`\n  and ${changes.length-40} more lines`:''}\nIf you wanted this change, run: node test.mjs --update`);
+  process.exit(1);
+}
+console.log(`ok: ${pages.size} pages`);

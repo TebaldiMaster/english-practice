@@ -1,0 +1,11 @@
+#!/bin/sh
+# Tests the commit that is pushed, not the files in the folder. A push goes live, so a failed test stops it.
+# Turn it on once in each copy of the repository: git config core.hooksPath .githooks
+while read -r _ sha _ _; do
+  case $sha in *[!0]*) ;; *) continue ;; esac
+  dir=$(mktemp -d)
+  git archive "$sha" | tar -x -C "$dir" && node "$dir/test.mjs"
+  result=$?
+  rm -rf "$dir"
+  if [ $result -ne 0 ]; then echo "Push stopped: the tests failed." >&2; exit 1; fi
+done
