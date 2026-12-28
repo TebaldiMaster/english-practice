@@ -349,6 +349,7 @@ Play slower
 cab
 cap
 Answer: cap. cap ends in the voiceless /p/. cab ends in the voiced /b/, and its vowel is longer.
+Print my results or save a PDF
 Next: 2. From IPA to words
 Voices made with Piper. British voice, and base model of the American voice: Cori Samuel, Hi-Fi TTS dataset (NVIDIA), CC BY 4.0 . Synthetic speech, adapted from the original recordings. American voice: Kathleen, CC0.
 
@@ -409,6 +410,7 @@ Listen:
 US
 UK
 Answer: pleasure. /ʒ/ is written s in this word.
+Print my results or save a PDF
 Next: 3. Voice, place and manner
 Voices made with Piper. British voice, and base model of the American voice: Cori Samuel, Hi-Fi TTS dataset (NVIDIA), CC BY 4.0 . Synthetic speech, adapted from the original recordings. American voice: Kathleen, CC0.
 
@@ -465,6 +467,7 @@ Which sound stops the air completely?
 /s/
 /t/
 Answer: /t/. /t/ is a stop. The air of /s/ and /l/ does not stop.
+Print my results or save a PDF
 Next: 4. From words to IPA
 
 ## phonetics-4
@@ -554,6 +557,7 @@ UK
 /wɑːtʃ/
 /wɑːʃ/
 Answer: /wɑːtʃ/. tch is /tʃ/. The letter a is /ɑː/ here.
+Print my results or save a PDF
 Next: 5. Build the word, sound by sound
 Voices made with Piper. British voice, and base model of the American voice: Cori Samuel, Hi-Fi TTS dataset (NVIDIA), CC BY 4.0 . Synthetic speech, adapted from the original recordings. American voice: Kathleen, CC0.
 
@@ -730,6 +734,7 @@ Sound 3
 /dʒ/
 /t/
 Answer: /ɹoʊd/. The letters oa are the diphthong /oʊ/.
+Print my results or save a PDF
 Voices made with Piper. British voice, and base model of the American voice: Cori Samuel, Hi-Fi TTS dataset (NVIDIA), CC BY 4.0 . Synthetic speech, adapted from the original recordings. American voice: Kathleen, CC0.
 
 ## syllables-rules
@@ -1099,6 +1104,7 @@ Answer: pump/kin (stress: pump)
 Answer: sub/tract (stress: tract)
 27. frantic
 Answer: fran/tic (stress: fran)
+Print my results or save a PDF
 Next: 2. Open syllables
 Word lists from “Syllable Worksheets”, Teaching Reading Strategies, Pennington Publishing. Answers checked again and corrected with the American Heritage Dictionary, Webster’s Dictionary (1913), Wiktionary and the CMU Pronouncing Dictionary.
 
@@ -1164,6 +1170,7 @@ Answer: ta/sty (stress: ta). Also correct: tast/y (stress: tast)
 Answer: be/low (stress: low)
 27. trophy
 Answer: tro/phy (stress: tro)
+Print my results or save a PDF
 Next: 3. Silent final e
 Word lists from “Syllable Worksheets”, Teaching Reading Strategies, Pennington Publishing. Answers checked again and corrected with the American Heritage Dictionary, Webster’s Dictionary (1913), Wiktionary and the CMU Pronouncing Dictionary.
 
@@ -1231,6 +1238,7 @@ Answer: ex/cite/ment (stress: cite)
 Answer: dis/lo/cate (stress: dis). Also correct: dis/lo/cate (stress: lo)
 28. compete
 Answer: com/pete (stress: pete)
+Print my results or save a PDF
 Next: 4. Vowel teams
 Word lists from “Syllable Worksheets”, Teaching Reading Strategies, Pennington Publishing. Answers checked again and corrected with the American Heritage Dictionary, Webster’s Dictionary (1913), Wiktionary and the CMU Pronouncing Dictionary.
 
@@ -1296,6 +1304,7 @@ Answer: fruit/ful (stress: fruit)
 Answer: few/est (stress: few)
 27. keystroke
 Answer: key/stroke (stress: key)
+Print my results or save a PDF
 Next: 5. Vowels with r
 Word lists from “Syllable Worksheets”, Teaching Reading Strategies, Pennington Publishing. Answers checked again and corrected with the American Heritage Dictionary, Webster’s Dictionary (1913), Wiktionary and the CMU Pronouncing Dictionary.
 
@@ -1361,6 +1370,7 @@ Answer: e/nor/mous (stress: nor)
 Answer: im/mor/tal (stress: mor)
 27. uncertainty
 Answer: un/cer/tain/ty (stress: cer)
+Print my results or save a PDF
 Next: 6. Double consonants
 Word lists from “Syllable Worksheets”, Teaching Reading Strategies, Pennington Publishing. Answers checked again and corrected with the American Heritage Dictionary, Webster’s Dictionary (1913), Wiktionary and the CMU Pronouncing Dictionary.
 
@@ -1428,6 +1438,7 @@ Answer: pres/en/ta/tion (stress: ta). Also correct: pre/sen/ta/tion (stress: ta)
 Answer: hic/cupped (stress: hic)
 28. purring
 Answer: purr/ing (stress: purr). Also correct: pur/ring (stress: pur)
+Print my results or save a PDF
 Next: 7. Word endings
 Word lists from “Syllable Worksheets”, Teaching Reading Strategies, Pennington Publishing. Answers checked again and corrected with the American Heritage Dictionary, Webster’s Dictionary (1913), Wiktionary and the CMU Pronouncing Dictionary.
 
@@ -1493,6 +1504,7 @@ Answer: in/fat/u/at/ed (stress: fat). Also correct: in/fat/u/a/ted (stress: fat)
 Answer: ac/tress (stress: ac)
 27. unkindest
 Answer: un/kind/est (stress: kind)
+Print my results or save a PDF
 Next: 8. The weak vowel (schwa)
 Word lists from “Syllable Worksheets”, Teaching Reading Strategies, Pennington Publishing. Answers checked again and corrected with the American Heritage Dictionary, Webster’s Dictionary (1913), Wiktionary and the CMU Pronouncing Dictionary.
 
@@ -1558,6 +1570,7 @@ Answer: de/lib/er/ate/ly (stress: lib)
 Answer: sym/pho/ny (stress: sym)
 27. traveling
 Answer: trav/el/ing (stress: trav)
+Print my results or save a PDF
 Next: 9. Consonant + le
 Word lists from “Syllable Worksheets”, Teaching Reading Strategies, Pennington Publishing. Answers checked again and corrected with the American Heritage Dictionary, Webster’s Dictionary (1913), Wiktionary and the CMU Pronouncing Dictionary.
 
@@ -1623,6 +1636,7 @@ Answer: en/cir/cle (stress: cir)
 Answer: tri/an/gle (stress: tri)
 27. reshuffle
 Answer: re/shuf/fle (stress: shuf)
+Print my results or save a PDF
 Next: 10. Vowel changes
 Word lists from “Syllable Worksheets”, Teaching Reading Strategies, Pennington Publishing. Answers checked again and corrected with the American Heritage Dictionary, Webster’s Dictionary (1913), Wiktionary and the CMU Pronouncing Dictionary.
 
@@ -1688,6 +1702,7 @@ Answer: def/i/ni/tion (stress: ni)
 Answer: rec/i/ta/tion (stress: ta)
 27. recite
 Answer: re/cite (stress: cite)
+Print my results or save a PDF
 Next: 11. Consonant changes
 Word lists from “Syllable Worksheets”, Teaching Reading Strategies, Pennington Publishing. Answers checked again and corrected with the American Heritage Dictionary, Webster’s Dictionary (1913), Wiktionary and the CMU Pronouncing Dictionary.
 
@@ -1753,6 +1768,7 @@ Answer: col/le/gi/al (stress: le)
 Answer: prac/ti/cal (stress: prac)
 27. practice
 Answer: prac/tice (stress: prac)
+Print my results or save a PDF
 Next: 12. Stress changes
 Word lists from “Syllable Worksheets”, Teaching Reading Strategies, Pennington Publishing. Answers checked again and corrected with the American Heritage Dictionary, Webster’s Dictionary (1913), Wiktionary and the CMU Pronouncing Dictionary.
 
@@ -1812,6 +1828,7 @@ Answer: in/ju/ry (stress: in). Also correct: in/jur/y (stress: in)
 Answer: dem/o/crat (stress: dem)
 24. democracy
 Answer: de/moc/ra/cy (stress: moc)
+Print my results or save a PDF
 Next: 13. Prefixes
 Word lists from “Syllable Worksheets”, Teaching Reading Strategies, Pennington Publishing. Answers checked again and corrected with the American Heritage Dictionary, Webster’s Dictionary (1913), Wiktionary and the CMU Pronouncing Dictionary.
 
@@ -1877,6 +1894,7 @@ Answer: con/ven/tion (stress: ven)
 Answer: mis/lead/ing (stress: lead)
 27. collects
 Answer: col/lects (stress: lects)
+Print my results or save a PDF
 Next: 14. Suffixes
 Word lists from “Syllable Worksheets”, Teaching Reading Strategies, Pennington Publishing. Answers checked again and corrected with the American Heritage Dictionary, Webster’s Dictionary (1913), Wiktionary and the CMU Pronouncing Dictionary.
 
@@ -1942,6 +1960,7 @@ Answer: re/la/tion/al (stress: la)
 Answer: care/less (stress: care)
 27. profess
 Answer: pro/fess (stress: fess)
+Print my results or save a PDF
 Word lists from “Syllable Worksheets”, Teaching Reading Strategies, Pennington Publishing. Answers checked again and corrected with the American Heritage Dictionary, Webster’s Dictionary (1913), Wiktionary and the CMU Pronouncing Dictionary.
 
 ## weight-rules
@@ -2172,6 +2191,7 @@ UK
 open
 closed
 Answer: closed. The /k/ starts the next syllable.
+Print my results or save a PDF
 Next: 2. Light, heavy, super-heavy
 Voices made with Piper. British voice, and base model of the American voice: Cori Samuel, Hi-Fi TTS dataset (NVIDIA), CC BY 4.0 . Synthetic speech, adapted from the original recordings. American voice: Kathleen, CC0.
 
@@ -2262,6 +2282,7 @@ light
 heavy
 super-heavy
 Answer: super-heavy. Diphthong + coda: 2 + 1 = 3 µ.
+Print my results or save a PDF
 Next: 3. Sonority and weight
 Voices made with Piper. British voice, and base model of the American voice: Cori Samuel, Hi-Fi TTS dataset (NVIDIA), CC BY 4.0 . Synthetic speech, adapted from the original recordings. American voice: Kathleen, CC0.
 
@@ -2322,6 +2343,7 @@ a
 da
 gen
 Answer: gen. gen has a coda: 2 µ. The other two are light.
+Print my results or save a PDF
 
 ## connected-rules
 Rules for connected speech
@@ -2465,6 +2487,7 @@ add /w/
 add /j/
 consonant + vowel
 Answer: add /w/. After /uː/, add /w/.
+Print my results or save a PDF
 Next: 2. Disappear, link or lengthen?
 
 ## connected-2
@@ -2524,6 +2547,7 @@ the /t/ or /d/ disappears
 the /t/ or /d/ links to the vowel
 one long sound
 Answer: one long sound. /m/ and /m/ are the same consonant.
+Print my results or save a PDF
 Next: 3. Find the words
 
 ## connected-3
@@ -2553,6 +2577,7 @@ Answer: meet you. /t/ + /j/ become /tʃ/.
 Answer: did you. /d/ + /j/ become /dʒ/.
 /pɪkɪtʌp/
 Answer: pick it up. Each consonant joins the next vowel.
+Print my results or save a PDF
 
 ## prepositions-1
 Grammar: Prepositions, topic 1 of 5
@@ -4642,6 +4667,7 @@ Answer: fifty
 Answer: seventy-two
 99
 Answer: ninety-nine
+Print my results or save a PDF
 Next: 100 to 999
 
 ## numbers-2
@@ -4671,6 +4697,7 @@ Answer: seven hundred and one
 Answer: eight hundred and fifty-six
 999
 Answer: nine hundred and ninety-nine
+Print my results or save a PDF
 Next: 1,000 to 2,999
 
 ## numbers-3
@@ -4700,6 +4727,7 @@ Answer: two thousand and eight
 Answer: two thousand three hundred and forty
 2,999
 Answer: two thousand nine hundred and ninety-nine
+Print my results or save a PDF
 
 ## math-rules
 How to say math in English
@@ -4867,15 +4895,15 @@ Write each operation in words.
 0 of 10 correct
 Start again
 1 + 1 = 2
-Answer: one plus one equals two
+Answer: one plus one equals two. For +, say “plus”. For =, say “equals”.
 9 − 4 = 5
-Answer: nine minus four equals five
+Answer: nine minus four equals five. For −, say “minus”.
 2 × 3 = 6
-Answer: two times three equals six / two multiplied by three equals six
+Answer: two times three equals six / two multiplied by three equals six. For ×, say “times” or “multiplied by”.
 12 ÷ 2 = 6
-Answer: twelve divided by two equals six
+Answer: twelve divided by two equals six. For ÷, say “divided by”. Do not forget “by”.
 2 + 2 ≠ 5
-Answer: two plus two is not equal to five / two plus two does not equal five / two plus two is not five
+Answer: two plus two is not equal to five / two plus two does not equal five / two plus two is not five. The line through = means “not”.
 7 > 3
 Answer: seven is greater than three / seven is more than three / seven is bigger than three. The open side is next to the larger number.
 4 < 10
@@ -4885,7 +4913,8 @@ Answer: five squared equals twenty-five / five to the power of two equals twenty
 2³ = 8
 Answer: two cubed equals eight / two to the power of three equals eight / two to the third power equals eight. For ³, say “cubed”.
 √9 = 3
-Answer: the square root of nine equals three
+Answer: the square root of nine equals three. For √, say “the square root of”.
+Print my results or save a PDF
 Next: 2. Fractions, decimals, percentages
 
 ## math-2
@@ -4898,23 +4927,24 @@ Start again
 1/2
 Answer: one half / half / one over two. Do not say “one second”.
 1/3
-Answer: one third / one over three
+Answer: one third / one over three. The top number is a cardinal (one). The bottom number is an ordinal (third).
 3/4
 Answer: three quarters / three fourths / three over four. “Fourths” is American.
 2/3
 Answer: two thirds / two over three. With more than one part, add -s.
 3/8
-Answer: three eighths / three over eight
+Answer: three eighths / three over eight. The top number is more than one, so the bottom number has -s: eighths.
 2½
-Answer: two and a half / two and one half
+Answer: two and a half / two and one half. Say “and” between the whole number and the fraction.
 3.2
-Answer: three point two
+Answer: three point two. English uses a point, not a comma. Say “point”.
 9.18
 Answer: nine point one eight. After the point, say each digit.
 0.5
 Answer: zero point five / nought point five / naught point five / point five / oh point five. “Nought” is British.
 25%
-Answer: twenty-five percent
+Answer: twenty-five percent. For %, say “percent”, with no -s.
+Print my results or save a PDF
 Next: 3. Understand the math
 
 ## math-3
@@ -4974,6 +5004,7 @@ ten
 twenty-four
 two
 Answer: ten. A sum is the result when you add.
+Print my results or save a PDF
 
 ## punctuation-rules
 Rules for punctuation marks
@@ -5315,6 +5346,7 @@ Answer: hyphen, dash
 ( )
 Leo (my cat) is old.
 Answer: parentheses
+Print my results or save a PDF
 Next: 2. The missing mark
 
 ## punctuation-2
@@ -5374,6 +5406,7 @@ parentheses
 quotation marks
 apostrophes
 Answer: parentheses
+Print my results or save a PDF
 Next: 3. Complete the fable
 
 ## punctuation-3
@@ -5389,6 +5422,7 @@ Marks to use: full stop × 3, comma × 2, exclamation mark × 1, quotation mark 
 A Crow was sitting on a branch of a tree with a piece of cheese in her beak when a Fox observed her and set his wits to work to discover some way of getting the cheese . Coming and standing under the tree he looked up and said , “What a noble bird I see above me ! Her beauty is without equal, the hue of her plumage exquisite . If only her voice is as sweet as her looks are fair , she ought without doubt to be Queen of the Birds.” The Crow was hugely flattered by this, and just to show the Fox that she could sing she gave a loud caw . Down came the cheese, of course, and the Fox, snatching it up, said, “ You have a voice, madam, I see : what you want is wits.”
 Start again
 0 of 8 correct
+Print my results or save a PDF
 Next: 4. Mixed practice 1
 Fables: Aesop, translated by V. S. Vernon Jones (1912), from Project Gutenberg.
 
@@ -5443,6 +5477,7 @@ colon
 comma
 semicolon
 Answer: comma
+Print my results or save a PDF
 Next: 5. Mixed practice 2
 
 ## punctuation-5
@@ -5494,6 +5529,7 @@ Answer: apostrophe (single quote)
 %
 50% of the class
 Answer: percent sign (percent, per cent)
+Print my results or save a PDF
 Next: 6. Mixed practice 3
 
 ## punctuation-6
@@ -5547,6 +5583,7 @@ apostrophe
 colon
 en dash
 Answer: en dash
+Print my results or save a PDF
 Next: 7. Mixed practice 4
 
 ## punctuation-7
@@ -5596,6 +5633,7 @@ Answer: period (full stop, dot)
 ß
 Straße
 Answer: eszett (sharp s)
+Print my results or save a PDF
 Next: 8. Mixed practice 5
 
 ## punctuation-8
@@ -5647,6 +5685,7 @@ Answer: parentheses (round brackets, brackets)
 `
 à la carte
 Answer: backtick (grave accent, backquote, grave)
+Print my results or save a PDF
 Next: 9. Mixed practice 6
 
 ## punctuation-9
@@ -5698,6 +5737,7 @@ Answer: comma
 *
 Price* (*without tax)
 Answer: asterisk (star)
+Print my results or save a PDF
 Next: 10. Mixed practice 7
 
 ## punctuation-10
@@ -5747,6 +5787,7 @@ Answer: exclamation mark (exclamation point)
 []
 “He [Tom] is late.”
 Answer: square brackets
+Print my results or save a PDF
 Next: 11. Mixed practice 8
 
 ## punctuation-11
@@ -5794,6 +5835,7 @@ Answer: angle brackets (chevrons)
 {}
 {2, 4, 6}
 Answer: braces (curly brackets, curly braces)
+Print my results or save a PDF
 Next: 12. Mixed practice 9
 
 ## punctuation-12
@@ -5841,6 +5883,7 @@ Answer: em dash
 ()
 Call me (after six).
 Answer: parentheses (round brackets, brackets)
+Print my results or save a PDF
 Next: 13. Mixed practice 10
 
 ## punctuation-13
@@ -5888,6 +5931,7 @@ Answer: dollar sign (dollar, currency sign)
 œ
 hors d’œuvre
 Answer: OE ligature (ethel)
+Print my results or save a PDF
 
 ## listening
 Listen and write
@@ -6023,6 +6067,7 @@ Play
 Play slower
 Down came the cheese, of course, and the Fox, snatching it up, said, “You have a voice, madam, I see: what you want is wits.”
 In other words: The cheese fell, the fox took it and said the crow was not clever.
+Print my results or save a PDF
 Fables: Aesop, translated by V. S. Vernon Jones (1912), from Project Gutenberg. Voices made with Piper. British voice, and base model of the American voice: Cori Samuel, Hi-Fi TTS dataset (NVIDIA), CC BY 4.0 . Synthetic speech, adapted from the original recordings. American voice: Kathleen, CC0.
 
 ## listenpast-1
@@ -6124,6 +6169,7 @@ were
 wasn’t
 weren’t
 Answer: wasn’t. Listen for the /n/ of n’t. The negative is also stronger and longer.
+Print my results or save a PDF
 Next: 2. Action verbs
 Voices made with Piper. British voice, and base model of the American voice: Cori Samuel, Hi-Fi TTS dataset (NVIDIA), CC BY 4.0 . Synthetic speech, adapted from the original recordings. American voice: Kathleen, CC0.
 
@@ -6186,6 +6232,7 @@ Play
 Play slower
 My team the game.
 Answer: won. Irregular: win, won. It sounds the same as “one”.
+Print my results or save a PDF
 Next: 3. Write the sentence
 Voices made with Piper. British voice, and base model of the American voice: Cori Samuel, Hi-Fi TTS dataset (NVIDIA), CC BY 4.0 . Synthetic speech, adapted from the original recordings. American voice: Kathleen, CC0.
 
@@ -6202,7 +6249,7 @@ Sentence 1
 Play
 Play slower
 store / be
-Answer: The store was closed on Sunday.
+Answer: The store was closed on Sunday. “The store” is one thing (it), so use “was”. Say “on” before a day.
 Sentence 2
 Play
 Play slower
@@ -6217,12 +6264,12 @@ Sentence 4
 Play
 Play slower
 be / tired / stay
-Answer: I was tired, so I stayed home.
+Answer: I was tired, so I stayed home. “I” goes with “was”. “Stay” is regular: vowel + y, so add -ed.
 Sentence 5
 Play
 Play slower
 be / airport
-Answer: They weren’t at the airport.
+Answer: They weren’t at the airport. “They” goes with “were”. Listen for the /n/ of “weren’t”.
 Sentence 6
 Play
 Play slower
@@ -6232,22 +6279,23 @@ Sentence 7
 Play
 Play slower
 buy / shirt
-Answer: She bought a blue shirt.
+Answer: She bought a blue shirt. “Buy” is irregular: bought. The gh is silent.
 Sentence 8
 Play
 Play slower
 eat / drink
-Answer: We ate fish and drank juice.
+Answer: We ate fish and drank juice. Both verbs are irregular: eat, ate; drink, drank.
 Sentence 9
 Play
 Play slower
 see / happy
-Answer: He was happy when he saw her.
+Answer: He was happy when he saw her. “He” goes with “was”. “See” is irregular: saw.
 Sentence 10
 Play
 Play slower
 be / late / miss
 Answer: We were late and missed the train. The -ed of “missed” sounds like /t/.
+Print my results or save a PDF
 Voices made with Piper. British voice, and base model of the American voice: Cori Samuel, Hi-Fi TTS dataset (NVIDIA), CC BY 4.0 . Synthetic speech, adapted from the original recordings. American voice: Kathleen, CC0.
 
 ## prepositions-1-quiz
@@ -6321,6 +6369,7 @@ in
 on
 no preposition
 Answer: at. We say “at night”.
+Print my results or save a PDF
 Next: Complete the text
 
 ## prepositions-1-text
@@ -6336,6 +6385,7 @@ My week
 I usually wake up at 7:00 am and drink tea in the morning. On Mondays, I have a meeting at lunchtime. My company started in 2015. We celebrate on December 31 and rest on New Year’s Day. I never work at night, and (none) next Friday I’m flying to Rome. I love Italy in July!
 Start again
 0 of 10 correct
+Print my results or save a PDF
 Next: Quick drill
 
 ## prepositions-1-drill
@@ -6421,6 +6471,7 @@ in
 on
 no preposition
 Answer: at
+Print my results or save a PDF
 Next: 2. Place: at, in, on
 
 ## prepositions-2-quiz
@@ -6484,6 +6535,7 @@ at
 in
 on
 Answer: in. The wardrobe is a closed space.
+Print my results or save a PDF
 Next: Complete the text
 
 ## prepositions-2-text
@@ -6499,6 +6551,7 @@ My home
 I live in a small apartment in São Paulo, on the fifth floor. Right now, I am at home, sitting in my living room. There is a laptop on the desk and a clock on the wall. My brother is waiting at the traffic lights because he is going to a party at a friend’s house in the city center.
 Start again
 0 of 10 correct
+Print my results or save a PDF
 Next: Quick drill
 
 ## prepositions-2-drill
@@ -6572,6 +6625,7 @@ at
 in
 on
 Answer: at
+Print my results or save a PDF
 Next: 3. since, for, from
 
 ## prepositions-3-quiz
@@ -6635,6 +6689,7 @@ since
 for
 from
 Answer: for. “Three days” says how long.
+Print my results or save a PDF
 Next: Complete the text
 
 ## prepositions-3-text
@@ -6650,6 +6705,7 @@ Anna’s job
 Anna has worked as a designer since 2021. Before that, she studied in London for four years. Her office hours are from 9 am to 5 pm, from Monday to Friday. Today, she has been at her desk since 8:30 am without a break! She hasn’t eaten anything for five hours. Luckily, from next month she can work at home. She has wanted this since January. First, she will try it for two weeks, and then she will do it for the whole summer!
 Start again
 0 of 10 correct
+Print my results or save a PDF
 Next: Quick drill
 
 ## prepositions-3-drill
@@ -6723,6 +6779,7 @@ since
 for
 from
 Answer: from
+Print my results or save a PDF
 Next: 4. until, by
 
 ## prepositions-4-quiz
@@ -6776,6 +6833,7 @@ He lived with his parents until he was 25.
 until
 by
 Answer: until. Living there continued up to that age.
+Print my results or save a PDF
 Next: Complete the text
 
 ## prepositions-4-text
@@ -6791,6 +6849,7 @@ A message to the team
 Hi team! We are working on the project until 5 pm today, and we need the first draft by tomorrow at noon. The meeting room is booked until 3 pm, so please send your slides by 2:30 pm. I will stay online until everyone finishes. Remember: the client expects the final file by Friday! Don’t wait until the last minute. Try to test everything by Thursday evening. The office is closed until Monday morning, so please take your things home by 6 pm on Friday.
 Start again
 0 of 10 correct
+Print my results or save a PDF
 Next: Quick drill
 
 ## prepositions-4-drill
@@ -6852,6 +6911,7 @@ complete it by noon
 until
 by
 Answer: by
+Print my results or save a PDF
 Next: 5. Movement, between, among
 
 ## prepositions-5-quiz
@@ -6935,6 +6995,7 @@ towards / toward
 across
 through
 Answer: from. The park gates are the starting point: from ... to ...
+Print my results or save a PDF
 Next: Complete the text
 
 ## prepositions-5-text
@@ -6950,6 +7011,7 @@ A walk to the museum
 Yesterday, I walked from my apartment to the museum. First, I ran across the main avenue at the crosswalk, and then I walked through a quiet park. Halfway there, I saw a friend walking towards / toward me! We stopped and decided to go to a café. Our taxi went through an underground tunnel and across a wide bridge. Later, we took a bus back from the center to our neighborhood.
 Start again
 0 of 10 correct
+Print my results or save a PDF
 Next: Quick drill
 
 ## prepositions-5-drill
@@ -7003,6 +7065,7 @@ Move towards / toward the light (in that direction).
 from
 towards / toward
 Answer: towards / toward
+Print my results or save a PDF
 
 ## past-1-1
 Grammar: Simple past, topic 1 of 3
@@ -7052,6 +7115,7 @@ The children happy with their presents.
 was
 were
 Answer: were. “Children” is the plural of “child”.
+Print my results or save a PDF
 Next: 2. Negatives and questions
 
 ## past-1-2
@@ -7112,6 +7176,7 @@ did
 was
 were
 Answer: were. English uses be: I was born, you were born.
+Print my results or save a PDF
 Next: 3. Write the sentence
 
 ## past-1-3
@@ -7123,13 +7188,13 @@ Use the words, in the same order, and the form in parentheses to write a complet
 0 of 10 correct
 Start again
 she / at work / yesterday (affirmative)
-Answer: She was at work yesterday
+Answer: She was at work yesterday. “She” goes with “was”.
 we / late / for class (negative)
-Answer: We were not late for class / We weren’t late for class
+Answer: We were not late for class / We weren’t late for class. “We” goes with “were”. Put “not” after it.
 you / at home / last night (question)
 Answer: Were you at home last night. In questions, “were” comes first.
 the movie / very good (affirmative)
-Answer: The movie was very good
+Answer: The movie was very good. “The movie” is one thing (it), so use “was”.
 they / in New York / last year (question)
 Answer: Were they in New York last year. In questions, “were” comes first.
 I / born / in Brazil (affirmative)
@@ -7139,9 +7204,10 @@ Answer: The tickets were not expensive / The tickets weren’t expensive. The ti
 where / you / yesterday morning (question)
 Answer: Where were you yesterday morning. The question word comes first, and then “were”.
 it / cold / last night (negative)
-Answer: It was not cold last night / It wasn’t cold last night
+Answer: It was not cold last night / It wasn’t cold last night. “It” goes with “was”. Put “not” after it.
 my grandparents / teachers (affirmative)
 Answer: My grandparents were teachers. My grandparents = they.
+Print my results or save a PDF
 Next: 2. Action verbs
 
 ## past-2-1
@@ -7172,6 +7238,7 @@ My mother me this morning. (call)
 Answer: called. Add -ed. It sounds like /d/, with no extra syllable.
 They a trip to Bahia. (plan)
 Answer: planned. Double the n. The -ed sounds like /d/.
+Print my results or save a PDF
 Next: 2. Irregular verbs
 
 ## past-2-2
@@ -7202,6 +7269,7 @@ I up at six this morning. (get)
 Answer: got. “Get up” is to leave your bed.
 She me a long email. (write)
 Answer: wrote. The letter w has no sound here.
+Print my results or save a PDF
 Next: 3. Mixed practice
 
 ## past-2-3
@@ -7262,6 +7330,7 @@ bought
 buy
 buys
 Answer: buy. After “did” + subject, use the base verb.
+Print my results or save a PDF
 Next: 3. To be and action verbs
 
 ## past-3-1
@@ -7322,6 +7391,7 @@ did
 was
 were
 Answer: was. The question has “was”, so the answer has “was”.
+Print my results or save a PDF
 Next: 2. Complete the story
 
 ## past-3-2
@@ -7352,6 +7422,7 @@ They “Happy Birthday”, and I was a little shy. (sing)
 Answer: sang. “Sing” is irregular.
 We were tired, but we a wonderful night. (have)
 Answer: had. “Have” is irregular.
+Print my results or save a PDF
 Next: 3. Write the sentence
 
 ## past-3-3
@@ -7365,7 +7436,7 @@ Start again
 you / see / the game (question)
 Answer: Did you see the game. “See” is an action verb here: did + subject + base verb.
 he / be / at the office (negative)
-Answer: He was not at the office / He wasn’t at the office
+Answer: He was not at the office / He wasn’t at the office. With be, put “not” after “was”. Do not use “did”.
 they / come / to class (negative)
 Answer: They did not come to class / They didn’t come to class. After “didn’t”, use the base verb.
 what time / you / get up (question)
@@ -7382,6 +7453,7 @@ we / do / our homework (affirmative)
 Answer: We did our homework. Here “did” is the main verb.
 how / be / your weekend (question)
 Answer: How was your weekend. Your weekend = it.
+Print my results or save a PDF
 
 ## time-1-1
 Vocabulary: Time and scheduling, topic 1 of 5
@@ -7394,23 +7466,24 @@ Start again
 3:00
 Answer: three o’clock / three. Use o’clock only for full hours.
 7:30
-Answer: seven thirty / half past seven
+Answer: seven thirty / half past seven. “Half past” means 30 minutes after the hour.
 10:15
 Answer: ten fifteen / quarter after ten / quarter past ten. Say “after” in the US and “past” in the UK.
 8:45
 Answer: eight forty-five / quarter to nine / quarter of nine. After half past, count the minutes to the next hour.
 6:10
-Answer: six ten / ten after six / ten past six
+Answer: six ten / ten after six / ten past six. For minutes 1 to 29, use “after” (US) or “past” (UK) with the hour that started.
 5:20
-Answer: five twenty / twenty after five / twenty past five
+Answer: five twenty / twenty after five / twenty past five. For minutes 1 to 29, use “after” (US) or “past” (UK) with the hour that started.
 9:05
 Answer: nine oh five / nine o five / five after nine / five past nine. Say “oh” for the zero.
 11:50
-Answer: eleven fifty / ten to twelve / ten of twelve
+Answer: eleven fifty / ten to twelve / ten of twelve. Ten minutes are missing, so use “to” (or “of” in the US) with the next hour: twelve.
 12:00 (in the day)
 Answer: noon / twelve o’clock / twelve / midday / twelve noon / twelve pm. 12:00 at night is midnight.
 1:35
-Answer: one thirty-five / twenty-five to two / twenty-five of two
+Answer: one thirty-five / twenty-five to two / twenty-five of two. Twenty-five minutes are missing, so use “to” (or “of” in the US) with the next hour: two.
+Print my results or save a PDF
 Next: 2. Understand the time
 
 ## time-1-2
@@ -7471,6 +7544,7 @@ Answer: 12 a.m. 12 p.m. is noon.
 3:25
 3:52
 Answer: 3:25. “After” is American. In the UK, say “twenty-five past three”.
+Print my results or save a PDF
 Next: 3. Parts of the day
 
 ## time-1-3
@@ -7531,6 +7605,7 @@ at
 in
 on
 Answer: in. Say in the morning, in the afternoon and in the evening.
+Print my results or save a PDF
 Next: 2. Days, months, seasons and dates
 
 ## time-2-1
@@ -7552,15 +7627,16 @@ Answer: nineteen ninety-five / nineteen hundred and ninety-five. Read two number
 the year 1904
 Answer: nineteen oh four / nineteen o four / nineteen hundred and four. Say “oh” for the zero.
 the year 2000
-Answer: two thousand / the year two thousand
+Answer: two thousand / the year two thousand. The years 2000 to 2009 use “two thousand”: 2005 is two thousand five.
 the year 2026
-Answer: twenty twenty-six / two thousand and twenty-six
+Answer: twenty twenty-six / two thousand and twenty-six. From 2010, most people divide the year in two parts: twenty + twenty-six.
 July 4
 Answer: July fourth / the fourth of July / July the fourth. We write 4, but we say “fourth”.
 December 25
-Answer: December twenty-fifth / the twenty-fifth of December / December the twenty-fifth
+Answer: December twenty-fifth / the twenty-fifth of December / December the twenty-fifth. We write 25, but we say the ordinal number: twenty-fifth.
 the 1980s
 Answer: the nineteen eighties / the eighties. A decade is a plural.
+Print my results or save a PDF
 Next: 2. Days, months and seasons
 
 ## time-2-2
@@ -7578,11 +7654,11 @@ Answer: Thursday. It starts with /θ/.
 The first day of the working week
 Answer: Monday. Monday to Friday are weekdays.
 The two days of the weekend
-Answer: Saturday and Sunday / Sunday and Saturday
+Answer: Saturday and Sunday / Sunday and Saturday. Days start with a capital letter. The other five days are weekdays.
 The month after January
 Answer: February. The first r is often silent.
 The eighth month of the year
-Answer: August
+Answer: August. July is the seventh month, and September is the ninth.
 The last month of the second quarter (Q2)
 Answer: June. Q2 is April, May and June.
 The first month of the fourth quarter (Q4)
@@ -7590,7 +7666,8 @@ Answer: October. Q4 is October, November and December.
 The British word for fall
 Answer: autumn. The final n is silent.
 The season after winter
-Answer: spring
+Answer: spring. The order is winter, spring, summer, fall (UK autumn).
+Print my results or save a PDF
 Next: 3. American or British date?
 
 ## time-2-3
@@ -7651,6 +7728,7 @@ holidays
 weekdays
 weekends
 Answer: weekdays. They are also called business days.
+Print my results or save a PDF
 Next: 3. The future
 
 ## time-3-1
@@ -7711,6 +7789,7 @@ going to
 got to
 want to
 Answer: going to. “Gotta” is “got to”, and “wanna” is “want to”.
+Print my results or save a PDF
 Next: 2. Future actions and schedules
 
 ## time-3-2
@@ -7771,6 +7850,7 @@ gets
 getting
 will get
 Answer: gets. After “as soon as”, do not use “will”.
+Print my results or save a PDF
 Next: 3. Write the sentence
 
 ## time-3-3
@@ -7782,13 +7862,13 @@ Use the words and the form in parentheses to write a complete sentence or questi
 0 of 10 correct
 Start again
 she / arrive / at noon (will)
-Answer: She will arrive at noon / She’ll arrive at noon
+Answer: She will arrive at noon / She’ll arrive at noon. Use will + base verb: no -s and no “to”.
 I / study / tonight (going to)
-Answer: I am going to study tonight / I’m going to study tonight
+Answer: I am going to study tonight / I’m going to study tonight. Use am, is or are + going to + base verb. “I” goes with “am”.
 they / work / all day (will be -ing)
-Answer: They will be working all day / They’ll be working all day
+Answer: They will be working all day / They’ll be working all day. Use will be + verb with -ing.
 we / visit / Rome (going to)
-Answer: We are going to visit Rome / We’re going to visit Rome
+Answer: We are going to visit Rome / We’re going to visit Rome. Use am, is or are + going to + base verb. “We” goes with “are”.
 he / be / late (will, negative)
 Answer: He will not be late / He won’t be late. The short form of will not is won’t.
 you / travel / in July (going to, question)
@@ -7798,9 +7878,10 @@ Answer: Will it rain tomorrow. In questions, “will” comes first.
 the train / leave / at six (simple present)
 Answer: The train leaves at six / The train leaves at 6. Remember the -s.
 I / wait / for you (will be -ing)
-Answer: I will be waiting for you / I’ll be waiting for you
+Answer: I will be waiting for you / I’ll be waiting for you. Use will be + verb with -ing. After “wait”, use “for”.
 they / buy / a car (going to, negative)
-Answer: They are not going to buy a car / They aren’t going to buy a car / They’re not going to buy a car
+Answer: They are not going to buy a car / They aren’t going to buy a car / They’re not going to buy a car. Put “not” after “are”, before “going to”.
+Print my results or save a PDF
 Next: 4. Appointments and schedules
 
 ## time-4-1
@@ -7861,6 +7942,7 @@ cancel
 finish
 move
 Answer: move. “Move a meeting” means to change its day or time.
+Print my results or save a PDF
 Next: 2. Schedule vocabulary
 
 ## time-4-2
@@ -7921,6 +8003,7 @@ the meeting will be
 will be the meeting
 will the meeting be
 Answer: will the meeting be. In questions, the subject comes after “will”.
+Print my results or save a PDF
 Next: 3. Read a schedule
 
 ## time-4-3
@@ -7981,6 +8064,7 @@ at 10:45
 at 11:15
 at 9:15
 Answer: at 11:15. 10:15 + one hour = 11:15.
+Print my results or save a PDF
 Next: 5. Holidays and vacations
 
 ## time-5-1
@@ -8041,6 +8125,7 @@ April 1
 April 21
 November 15
 Answer: April 21. November 15 is Republic Day.
+Print my results or save a PDF
 Next: 2. Holiday or vacation?
 
 ## time-5-2
@@ -8101,6 +8186,7 @@ at
 by
 on
 Answer: at. Use “at” for the whole holiday period.
+Print my results or save a PDF
 Next: 3. Say the dates
 
 ## time-5-3
@@ -8131,6 +8217,7 @@ Black Consciousness Day in Brazil: November 20
 Answer: November twentieth / the twentieth of November / November the twentieth. The y of twenty changes to ie.
 Christmas Eve: December 24
 Answer: December twenty-fourth / the twenty-fourth of December / December the twenty-fourth. “Eve” is the day before.
+Print my results or save a PDF
 
 ## punctuation-3 (set 2)
 Writing: Punctuation marks, page 3 of 13
@@ -8145,6 +8232,7 @@ Marks to use: comma × 2, full stop × 3, apostrophe × 2, question mark × 2, q
 One fine day in winter some Ants were busy drying their store of corn , which had got rather damp during a long spell of rain . Presently up came a Grasshopper and begged them to spare her a few grains, “For,” she said, “I ’ m simply starving.” The Ants stopped work for a moment, though this was against their principles . “May we ask,” said they , “what you were doing with yourself all last summer ? Why didn ’ t you collect a store of food for the winter ? ” “The fact is,” replied the Grasshopper, “ I was so busy singing that I hadn’t the time.” “If you spent the summer singing,” replied the Ants, “you can’t do better than spend the winter dancing.” And they chuckled and went on with their work .
 Start again
 0 of 10 correct
+Print my results or save a PDF
 Next: 4. Mixed practice 1
 Fables: Aesop, translated by V. S. Vernon Jones (1912), from Project Gutenberg.
 
@@ -8219,6 +8307,7 @@ in
 on
 no preposition
 Answer: no preposition. Do not use a preposition before “every”.
+Print my results or save a PDF
 Next: Complete the text
 
 ## prepositions-1-text (set 2)
@@ -8234,6 +8323,7 @@ Lucas the nurse
 Lucas is a nurse. He starts work at 6:30 am, so he gets up very early in the morning. On Tuesdays, he also works at night. He became a nurse in 2012. His birthday is on April 9, and (none) last year he had a big party. In winter, he likes to stay at home, but in summer he loves travelling, so (none) next month he is going to Chile!
 Start again
 0 of 10 correct
+Print my results or save a PDF
 Next: Quick drill
 
 ## prepositions-1-drill (set 2)
@@ -8319,6 +8409,7 @@ in
 on
 no preposition
 Answer: at
+Print my results or save a PDF
 Next: 2. Place: at, in, on
 
 ## prepositions-2-quiz (set 2)
@@ -8382,6 +8473,7 @@ at
 in
 on
 Answer: on. Use “on” for buses, trains and planes.
+Print my results or save a PDF
 Next: Complete the text
 
 ## prepositions-2-text (set 2)
@@ -8397,6 +8489,7 @@ A week in Rome
 Marta is in Rome for a week. Her hotel room is on the sixth floor. There is a big mirror on the wall and some cold water in the fridge. Right now, Marta is waiting at the bus stop. She has a map in her bag and a hat on her head. Tonight, she is meeting a friend at a concert. Her cat is not with her. It is at home, asleep on the sofa.
 Start again
 0 of 10 correct
+Print my results or save a PDF
 Next: Quick drill
 
 ## prepositions-2-drill (set 2)
@@ -8470,6 +8563,7 @@ at
 in
 on
 Answer: at
+Print my results or save a PDF
 Next: 3. since, for, from
 
 ## prepositions-3-quiz (set 2)
@@ -8533,6 +8627,7 @@ since
 for
 from
 Answer: since. The start is a time in the past, and it is still true now.
+Print my results or save a PDF
 Next: Complete the text
 
 ## prepositions-3-text (set 2)
@@ -8548,6 +8643,7 @@ Pedro the musician
 Pedro has played the guitar since he was ten. He practises every day for two hours, usually from 6 pm to 8 pm. He lived in Spain for three years, from 2016 to 2019. He has been in a band since 2020, so the musicians have played together for a long time. He hasn’t had a holiday since last July. From next week, the band will travel around Brazil, and Pedro will be away for a month.
 Start again
 0 of 10 correct
+Print my results or save a PDF
 Next: Quick drill
 
 ## prepositions-3-drill (set 2)
@@ -8621,6 +8717,7 @@ since
 for
 from
 Answer: from
+Print my results or save a PDF
 Next: 4. until, by
 
 ## prepositions-4-quiz (set 2)
@@ -8674,6 +8771,7 @@ Cook the onions until they are soft.
 until
 by
 Answer: until. Cooking continues up to that moment.
+Print my results or save a PDF
 Next: Complete the text
 
 ## prepositions-4-text (set 2)
@@ -8689,6 +8787,7 @@ The school play
 Dear students, the school play is next month! You must learn your lines by next Friday. We will practise every day until 5 pm, so please stay at school until the end of the practice. Your parents must sign the form by Wednesday. If you need a costume, tell Ms Lima by tomorrow. Tickets are on sale until the day of the play, but teachers must order theirs by June 1. On the big night, please arrive by 6 pm. The play will last until 9 pm. Don’t open the curtain until you hear the music!
 Start again
 0 of 10 correct
+Print my results or save a PDF
 Next: Quick drill
 
 ## prepositions-4-drill (set 2)
@@ -8750,6 +8849,7 @@ decide by tomorrow
 until
 by
 Answer: by
+Print my results or save a PDF
 Next: 5. Movement, between, among
 
 ## prepositions-5-quiz (set 2)
@@ -8833,6 +8933,7 @@ towards / toward
 across
 through
 Answer: towards / toward. She went in that direction, but she did not arrive.
+Print my results or save a PDF
 Next: Complete the text
 
 ## prepositions-5-text (set 2)
@@ -8848,6 +8949,7 @@ The dog that ran away
 My dog Max loves running. This morning, he escaped through a hole in the fence and ran across the street to the other side. Then he went into the park through the open gate. I followed him from the gate to the lake. He jumped into the water and swam across the lake. On the other side, a woman was eating a sandwich. Max ran straight towards / toward her, but I shouted and he stopped. Finally, he came back to me and sat down at my feet. On our way home from the park, we walked through a tunnel under the railway. Next time, I’ll take him to the beach!
 Start again
 0 of 10 correct
+Print my results or save a PDF
 Next: Quick drill
 
 ## prepositions-5-drill (set 2)
@@ -8901,6 +9003,7 @@ Walk towards / toward the station (in that direction).
 from
 towards / toward
 Answer: towards / toward
+Print my results or save a PDF
 
 ## punctuation-3 (set 3)
 Writing: Punctuation marks, page 3 of 13
@@ -8915,6 +9018,7 @@ Marks to use: full stop × 2, apostrophe × 2, colon × 1, semicolon × 2, comma
 A Bat fell to the ground and was caught by a Weasel, and was just going to be killed and eaten when it begged to be let go . The Weasel said he couldn ’ t do that because he was an enemy of all birds on principle. “Oh, but,” said the Bat, “I’m not a bird at all : I’m a mouse.” “So you are,” said the Weasel, “now I come to look at you” ; and he let it go. Some time after this the Bat was caught in just the same way by another Weasel, and, as before, begged for its life . “No , ” said the Weasel, “I never let a mouse go by any chance.” “But I ’ m not a mouse,” said the Bat; “ I’m a bird.” “Why, so you are,” said the Weasel ; and he too let the Bat go.
 Start again
 0 of 9 correct
+Print my results or save a PDF
 Next: 4. Mixed practice 1
 Fables: Aesop, translated by V. S. Vernon Jones (1912), from Project Gutenberg.
 
@@ -8989,6 +9093,7 @@ in
 on
 no preposition
 Answer: no preposition. Do not use a preposition before “last”.
+Print my results or save a PDF
 Next: Complete the text
 
 ## prepositions-1-text (set 3)
@@ -9004,6 +9109,7 @@ A wedding
 Julia and Marcos met in 2019. They got married on September 21. The ceremony started at 4 pm, and the party ended at midnight. On Sunday, they were very tired, so they had breakfast at noon! They visited Portugal in October. They work a lot, but they have dinner together (none) every Friday. In the evening, they often go for a walk. Their first baby will arrive in spring!
 Start again
 0 of 10 correct
+Print my results or save a PDF
 Next: Quick drill
 
 ## prepositions-1-drill (set 3)
@@ -9089,6 +9195,7 @@ in
 on
 no preposition
 Answer: in
+Print my results or save a PDF
 Next: 2. Place: at, in, on
 
 ## prepositions-2-quiz (set 3)
@@ -9152,6 +9259,7 @@ at
 in
 on
 Answer: in. The box is a container.
+Print my results or save a PDF
 Next: Complete the text
 
 ## prepositions-2-text (set 3)
@@ -9167,6 +9275,7 @@ The lost phone
 Daniel can’t find his phone. It isn’t in his pocket, and it isn’t on the kitchen table. He looks in the car and on the floor of his bedroom. His sister says, “You had it at the party last night!” Daniel calls his friend Leo, who lives on the tenth floor of the same building. Leo finds the phone in a box of toys! There is a message on the screen: “Where are you? I’m at work.” Daniel runs upstairs, and Leo is waiting for him at the door.
 Start again
 0 of 10 correct
+Print my results or save a PDF
 Next: Quick drill
 
 ## prepositions-2-drill (set 3)
@@ -9240,6 +9349,7 @@ at
 in
 on
 Answer: in
+Print my results or save a PDF
 Next: 3. since, for, from
 
 ## prepositions-3-quiz (set 3)
@@ -9303,6 +9413,7 @@ since
 for
 from
 Answer: since. 3 o’clock is the start, and they are still waiting.
+Print my results or save a PDF
 Next: Complete the text
 
 ## prepositions-3-text (set 3)
@@ -9318,6 +9429,7 @@ The new café
 There is a new café in my street. It has been open since March. It is open from 7 am until 8 pm, from Tuesday to Sunday. Before that, the building was empty for many years. I have gone there every week since it opened. Yesterday, I sat there for three hours with a book. Rosa, the owner, has made cakes since she was a teenager. She worked in a hotel from 2005 to 2015, and then she lived in Italy for eight years. From next month, she will also give cooking classes.
 Start again
 0 of 10 correct
+Print my results or save a PDF
 Next: Quick drill
 
 ## prepositions-3-drill (set 3)
@@ -9391,6 +9503,7 @@ since
 for
 from
 Answer: from
+Print my results or save a PDF
 Next: 4. until, by
 
 ## prepositions-4-quiz (set 3)
@@ -9444,6 +9557,7 @@ I need to receive the documents by 10 am.
 until
 by
 Answer: by. 10 am is the deadline.
+Print my results or save a PDF
 Next: Complete the text
 
 ## prepositions-4-text (set 3)
@@ -9459,6 +9573,7 @@ A message from Mum
 Hi Bia! I’m at work until 6 pm today. Please wash the dishes by lunchtime, and take the rubbish out by 2 pm, because the truck comes then. The cake is in the oven. Leave it there until it is golden. You can watch TV until your brother gets home. He has to finish his homework by dinner time. The pharmacy is open until 5 pm, so please collect my medicine by then. I’ll get home by 6:30 pm. Don’t eat the cake until I arrive!
 Start again
 0 of 10 correct
+Print my results or save a PDF
 Next: Quick drill
 
 ## prepositions-4-drill (set 3)
@@ -9520,6 +9635,7 @@ complete the course by December
 until
 by
 Answer: by
+Print my results or save a PDF
 Next: 5. Movement, between, among
 
 ## prepositions-5-quiz (set 3)
@@ -9603,6 +9719,7 @@ towards / toward
 across
 through
 Answer: from. The hotel is the starting point: from ... to ...
+Print my results or save a PDF
 Next: Complete the text
 
 ## prepositions-5-text (set 3)
@@ -9618,6 +9735,7 @@ A trip to Paris
 Last July, we travelled by car from Lisbon to Paris. In the mountains, we drove through a long tunnel, and then we went across a high bridge. In a small town, the streets were full, and we had to walk through a crowd of tourists. We walked across the main square to a restaurant on the other side. In the evening, we saw dark clouds coming towards / toward us, so we stopped at a hotel. The next morning, we drove from the hotel to my sister’s street. We finally got to her flat at ten o’clock.
 Start again
 0 of 10 correct
+Print my results or save a PDF
 Next: Quick drill
 
 ## prepositions-5-drill (set 3)
@@ -9671,6 +9789,7 @@ Turn towards / toward the window (in that direction).
 from
 towards / toward
 Answer: towards / toward
+Print my results or save a PDF
 
 ## menu
 Home

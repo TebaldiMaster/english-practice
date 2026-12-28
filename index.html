@@ -97,11 +97,26 @@ td:first-child{font-weight:600}
 .guide .rules small{margin-top:auto}
 .next{display:inline-block;margin-top:36px;font-weight:600;font-size:20px}
 footer{font-size:14px;margin-top:20px}
+/* The results of a page, to print or to save as a PDF. */
+#sheet{display:none;max-width:1240px;margin:auto;padding:20px max(4vw,16px)}
+.results #sheet{display:block}
+#sheet ol{padding-left:2em;margin:0}#sheet li{break-inside:avoid;margin-bottom:.6em}
+#sheet h2,#sheet h3{break-after:avoid;margin:.8em 0 .3em;font-size:1.2em}#sheet h3{font-size:1.05em}
+#sheet .x{color:var(--hot)}#sheet .x small{color:var(--ink)}#sheet .v b{color:var(--ok)}
+@media print{
+ .printing:root{color-scheme:light;--bg:#fff}
+ .printing :is(header,main){display:none}
+ .printing #sheet{display:block;max-width:none;padding:0;font-size:9.5pt;line-height:1.35}
+ .printing #sheet h1{font-size:16pt;margin:0 0 4pt}.printing #sheet p{margin:0 0 4pt;max-width:none}
+ .printing #sheet ol{columns:2;column-gap:8mm}
+ @page{margin:14mm}
+}
 </style>
 </head>
 <body>
 <header><nav id="nav" aria-label="Exercises"></nav></header>
 <main id="main"></main>
+<div id="sheet"></div>
 <script>
 {
 // --- logic (tested by test.mjs)
@@ -120,6 +135,14 @@ const isWords=(s,n)=>{
   if(n>1000&&n%100===0&&n%1000)ok.push(words(n/100)+' hundred');
   return ok.some(w=>clean(w)===clean(s));
 };
+// The spelling rules of a number, for the printed results.
+const TEEN={13:'Three changes to thir-: thirteen.',14:'Fourteen keeps the u of four.',15:'Five changes to fif-: fifteen.',18:'Eighteen has only one t.'};
+const TENTH={2:'Twenty starts with twen-.',3:'Three changes to thir-: thirty.',4:'Forty has no u.',5:'Five changes to fif-: fifty.',8:'Eighty has only one t.',9:'Ninety keeps the e of nine.'};
+const numberWhy=n=>{
+  const r=n%100,t=r/10|0;
+  return [n>999&&'Say the thousands first, then the hundreds, then the rest.',n>99&&`${n>999&&n%1000>99?'“Thousand” and “hundred” have':n>999?'“Thousand” has':'“Hundred” has'} no -s here.`,n>99&&r&&'You can leave out “and” in American English.',
+    r>20&&r%10&&`Use a hyphen: ${words(r)}.`,r>19?TENTH[t]||'The tens end in -ty.':r>12?TEEN[r]||'Numbers from 13 to 19 end in -teen.':n<13&&'The numbers from 0 to 12 have their own words.'].filter(Boolean).join(' ');
+};
 const isName=(s,names)=>names.some(x=>clean(x)===clean(s).replace(/^one /,''));
 const parseGaps=t=>t.split(/\[(.+?)\]/);
 const WORDS={
@@ -127,6 +150,18 @@ const WORDS={
  verbs:[['speak','verb'],['she','pronoun'],['learn','verb'],['they','pronoun'],['think','verb'],['help','verb'],['everyone','pronoun'],['work','verb'],['them','pronoun'],['something','pronoun']]};
 // [sentence, example answer, key ideas]. An idea is a list of English and Portuguese word beginnings; a final dot means the whole word.
 const BIRD='crow bird raven corvo gralha passar ave. aves. she. her. he. it. ela. ele.',FOX='fox raposa',CHEESE='cheese food queijo comida';
+// Why each word is written this way, for the printed results.
+const SPELLING={
+ student:'/ˈstuːdənt/. The second vowel is the weak /ə/, but we write e.',house:'/haʊs/. The letters ou sound like /aʊ/. The final e is silent.',
+ water:'/ˈwɔːtɚ/. In American English, the t sounds like a quick d.',friend:'/fɹɛnd/. The i is silent: write ie, say /ɛ/.',
+ school:'/skuːl/. The letters ch sound like /k/ here.',family:'/ˈfæməli/. Many people say only two syllables: fam-ly.',
+ city:'/ˈsɪti/. Before i, the letter c sounds like /s/.',morning:'/ˈmɔːɹnɪŋ/. It ends in the sound /ŋ/, written ng.',
+ money:'/ˈmʌni/. The letter o sounds like /ʌ/, as in “cup”.',teacher:'/ˈtiːtʃɚ/. The letters ea sound like /iː/, and ch sounds like /tʃ/.',
+ speak:'/spiːk/. The letters ea sound like /iː/.',she:'/ʃiː/. The letters sh sound like /ʃ/.',
+ learn:'/lɝːn/. The letters ear sound like one vowel, /ɝː/.',they:'/ðeɪ/. It starts with the voiced th, and ey sounds like /eɪ/.',
+ think:'/θɪŋk/. It starts with /θ/, with the tongue between the teeth.',help:'/hɛlp/. The h is not silent, and there is no vowel after p.',
+ everyone:'/ˈɛvɹiwʌn/. It has three sound syllables, because the second e is silent.',work:'/wɝːk/. The letters or sound like /ɝː/. “Walk” has a different vowel.',
+ them:'/ðɛm/. It starts with the voiced th and ends with closed lips: /m/.',something:'/ˈsʌmθɪŋ/. The letter o sounds like /ʌ/. Write some + thing.'};
 const STORY=[
  ['A Crow was sitting on a branch of a tree with a piece of cheese in her beak when a Fox observed her and set his wits to work to discover some way of getting the cheese.','A fox sees a crow with some cheese and wants to take it.',[BIRD,FOX,CHEESE]],
  ['Coming and standing under the tree he looked up and said, “What a noble bird I see above me!”','The fox stands under the tree and says nice things to the crow.',[FOX+' '+BIRD,'nobl nice compliment prais flatter beaut admir great wonderful elogi nobre bonit lind bel bajul maravilh gentil']],
@@ -184,6 +219,10 @@ const judgeSyllables=(v,k,alts)=>{
   return same.some(a=>a.k===+k)?'':'The division is right. Check the stress.';
 };
 const showSyllables=alts=>alts.map(a=>`${a.p.join('/')} (stress: ${a.p[a.k]})`).join('. Also correct: ');
+// A finished check with a wrong answer; "choose the stress" and "choose one symbol" only ask for more.
+const isWrong=a=>a.s==='no'&&!/Now choose|^Choose one/.test(a.f||'');
+// What the student answered, as text.
+const given=(a,alts)=>a.p?`/${a.p.join('')}/`:alts&&a.v?`${a.v}${a.k==null?'':` (stress: ${splitWord(a.v)[a.k]})`}`:a.v||'';
 // Prepositions. In every sentence the answer is in [ ]; "|" separates two correct answers.
 // rules: "preposition: main idea" then "use → examples". quiz: "sentence # explanation". drill: "phrase", with "# choices" when they differ.
 const NONE='no preposition',TOWARDS='towards / toward';
@@ -642,6 +681,8 @@ const prepCard=(line,choices)=>{
   const [text,note]=line.split(' # '),[before,ans,after]=parseGaps(text),shown=ans.split('|');
   return {sentence:`${before}_${after}`,m:[ans===NONE?'(none)':shown.map(x=>x==='towards'?TOWARDS:x).join(' / ')],ans,choices,check:v=>isPrep(v,ans),answer:shown.map(prepName).join(' or '),note};
 };
+// "at" → "at: an exact point in time."
+const prepRule=(t,ans)=>ans.split('|').map(a=>t.rules.find(r=>prepName(r[0].split(': ')[0])===prepName(a))?.[0]).filter(Boolean).map(x=>x+'.').join(' ');
 const quizCard=(line,t)=>prepCard(line,t.choices);
 const drillCard=(line,t)=>{const c=prepCard(line,t.choices);if(c.note){c.choices=c.note.split(',').map(prepName);c.note=''}return c};
 // Marks and signs, as in the teacher's tables: "sign | name, other names | use → example". "~" hides a name that is accepted but not shown.
@@ -700,6 +741,10 @@ $ | dollar sign, dollar, currency sign | shows dollars → $15`],
   return {sign,use,names:all.map(x=>x.replace('~','')),shown:all.filter(x=>x[0]!=='~')};
 })}));
 const signOf=k=>SIGNS.flatMap(t=>t.rows).find(r=>r.sign===k);
+// The rule of a mark, from the mark (“ and ” are one sign) or from one of its names.
+const signRule=r=>r?`${r.sign==='.'?'Full stop (UK), period (US)':r.shown[0][0].toUpperCase()+r.shown[0].slice(1)}: ${r.use.split(' → ')[0]}.`:'';
+const markRule=m=>signRule(signOf({'“':'“”','”':'“”','(':'()',')':'()'}[m]||m.replaceAll(' ','')));
+const nameRule=v=>signRule(SIGNS.flatMap(t=>t.rows).find(r=>r.names.some(n=>isName(v,[n,n+'s'])||isName(v+'s',[n]))));
 const signName=r=>r.shown.length>1?`${r.shown[0]} (${r.shown.slice(1).join(', ')})`:r.shown[0];
 // Ten pages with all the signs of the tables. Common marks return more often: Cook (2013) counted the nine main marks,
 // Dickens ranked the other signs, and rare signs appear once.
@@ -2037,15 +2082,15 @@ sing → s ɪ ŋ # - # ng is one sound: /ŋ/.
 road → ɹ oʊ d # - # The letters oa are the diphthong /oʊ/.`},
 'time-1-1':{nav:'1. Write the time',title:'What time is it?',text:'Write the time in words. American and British answers are both correct.',hint:'Write the time in words',items:`
 3:00 → three o’clock | three # - # Use o’clock only for full hours.
-7:30 → seven thirty | half past seven # -
+7:30 → seven thirty | half past seven # - # “Half past” means 30 minutes after the hour.
 10:15 → ten fifteen | quarter after ten | quarter past ten # - # Say “after” in the US and “past” in the UK.
 8:45 → eight forty-five | quarter to nine | quarter of nine # - # After half past, count the minutes to the next hour.
-6:10 → six ten | ten after six | ten past six # -
-5:20 → five twenty | twenty after five | twenty past five # -
+6:10 → six ten | ten after six | ten past six # - # For minutes 1 to 29, use “after” (US) or “past” (UK) with the hour that started.
+5:20 → five twenty | twenty after five | twenty past five # - # For minutes 1 to 29, use “after” (US) or “past” (UK) with the hour that started.
 9:05 → nine oh five | nine o five | five after nine | five past nine # - # Say “oh” for the zero.
-11:50 → eleven fifty | ten to twelve | ten of twelve # -
+11:50 → eleven fifty | ten to twelve | ten of twelve # - # Ten minutes are missing, so use “to” (or “of” in the US) with the next hour: twelve.
 12:00 (in the day) → noon | twelve o’clock | twelve | midday | twelve noon | twelve pm # - # 12:00 at night is midnight.
-1:35 → one thirty-five | twenty-five to two | twenty-five of two # -`},
+1:35 → one thirty-five | twenty-five to two | twenty-five of two # - # Twenty-five minutes are missing, so use “to” (or “of” in the US) with the next hour: two.`},
 'time-1-2':{nav:'2. Understand the time',title:'Which time is it?',text:'Read the words and choose the time.',items:`
 “It’s a quarter after four.” → 4:15 # 3:45 | 4:45 # A quarter is 15 minutes.
 “It’s ten to nine.” → 8:50 # 9:10 | 9:50 # “To” counts the minutes before the next hour.
@@ -2074,22 +2119,22 @@ It’s six o’clock _ the morning. → in # at | on # Say in the morning, in th
 40th → fortieth # - # The y changes to ie.
 the year 1995 → nineteen ninety-five | nineteen hundred and ninety-five # - # Read two numbers of two digits.
 the year 1904 → nineteen oh four | nineteen o four | nineteen hundred and four # - # Say “oh” for the zero.
-the year 2000 → two thousand | the year two thousand # -
-the year 2026 → twenty twenty-six | two thousand and twenty-six # -
+the year 2000 → two thousand | the year two thousand # - # The years 2000 to 2009 use “two thousand”: 2005 is two thousand five.
+the year 2026 → twenty twenty-six | two thousand and twenty-six # - # From 2010, most people divide the year in two parts: twenty + twenty-six.
 July 4 → July fourth | the fourth of July | July the fourth # - # We write 4, but we say “fourth”.
-December 25 → December twenty-fifth | the twenty-fifth of December | December the twenty-fifth # -
+December 25 → December twenty-fifth | the twenty-fifth of December | December the twenty-fifth # - # We write 25, but we say the ordinal number: twenty-fifth.
 the 1980s → the nineteen eighties | the eighties # - # A decade is a plural.`},
 'time-2-2':{nav:'2. Days, months and seasons',title:'Days, months and seasons',text:'Write the answer. Remember the capital letter for days and months.',hint:'Write the answer',items:`
 The day after Tuesday → Wednesday # - # The first d has no sound: /ˈwɛnzdeɪ/.
 The day before Friday → Thursday # - # It starts with /θ/.
 The first day of the working week → Monday # - # Monday to Friday are weekdays.
-The two days of the weekend → Saturday and Sunday | Sunday and Saturday # -
+The two days of the weekend → Saturday and Sunday | Sunday and Saturday # - # Days start with a capital letter. The other five days are weekdays.
 The month after January → February # - # The first r is often silent.
-The eighth month of the year → August # -
+The eighth month of the year → August # - # July is the seventh month, and September is the ninth.
 The last month of the second quarter (Q2) → June # - # Q2 is April, May and June.
 The first month of the fourth quarter (Q4) → October # - # Q4 is October, November and December.
 The British word for fall → autumn # - # The final n is silent.
-The season after winter → spring # -`},
+The season after winter → spring # - # The order is winter, spring, summer, fall (UK autumn).`},
 'time-2-3':{nav:'3. American or British date?',title:'Dates, names and prepositions',text:'Choose the correct answer.',items:`
 04/01/2026 in the US → April 1 # January 4 | January 1 # The month comes first.
 04/01/2026 in the UK → 4 January # 1 April | 4 April # The day comes first.
@@ -2124,16 +2169,16 @@ I _ the dentist tomorrow at three. I have an appointment. → am seeing # saw | 
 I’ll call you when I _ home. → get # will get | getting # After “when”, do not use “will”.
 She will go to bed as soon as she _ home. → gets # will get | getting # After “as soon as”, do not use “will”.`},
 'time-3-3':{nav:'3. Write the sentence',title:'Write the future sentence',text:'Use the words and the form in parentheses to write a complete sentence or question.',hint:'Write the sentence',items:`
-she / arrive / at noon (will) → She will arrive at noon | She’ll arrive at noon # -
-I / study / tonight (going to) → I am going to study tonight | I’m going to study tonight # -
-they / work / all day (will be -ing) → They will be working all day | They’ll be working all day # -
-we / visit / Rome (going to) → We are going to visit Rome | We’re going to visit Rome # -
+she / arrive / at noon (will) → She will arrive at noon | She’ll arrive at noon # - # Use will + base verb: no -s and no “to”.
+I / study / tonight (going to) → I am going to study tonight | I’m going to study tonight # - # Use am, is or are + going to + base verb. “I” goes with “am”.
+they / work / all day (will be -ing) → They will be working all day | They’ll be working all day # - # Use will be + verb with -ing.
+we / visit / Rome (going to) → We are going to visit Rome | We’re going to visit Rome # - # Use am, is or are + going to + base verb. “We” goes with “are”.
 he / be / late (will, negative) → He will not be late | He won’t be late # - # The short form of will not is won’t.
 you / travel / in July (going to, question) → Are you going to travel in July # - # In questions, “be” comes first.
 it / rain / tomorrow (will, question) → Will it rain tomorrow # - # In questions, “will” comes first.
 the train / leave / at six (simple present) → The train leaves at six | The train leaves at 6 # - # Remember the -s.
-I / wait / for you (will be -ing) → I will be waiting for you | I’ll be waiting for you # -
-they / buy / a car (going to, negative) → They are not going to buy a car | They aren’t going to buy a car | They’re not going to buy a car # -`},
+I / wait / for you (will be -ing) → I will be waiting for you | I’ll be waiting for you # - # Use will be + verb with -ing. After “wait”, use “for”.
+they / buy / a car (going to, negative) → They are not going to buy a car | They aren’t going to buy a car | They’re not going to buy a car # - # Put “not” after “are”, before “going to”.`},
 'time-4-1':{nav:'1. Plans and schedules',title:'Make plans and read schedules',text:'Choose the correct answer.',items:`
 “The class starts at a quarter to six.” What time is that? → 5:45 # 6:15 | 6:45 # It is fifteen minutes before six.
 An American friend writes 03/04/2026. Which day is it? → March 4 # April 3 | April 4 # In the US, the month comes first.
@@ -2201,27 +2246,27 @@ Republic Day in Brazil: November 15 → November fifteenth | the fifteenth of No
 Black Consciousness Day in Brazil: November 20 → November twentieth | the twentieth of November | November the twentieth # - # The y of twenty changes to ie.
 Christmas Eve: December 24 → December twenty-fourth | the twenty-fourth of December | December the twenty-fourth # - # “Eve” is the day before.`},
 'math-1':{nav:'1. Operations',title:'Say the operation',text:'Write each operation in words.',hint:'Write it in words',items:`
-1 + 1 = 2 → one plus one equals two # -
-9 − 4 = 5 → nine minus four equals five # -
-2 × 3 = 6 → two times three equals six | two multiplied by three equals six # -
-12 ÷ 2 = 6 → twelve divided by two equals six # -
-2 + 2 ≠ 5 → two plus two is not equal to five | two plus two does not equal five | two plus two is not five # -
+1 + 1 = 2 → one plus one equals two # - # For +, say “plus”. For =, say “equals”.
+9 − 4 = 5 → nine minus four equals five # - # For −, say “minus”.
+2 × 3 = 6 → two times three equals six | two multiplied by three equals six # - # For ×, say “times” or “multiplied by”.
+12 ÷ 2 = 6 → twelve divided by two equals six # - # For ÷, say “divided by”. Do not forget “by”.
+2 + 2 ≠ 5 → two plus two is not equal to five | two plus two does not equal five | two plus two is not five # - # The line through = means “not”.
 7 > 3 → seven is greater than three | seven is more than three | seven is bigger than three # - # The open side is next to the larger number.
 4 < 10 → four is less than ten | four is smaller than ten # - # The open side is next to the larger number.
 5² = 25 → five squared equals twenty-five | five to the power of two equals twenty-five | five to the second power equals twenty-five # - # For ², say “squared”.
 2³ = 8 → two cubed equals eight | two to the power of three equals eight | two to the third power equals eight # - # For ³, say “cubed”.
-√9 = 3 → the square root of nine equals three # -`},
+√9 = 3 → the square root of nine equals three # - # For √, say “the square root of”.`},
 'math-2':{nav:'2. Fractions, decimals, percentages',title:'Say the fraction, the decimal or the percentage',text:'Write each number in words.',hint:'Write it in words',items:`
 1/2 → one half | half | one over two # - # Do not say “one second”.
-1/3 → one third | one over three # -
+1/3 → one third | one over three # - # The top number is a cardinal (one). The bottom number is an ordinal (third).
 3/4 → three quarters | three fourths | three over four # - # “Fourths” is American.
 2/3 → two thirds | two over three # - # With more than one part, add -s.
-3/8 → three eighths | three over eight # -
-2½ → two and a half | two and one half # -
-3.2 → three point two # -
+3/8 → three eighths | three over eight # - # The top number is more than one, so the bottom number has -s: eighths.
+2½ → two and a half | two and one half # - # Say “and” between the whole number and the fraction.
+3.2 → three point two # - # English uses a point, not a comma. Say “point”.
 9.18 → nine point one eight # - # After the point, say each digit.
 0.5 → zero point five | nought point five | naught point five | point five | oh point five # - # “Nought” is British.
-25% → twenty-five percent # -`},
+25% → twenty-five percent # - # For %, say “percent”, with no -s.`},
 'math-3':{nav:'3. Understand the math',title:'Read the words and find the math',text:'Choose the correct answer.',items:`
 “Six times seven” → 6 × 7 # 6 + 7 | 6 ÷ 7 # “Times” means multiplication.
 “Twenty divided by five is four” → 20 ÷ 5 = 4 # 20 − 5 = 4 | 5 ÷ 20 = 4 # The number that you divide comes first.
@@ -2322,15 +2367,15 @@ Why _ you angry yesterday? → were # was | did # “You” always goes with “
 _ there any good restaurants near the hotel? → Were # Was | Did # “Restaurants” is plural, so use “were there”.
 When _ you born? → were # was | did # English uses be: I was born, you were born.`},
 'past-1-3':{nav:'3. Write the sentence',title:'Write sentences with was and were',text:'Use the words, in the same order, and the form in parentheses to write a complete sentence or question. Short forms, such as wasn’t, are also correct.',hint:'Write the sentence',exact:true,items:`
-she / at work / yesterday (affirmative) → She was at work yesterday
-we / late / for class (negative) → We were not late for class | We weren’t late for class
+she / at work / yesterday (affirmative) → She was at work yesterday # - # “She” goes with “was”.
+we / late / for class (negative) → We were not late for class | We weren’t late for class # - # “We” goes with “were”. Put “not” after it.
 you / at home / last night (question) → Were you at home last night # - # In questions, “were” comes first.
-the movie / very good (affirmative) → The movie was very good
+the movie / very good (affirmative) → The movie was very good # - # “The movie” is one thing (it), so use “was”.
 they / in New York / last year (question) → Were they in New York last year # - # In questions, “were” comes first.
 I / born / in Brazil (affirmative) → I was born in Brazil # - # English uses be with “born”.
 the tickets / expensive (negative) → The tickets were not expensive | The tickets weren’t expensive # - # The tickets = they.
 where / you / yesterday morning (question) → Where were you yesterday morning # - # The question word comes first, and then “were”.
-it / cold / last night (negative) → It was not cold last night | It wasn’t cold last night
+it / cold / last night (negative) → It was not cold last night | It wasn’t cold last night # - # “It” goes with “was”. Put “not” after it.
 my grandparents / teachers (affirmative) → My grandparents were teachers # - # My grandparents = they.`},
 'past-2-1':{nav:'1. Regular verbs',title:'Regular verbs',text:'Write the verb in parentheses in the simple past.',hint:'Write the verb',exact:true,items:`
 We _ a movie last night. (watch) → watched # - # Add -ed. It sounds like /t/, with no extra syllable.
@@ -2389,7 +2434,7 @@ They _ “Happy Birthday”, and I was a little shy. (sing) → sang # - # “Si
 We were tired, but we _ a wonderful night. (have) → had # - # “Have” is irregular.`},
 'past-3-3':{nav:'3. Write the sentence',title:'Write sentences with be and action verbs',text:'Use the words, in the same order, and the form in parentheses to write a complete sentence or question. Short forms, such as didn’t, are also correct.',hint:'Write the sentence',exact:true,items:`
 you / see / the game (question) → Did you see the game # - # “See” is an action verb here: did + subject + base verb.
-he / be / at the office (negative) → He was not at the office | He wasn’t at the office
+he / be / at the office (negative) → He was not at the office | He wasn’t at the office # - # With be, put “not” after “was”. Do not use “did”.
 they / come / to class (negative) → They did not come to class | They didn’t come to class # - # After “didn’t”, use the base verb.
 what time / you / get up (question) → What time did you get up # - # The question word comes first, and then “did”.
 the rooms / be / clean (question) → Were the rooms clean # - # The rooms = they. Do not use “did” with be.
@@ -2421,15 +2466,15 @@ We _ a small restaurant near the station. → found # - # Irregular: find, found
 I _ that book two years ago. → read # - # Irregular: the spelling is the same, but the past sounds like “red”.
 My team _ the game. → won # - # Irregular: win, won. It sounds the same as “one”.`},
 'listenpast-3':{nav:'3. Write the sentence',title:'Simple past, to be and action verbs: write the sentence',text:'Press Play, listen, and write the whole sentence. The words on each card are in the sentence, but the verbs are in the base form. The <a href="#past-3">rules</a> can help you.',audio:'past3',hint:'Write the sentence that you hear',exact:true,items:`
-store / be → The store was closed on Sunday.
+store / be → The store was closed on Sunday. # - # “The store” is one thing (it), so use “was”. Say “on” before a day.
 have / time → We didn’t have time for lunch. # - # After “didn’t”, use the base verb.
 go / night → Where did you go last night? # - # In fast speech, “did you” can sound like /dɪdʒə/.
-be / tired / stay → I was tired, so I stayed home.
-be / airport → They weren’t at the airport.
+be / tired / stay → I was tired, so I stayed home. # - # “I” goes with “was”. “Stay” is regular: vowel + y, so add -ed.
+be / airport → They weren’t at the airport. # - # “They” goes with “were”. Listen for the /n/ of “weren’t”.
 be / test / difficult → Was the test difficult? # - # In questions with be, “was” comes first.
-buy / shirt → She bought a blue shirt.
-eat / drink → We ate fish and drank juice.
-see / happy → He was happy when he saw her.
+buy / shirt → She bought a blue shirt. # - # “Buy” is irregular: bought. The gh is silent.
+eat / drink → We ate fish and drank juice. # - # Both verbs are irregular: eat, ate; drink, drank.
+see / happy → He was happy when he saw her. # - # “He” goes with “was”. “See” is irregular: saw.
 be / late / miss → We were late and missed the train. # - # The -ed of “missed” sounds like /t/.`}};
 // Small differences that are also correct: "one hundred (and) five", "is" or "is equal to", "ten minutes past", "9 a.m.".
 const said=s=>[[/\b(hundred|thousand) and\b/g,'$1'],[/\b(the|minutes?) /g,''],[/\bo clock\b/,'oclock'],[/\bper cent\b/,'percent'],[/\b([ap]) m\b/,'$1m'],[/\b(until|till?)\b/,'to'],
@@ -2553,22 +2598,22 @@ const build=()=>{
   const p=PAGES[id];
   if(p.range){
     const set=store[id+'-set']||p.set;
-    return {[id]:set.map(n=>({top:`<div class="big">${fmt(n)}</div>`,label:`${fmt(n)} in words`,check:v=>isWords(v,n),answer:words(n)}))};
+    return {[id]:set.map(n=>({q:fmt(n),why:numberWhy(n),top:`<div class="big">${fmt(n)}</div>`,label:`${fmt(n)} in words`,check:v=>isWords(v,n),answer:words(n)}))};
   }
   if(p.guide||id==='home')return {};
   if(p.quiz)return {[id]:p.items.map((e,i)=>{
-    const ask=`<p class="${!p.audio&&p.items.every(x=>x.ask.length<34)?'word':'sent'}">${esc(e.ask).replace(/(^|[ “])_(?=\W)/g,'$1<span class="gap"></span>')}</p>`;
-    return {...e,top:p.audio?`<strong>${p.audio==='pairs'?'Word':'Sentence'} ${i+1}</strong>${player(p.audio+'-'+i)}${p.audio==='pairs'?'':ask}`:p.listen?`<div class="ask">${ask}${listen(heard(e),i)}</div>`:ask,label:esc(e.ask),answer:esc(e.answer),note:esc(e.note)};
+    const q=esc(e.ask).replace(/(^|[ “])_(?=\W)/g,'$1<span class="gap"></span>'),ask=`<p class="${!p.audio&&p.items.every(x=>x.ask.length<34)?'word':'sent'}">${q}</p>`;
+    return {...e,q:p.audio==='pairs'?'Listen to the word.':q,why:esc(e.note),top:p.audio?`<strong>${p.audio==='pairs'?'Word':'Sentence'} ${i+1}</strong>${player(p.audio+'-'+i)}${p.audio==='pairs'?'':ask}`:p.listen?`<div class="ask">${ask}${listen(heard(e),i)}</div>`:ask,label:esc(e.ask),answer:esc(e.answer),note:esc(e.note)};
   })};
-  if(p.mixed)return {[id]:p.mixed.map(l=>{const c=mixedCard(l);return c.big?{...c,top:`<div class="big">${esc(c.big)}</div><small>${esc(c.example)}</small>`,label:'Name of this mark'}:{...c,sentence:esc(c.sentence)}})};
-  if(p.sheet)return {[id]:p.sheet.words.map((alts,i)=>{const word=alts[0].p.join('');return {top:`<strong class="word">${i+1}. ${word}</strong>`,label:`Divide ${word}`,alts,word,answer:showSyllables(alts)}})};
-  if(p.topic){const k=p.part,make={quiz:quizCard,drill:drillCard}[k];return make?{[setKey(k)]:p.topic[k][setOf(k)].map(l=>make(l,p.topic))}:{}}
+  if(p.mixed)return {[id]:p.mixed.map(l=>{const c={...mixedCard(l),rule:nameRule};c.why=markRule(c.key);return c.big?{...c,q:`<b>${esc(c.big)}</b> in: ${esc(c.example)}`,top:`<div class="big">${esc(c.big)}</div><small>${esc(c.example)}</small>`,label:'Name of this mark'}:{...c,sentence:esc(c.sentence)}})};
+  if(p.sheet)return {[id]:p.sheet.words.map((alts,i)=>{const word=alts[0].p.join('');return {top:`<strong class="word">${i+1}. ${word}</strong>`,label:`Divide ${word}`,alts,word,q:word,why:`${alts[0].p.length} syllable${alts[0].p.length>1?'s':''}. The stress is on the ${ORDINALS[alts[0].k]} one.`,answer:showSyllables(alts)}})};
+  if(p.topic){const k=p.part,make={quiz:quizCard,drill:drillCard}[k];return make?{[setKey(k)]:p.topic[k][setOf(k)].map(l=>{const c=make(l,p.topic);return {...c,why:c.note||prepRule(p.topic,c.ans),rule:v=>prepRule(p.topic,v)}})}:{}}
   if(id==='listening')return {...Object.fromEntries(Object.entries(WORDS).map(([g,l])=>[g,l.map(([w,type],i)=>({
-    top:`${player(g+'-'+i)}<small>${type}</small>`,label:`Word ${i+1}, ${type}`,check:v=>clean(v)===w,answer:w}))])),
-    story:STORY.map(([text,example,ideas],i)=>({top:`<strong>Sentence ${i+1}</strong>${player('story-'+i)}<p class="sent">${text}</p>`,label:`Sentence ${i+1} in your own words`,open:true,text,example,ideas}))};
-  return {
-    marks:MARKS.map(([m,ex,names,shown=names[0]])=>({top:`<div class="big">${m}</div><small>${ex}</small>`,label:'Name of this mark',check:v=>isName(v,names),answer:shown})),
-    sentences:SENTENCES.map(([t,m,choices],i)=>({sentence:t,m,choices,check:v=>v===SENT_ANS[i],answer:SENT_ANS[i]}))};
+    top:`${player(g+'-'+i)}<small>${type}</small>`,label:`Word ${i+1}, ${type}`,check:v=>clean(v)===w,q:`Listen to the ${type}.`,why:SPELLING[w],answer:w}))])),
+    story:STORY.map(([text,example,ideas],i)=>({top:`<strong>Sentence ${i+1}</strong>${player('story-'+i)}<p class="sent">${text}</p>`,label:`Sentence ${i+1} in your own words`,open:true,q:text,text,example,ideas}))};
+  if(id==='punctuation-1')return {marks:MARKS.map(([m,ex,names,shown=names[0]])=>({top:`<div class="big">${m}</div><small>${ex}</small>`,label:'Name of this mark',check:v=>isName(v,names),q:`<b>${m}</b> in: ${ex}`,why:markRule(m),rule:nameRule,answer:shown}))};
+  if(id==='punctuation-2')return {sentences:SENTENCES.map(([t,m,choices],i)=>({sentence:t,m,choices,check:v=>v===SENT_ANS[i],why:markRule(m[0]),rule:nameRule,answer:SENT_ANS[i]}))};
+  return {};
 };
 const stressRow=a=>{
   const p=splitWord(a.v||''),done=a.s==='ok'||a.s==='shown';
@@ -2612,6 +2657,32 @@ const fable=()=>{
   return `${t?'':`<div class="bar">${FABLES.map(([x],i)=>`<button type="button" class="${i===f?'':'alt'}" aria-pressed="${i===f}" data-fable="${i}">${x}</button>`).join('')}</div>`}
   <div class="text"><h3 style="margin:0;line-height:1.3">${title}</h3>${t?'':`<p style="line-height:1.5">Marks to use: ${Object.entries(count).map(([n,c])=>`${n} × ${c}`).join(', ')}</p>`}<p>${body}</p>
   <div class="bar" style="line-height:1.5">${left?'<button type="button" data-fcheck="1">Check the text</button><button type="button" class="alt" data-fshow="1">Show the answers</button>':''}<button type="button" class="alt" data-freset="1">Start again</button><span class="score" role="status">${got} of ${marks.length} correct</span></div></div>`;
+};
+// The printed results: mistakes first, then correct answers, each one with its explanation. It never shows the answer of a question that was not tried.
+const hasText=()=>id==='punctuation-3'||PAGES[id].part==='text';
+const GROUP_NAMES={nouns:'Nouns',verbs:'Verbs and pronouns',story:'The Fox and the Crow'};
+const reports=()=>{
+  if(!hasText())return Object.entries(groups).map(([g,l])=>[GROUP_NAMES[g]||'',l.map((e,i)=>({...e,a:answers(g)[i]||{}}))]);
+  const {t,title,parts,key,name,show}=gapText(),rule=t?v=>prepRule(t,v):nameRule;
+  const near=(x='',end)=>{const w=x.split(' ');return end?w.slice(-6).join(' '):w.slice(0,5).join(' ')};
+  return [[title,parts.flatMap((x,i)=>i%2?[{q:`${near(parts[i-1],1)}<span class="gap"></span>${near(parts[i+1])}`,answer:t?show(x):`${x} (${name(x)})`,why:t?prepRule(t,x):markRule(x),rule,a:answers(key)[(i-1)/2]||{}}]:[])]];
+};
+const sheet=()=>{
+  const p=PAGES[id],sub=PAGES[topicOf(id)]?.sub;
+  let some=0;
+  const body=reports().map(([name,l])=>{
+    const rows=l.map(({a,...e},i)=>{
+      const tries=a.w?.length?a.w:isWrong(a)||a.s==='shown'?[given(a,e.alts)].filter(Boolean):[],ok=a.s==='ok',kind=ok&&!tries.length?'right':ok||tries.length||a.s==='shown'?'wrong':'open';
+      const own=ok&&e.open?`<div>Your answer: ${esc(a.v)}</div>`:'';
+      const bad=tries.map(v=>`<div class="x">✗ <s>${esc(v)}</s>${e.rule?.(v)?` <small>(${esc(e.rule(v).slice(0,-1))})</small>`:''}</div>`).join('');
+      return {kind,ok,n:i+1,html:`<li value="${i+1}">${e.sentence?e.sentence.replace(/_/g,'<span class="gap"></span>'):e.q}${bad}${own}<div class="v">${e.open?`${ok?'✓ ':''}Example answer:`:ok?'✓':'Answer:'} <b>${e.open?e.example:e.answer}</b>${kind==='wrong'?ok?' <small>(correct after a mistake)</small>':a.s==='shown'&&!tries.length?' <small>(you looked at the answer)</small>':'':''}</div>${e.why?`<div>Why: ${e.why}</div>`:''}</li>`};
+    }),of=k=>rows.filter(x=>x.kind===k),wrong=of('wrong'),right=of('right'),open=of('open');
+    some+=wrong.length+right.length;
+    const part=(title,x)=>x.length?`<h3>${title} (${x.length})</h3><ol>${x.map(y=>y.html).join('')}</ol>`:'';
+    return `${name?`<h2>${name}</h2>`:''}<p>${rows.filter(x=>x.ok).length} of ${rows.length} correct, ${right.length} at the first try.</p>${part('Mistakes to review',wrong)}${part('Correct at the first try',right)}${open.length?`<p>Not answered yet: ${open.map(x=>x.n).join(', ')}.</p>`:''}`;
+  }).join('');
+  const title=`${sub?PAGES[topicOf(id)].title+'. ':''}${p.title}${p.topic?`, ${PARTS[p.part].toLowerCase()}${p.part==='text'?'':' '+(setOf(p.part)+1)}`:''}`;
+  return some&&{title,html:`<h1>${title}</h1><p>English practice, ${new Date().toLocaleDateString('en-US',{dateStyle:'long'})}</p>${p.sheet?`<p>Rule: ${p.sheet.rule}</p>`:''}${body}`};
 };
 const NUMBERED=['Exercise 1','Exercise 2','Exercise 3'];
 const rulesOf=t=>{
@@ -2678,12 +2749,15 @@ const render=()=>{
       <h2>The Fox and the Crow</h2><p>Play each sentence and read it. Then explain what it says in your own words, in English or in Portuguese.</p>${accents()}
       <div class="bar"><button type="button" data-say="story">Play the whole fable</button><button type="button" class="alt" data-stop="1">Stop</button></div>${list('story','Start again')}`
     :`<p>Write each number in English words. You can write “one hundred and five” or “one hundred five”.</p>${list(id,'New numbers')}`)
+    +(Object.keys(groups).length||hasText()?'<div class="bar"><button type="button" class="alt" data-print="1">Print my results or save a PDF</button><span id="print-note" class="score" role="status"></span></div>':'')
     +(next?`<a class="next" href="#${next}">Next: ${PARTS[PAGES[next].part]&&PAGES[next].part!=='rules'?PARTS[PAGES[next].part]:PAGES[next].nav}</a>`:'')
     +(p.sheet?'<footer>Word lists from “Syllable Worksheets”, Teaching Reading Strategies, Pennington Publishing. Answers checked again and corrected with the American Heritage Dictionary, Webster’s Dictionary (1913), Wiktionary and the CMU Pronouncing Dictionary.</footer>':'')
     +(id==='punctuation-3'||id==='listening'||p.audio||p.listen?'<footer>'+(p.audio||p.listen?'':'Fables: Aesop, translated by V. S. Vernon Jones (1912), from Project Gutenberg. ')+(id==='punctuation-3'?'':'Voices made with Piper. British voice, and base model of the American voice: Cori Samuel, Hi-Fi TTS dataset (NVIDIA), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Synthetic speech, adapted from the original recordings. American voice: Kathleen, CC0.')+'</footer>':'');
   showCounts();
 };
 const mark=(g,i,a)=>{
+  const w=answers(g)[i]?.w||[],now=isWrong(a)?given(a,groups[g]?.[i].alts):'';
+  a.w=[...new Set([...w,...now?[now]:[]])];
   answers(g)[i]=a;save();
   if(!groups[g])return;
   $(`#li-${g}-${i}`).innerHTML=card(g,i);$('#score-'+g).textContent=score(g);showCounts();
@@ -2710,7 +2784,7 @@ const check=async(form,g,i,v)=>{
   if(e.alts){const k=answers(g)[i]?.k,f=judgeSyllables(v,k,e.alts);return mark(g,i,{v,k,f,s:f?'no':'ok'})}
   if(e.sounds){const p=answers(g)[i]?.p||[],f=judgeSounds(p,e.sounds);return mark(g,i,{p,f,s:f?'no':'ok'})}
   if(!e.open)return mark(g,i,{v,s:e.check(v)?'ok':'no'});
-  const wait=answers(g)[i]={v};
+  const wait=answers(g)[i]={...answers(g)[i],v,s:''};
   form.querySelectorAll('textarea,button:not([type])').forEach(x=>x.disabled=true);
   form.querySelector('.fb').textContent='Checking…';
   const a=await judge(e,v);
@@ -2741,7 +2815,7 @@ main.addEventListener('submit',e=>{
 main.addEventListener('input',e=>{
   const f=e.target.closest('form');
   if(f){const a=answers(f.dataset.g);a[f.dataset.i]={...a[f.dataset.i],v:e.target.value,k:undefined};const row=f.querySelector('.stress');if(row)row.innerHTML=stressRow(a[f.dataset.i])}
-  if(e.target.dataset.gap)answers(gapText().key)[e.target.dataset.gap]={v:e.target.value};
+  if(e.target.dataset.gap){const a=answers(gapText().key),n=e.target.dataset.gap;a[n]={w:a[n]?.w,v:e.target.value}};
   save();
 });
 main.addEventListener('click',e=>{
@@ -2750,6 +2824,16 @@ main.addEventListener('click',e=>{
   if(d.say){const [k,n]=d.say.split('-');say(n?[CLIPS[k][n]]:CLIPS[k],d.slow)}
   if(d.word)say([{file:d.word}],0,d.dir);
   if(d.stop)stop();
+  if(d.print){
+    const x=sheet(),note=$('#print-note');
+    // Claude does not let its pages print, so there the results open on the page.
+    note.textContent=!x?'Answer at least one question first.':window.claude?'Your results are below. To print them, use the public page.':'';
+    if(!x)return;
+    $('#sheet').innerHTML=x.html;document.title=x.title.replace(/[?:]/g,'')+' - my results';
+    document.documentElement.classList.add(window.claude?'results':'printing');
+    if(!window.claude)window.print();
+    return;
+  }
   if(d.accent){
     store.accent=d.accent;save();stop();
     document.querySelectorAll('[data-accent]').forEach(x=>{const on=x.dataset.accent===d.accent;x.className=on?'':'alt';x.setAttribute('aria-pressed',on)});
@@ -2777,10 +2861,13 @@ main.addEventListener('click',e=>{
   if(d.fcheck||d.fshow)text.parts.filter((_,i)=>i%2).forEach((m,i)=>{
     const a=answers(text.key),x=a[i];
     if(x?.s==='ok'||x?.s==='shown')return;
-    if(d.fshow)a[i]={s:'shown'};else if(x?.v)x.s=x.v===text.name(m)?'ok':'no';
+    if(d.fshow)a[i]={w:x?.w,s:'shown'};else if(x?.v&&(x.s=x.v===text.name(m)?'ok':'no')==='no')x.w=[...new Set([...x.w||[],x.v])];
   });
   if(d.fable||d.freset||d.fcheck||d.fshow){save();$('#fable').innerHTML=fable();showCounts()}
 });
+// The next touch or key ends the printed view, so that Ctrl+P prints the page again. (On phones, “afterprint” can come too early.)
+const endPrint=()=>{document.title='English practice';document.documentElement.classList.remove('printing','results')};
+for(const k of ['pointerdown','keydown'])document.addEventListener(k,e=>{if(!e.target.closest?.('#sheet'))document.documentElement.classList.contains('printing')&&endPrint()},true);
 const closeMenu=()=>$('nav details[open]')?.removeAttribute('open');
 document.addEventListener('click',e=>{if(!e.target.closest('nav details')||e.target.closest('nav a'))closeMenu()});
 // An open menu stays inside the window and starts at the current page.
@@ -2791,7 +2878,7 @@ $('#nav').addEventListener('toggle',e=>{
   if(now)box.scrollTop=now.offsetTop-90;
 },true);
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){const m=$('nav details[open] summary');closeMenu();m?.focus()}});
-addEventListener('hashchange',()=>{stop();render();scrollTo(0,0)});
+addEventListener('hashchange',()=>{stop();endPrint();render();scrollTo(0,0)});
 render();
 }
 </script>

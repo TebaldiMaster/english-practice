@@ -114,11 +114,15 @@ for(const e of SETS['past-2-2'].items)assert.equal(past[e.ask.match(/\((.+)\)/)[
 // Draws the real pages with a minimal document. Every page must open from the menu, and every link and recording must exist.
 const script=html.match(/<script>\n([\s\S]*?)<\/script>/)[1];
 const site=saved=>{
-  const el={'#main':{},'#nav':{}},location={hash:''},on={};
-  for(const e of Object.values(el))e.addEventListener=()=>{};
-  const document={querySelector:s=>el[s]||null,querySelectorAll:()=>[],addEventListener(){}};
-  new Function('document','location','localStorage','window','addEventListener','scrollTo',script)(document,location,{getItem:()=>JSON.stringify(saved),setItem(){}},{},(k,f)=>on[k]=f,()=>{});
-  return k=>{location.hash='#'+k;on.hashchange();return {nav:el['#nav'].innerHTML,main:el['#main'].innerHTML}};
+  const el={'#main':{},'#nav':{},'#sheet':{},'#print-note':{}},location={hash:''},on={};
+  for(const e of Object.values(el))e.addEventListener=(k,f)=>e['on'+k]=f;
+  const document={documentElement:{classList:{add(){},remove(){},contains(){}}},querySelector:s=>el[s]||null,querySelectorAll:()=>[],addEventListener(){}};
+  new Function('document','location','localStorage','window','addEventListener','scrollTo',script)(document,location,{getItem:()=>JSON.stringify(saved),setItem(){}},{print(){}},(k,f)=>on[k]=f,()=>{});
+  return k=>{
+    location.hash='#'+k;on.hashchange();
+    const b={dataset:{print:'1'},closest:()=>b};
+    return {nav:el['#nav'].innerHTML,main:el['#main'].innerHTML,print:()=>{el['#sheet'].innerHTML='';el['#main'].onclick({target:b});return el['#sheet'].innerHTML}};
+  };
 };
 const text=h=>h.replace(/<(?!\/?(?:strong|b|mark|span|a|small)\b)[^>]*>/g,'\n').replace(/<[^>]*>/g,' ').replace(/&#(\d+);/g,(_,n)=>String.fromCharCode(n)).split('\n').map(l=>l.replace(/\s+/g,' ').trim()).filter(Boolean);
 const list=(s,re)=>[...s.matchAll(re)].map(m=>m[1]);
@@ -144,7 +148,25 @@ for(const n of [0,1,2]){
   }
   shown['fable-'+n]=all();
   const full=site(shown);
+  // The printed results: every exercise page has the button, and every question has an explanation.
+  for(const k of pages){
+    const {main,print}=full(k),cards=list(main,/<form class="card[^>]* data-g="([^"]*)"/g).length||list(main,/(<mark title)/g).length;
+    assert.equal(/data-print/.test(main),cards>0,k);
+    if(!cards)continue;
+    assert.equal(empty(k).print(),'',`${k}: printed without answers`);
+    const items=list(print(),/<li value(.*?)<\/li>/gs);
+    assert.equal(items.length,cards,k);
+    for(const x of items)assert(/Why: .{8}|Example answer: /.test(x)&&!/undefined|NaN|\[object/.test(x),k+x);
+  }
   for(const k of pages)if(!n||/-(quiz|text|drill)$|^punctuation-3$/.test(k))now.set(n?`${k} (set ${n+1})`:k,text(full(k).main));
+}
+// Mistakes come first with every wrong answer, also after a correction. A question without an answer stays secret.
+{
+  const x=text(site({'numbers-1':{3:{s:'ok',v:'thirteen',w:['threeteen']},4:{s:'ok',v:'fifteen'},6:{s:'no',v:'thirty eigth',w:['thirty eigth']}}})('numbers-1').print()).join('\n');
+  for(const w of ['1 at the first try','Mistakes to review (2)','threeteen','(correct after a mistake)','thirty eigth','Answer: thirty-eight','Not answered yet: 1, 2, 3, 6, 8, 9, 10.'])assert(x.includes(w),w+'\n'+x);
+  assert(!/twenty|ninety-nine/.test(x)&&x.indexOf('threeteen')<x.indexOf('fifteen'),x);
+  const y=text(site({sentences:{0:{s:'no',v:'comma',w:['comma']}}})('punctuation-2').print()).join('\n');
+  assert(/Comma: separates.*[\s\S]*Why: Question mark: ends a question\./.test(y),y);
 }
 now.set('menu',text(blank('home').nav));
 now.set('recordings',['us','gb'].flatMap(d=>readdirSync(new URL(`audio/${d}/`,import.meta.url)).sort().map(f=>`${d}/${f} ${createHash('sha256').update(readFileSync(new URL(`audio/${d}/${f}`,import.meta.url))).digest('hex').slice(0,12)}`)));
