@@ -23,13 +23,14 @@ for word, sounds in {
     "bereavement": ("bᵻɹˈiːvmənt", "bɪɹˈiːvmənt"), "circumvent": ("sˌɜːkəmvˈɛnt", "sˌɜːkəmvˈɛnt"),
     "collegial": ("kəlˈiːdʒiəl", "kəlˈiːdʒiəl"), "compote": ("kˈɑːmpˌoʊt", "kˈɒmpəʊt"),
     "dislocate": ("dˈɪsloʊkˌeɪt", "dˈɪsləkˌeɪt"), "frantic": ("fɹˈæntɪk", "fɹˈæntɪk"),
-    "monster": ("mˈɑːnstɚ", "mˈɒnstɐ"), "obese": ("oʊbˈiːs", "əʊbˈiːs"), "payee": ("pˈeɪjˈiː", "pˈeɪjˈiː"),
+    "monster": ("mˈɑːnstɚ", "mˈɒnstɐ"), "obese": ("oʊbˈiːs", "əʊbˈiːs"), "payee": ("pˈeɪjˈiː", "pˌeɪjˈiːː"),
     "plastic": ("plˈæstɪk", "plˈæstɪk"), "readmitted": ("ɹˌiːədmˈɪɾᵻd", "ɹˌiːədmˈɪtɪd"),
     "recitation": ("ɹˌɛsɪtˈeɪʃən", "ɹˌɛsɪtˈeɪʃən"), "sulfur": ("sˈʌlfɚ", "sˈʌlfɐ"), "vehicle": ("vˈiːɪkəl", "vˈiːɪkəl"),
     # These were not clear enough. None keeps the voice's own reading.
+    # The British murmur and payee were cut out of longer phrases ("a murmur", "the payer and the payee"), where they are clearer.
     "buddies": ("bˈʌdˌiz", None), "burglar": (None, "bˈɜːɡlˌɐ"), "cattleman": ("kˈætəlmˌæn", None),
-    "deathlike": ("dˈɛθ lˌaɪk", None), "diskette": ("dˌɪskˈɛt", "dˌɪskˈɛt"), "gladden": (None, "ɡlˈædn̩"),
-    "gravy": ("ɡɹˈeɪvˌi", None), "midwives": ("mˈɪdwˌaɪvz", None), "murmur": (None, "mˈɜːmˌɐ"),
+    "deathlike": ("dˈɛθ lˌaɪk", None), "discussed": ("dˌɪs kˈʌst", None), "diskette": ("dˌɪskˈɛt", "dˌɪskˈɛt"), "gladden": (None, "ɡlˈædn̩"),
+    "gravy": ("ɡɹˈeɪvˌi", None), "midwives": ("mˈɪdwˌaɪvz", None), "murmur": (None, "mˈɜːmʌ"),
     "tepee": ("tˈiːpˌiː", None), "weighty": ("wˈeɪtˌi", None),
 }.items():
     if sounds["en_GB" in sys.argv[1]]:

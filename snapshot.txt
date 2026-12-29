@@ -14111,7 +14111,7 @@ us/dinner.wav cee2714ba617
 us/diploma.wav 8aa901a1de7d
 us/disable.wav 0ea335d9f0ad
 us/discovery.wav 6fb6ebdcffb1
-us/discussed.wav 24c13a9dff0f
+us/discussed.wav eef25544a41c
 us/diskette.wav f081f8c9d8a9
 us/dislocate.wav 85224da6b4b3
 us/dispute.wav 015026594c19
@@ -14734,7 +14734,7 @@ gb/morning.wav d31fdfeb1756
 gb/mountain.wav 8a9f2aa72114
 gb/mouse.wav e217000817c3
 gb/mudslide.wav ee2073d9bb5b
-gb/murmur.wav e2914444ffed
+gb/murmur.wav 09dd76514d99
 gb/muscle.wav 290ab9fa782b
 gb/mutation.wav 311c3a6702a7
 gb/name.wav 8fd5137e0b24
@@ -14784,7 +14784,7 @@ gb/past-3-7.wav a1dfe0c6b823
 gb/past-3-8.wav bbe35aa78a66
 gb/past-3-9.wav 6c97476ce26e
 gb/pastry.wav 27fb7b636d7c
-gb/payee.wav bdfd4a288fba
+gb/payee.wav 1e79a69d2d1f
 gb/pedestrians.wav 0efd5cca9489
 gb/pencil.wav d84cee60c3fd
 gb/permitted.wav 91bd25bc2af0
