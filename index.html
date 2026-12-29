@@ -75,6 +75,7 @@ button:disabled,input:disabled,textarea:disabled{cursor:default;opacity:.75}
 #info{width:min(440px,calc(100% - 32px));max-height:calc(100dvh - 32px);overflow:auto;padding:0;border:2px solid var(--line);border-radius:18px;background:var(--card);color:var(--ink)}
 #info::backdrop{background:#000a}
 #info form{padding:24px}#info h2{margin:0 0 4px;font-size:32px}#info h3{margin:16px 0 4px;font-size:16px}
+#info .listen{margin:4px 0 8px}#info #audio:empty{display:none}
 #info ul{margin:0;padding-left:1.2em}#info b{color:var(--ok)}#info form>button{margin-top:20px;width:100%}
 .picture{font-size:104px;line-height:1.2;text-align:center}
 .sounds{display:grid;gap:8px;flex:1 1 100%}.sounds .row{align-items:center;margin:0}.sounds span{min-width:72px}
@@ -612,7 +613,7 @@ profess | 🙏 | to say openly that you feel or believe something | profess*, de
 }));
 const wordInfo=word=>{
   const {picture,meaning,similar,careful}=WORD_INFO[word],friends=similar.filter(x=>x.endsWith('*')).map(x=>x.slice(0,-1)),others=similar.filter(x=>!x.endsWith('*'));
-  return `${picture?`<div class="picture" aria-hidden="true">${picture}</div>`:''}<h2 id="info-word">${word}</h2><p>${meaning[0].toUpperCase()+meaning.slice(1)}.</p>`
+  return `${picture?`<div class="picture" aria-hidden="true">${picture}</div>`:''}<h2 id="info-word">${word}</h2><div class="row listen" role="group" aria-label="Listen to ${word}"><span>Listen:</span>${[['us','US','American'],['gb','UK','British']].map(([dir,name,accent])=>`<button type="button" class="alt" data-word="${word}" data-dir="${dir}" aria-label="Listen to ${word}, ${accent}">${name}</button>`).join('')}</div><p id="audio" role="alert" class="score"></p><p>${meaning[0].toUpperCase()+meaning.slice(1)}.</p>`
     +(friends.length?`<h3>Friend words: similar in Portuguese</h3><ul>${friends.map(x=>`<li><b>${x}</b>${x===word?' (this word)':''}</li>`).join('')}</ul>`:'')
     +(others.length?`<h3>${friends.length?'Other similar':'Similar'} words</h3><p>${others.join(', ')}</p>`:'')
     +(careful?`<h3>Be careful</h3><p>${careful}</p>`:'');
@@ -2889,6 +2890,7 @@ const judgeSounds=(picked,sounds)=>{
 // For a syllable (la in la-zy /leɪ/), it is the whole word: lazy.
 const heard=e=>e.ask[0]==='/'?e.answer.split(' / ')[0]:e.ask.replace(/^.* in /,'').split(' /')[0].replaceAll('-','');
 CLIPS.ipa=Object.values(SETS).filter(p=>p.listen).flatMap(p=>p.items.map(e=>({text:heard(e),file:heard(e)})));
+CLIPS.info=Object.keys(WORD_INFO).map(w=>({text:w,file:w}));
 CLIPS.pairs=SETS['phonetics-1'].items.map(({ask})=>({text:ask,file:ask}));
 // The simple past clips: the sentence with its gap filled, or the whole answer.
 for(const n of [1,2,3])CLIPS['past'+n]=SETS['listenpast-'+n].items.map(({ask,answer},i)=>({text:ask.includes('_')?ask.replace('_',answer):answer,file:`past-${n}-${i+1}`}));
@@ -3131,7 +3133,7 @@ const render=()=>{
     :p.mixed
     ?`<p>Write the name of the mark, or choose the name of the missing mark. Common marks appear more often.</p>${list(id,'Start again')}`
     :p.sheet
-    ?`<p>${p.sheet.rule}</p><p>Write / between the syllables. A dot or a space also works. Then choose the stressed syllable and press Check. Press i to see what a word means.</p>${list(id,'Start again')}`
+    ?`<p>${p.sheet.rule}</p><p>Write / between the syllables. A dot or a space also works. Then choose the stressed syllable and press Check. Press i to see what a word means and to listen to it.</p>${list(id,'Start again')}`
     :id==='listening'
     ?`<p>Three exercises. Press Play, listen, and write what you hear.</p><p id="audio" role="alert" class="score"></p>
       <h2>Nouns</h2>${accents()}${list('nouns','Start again')}
@@ -3142,7 +3144,7 @@ const render=()=>{
     +(Object.keys(groups).length||hasText()?'<div class="bar"><button type="button" class="alt" data-print="1">Print my results or save a PDF</button><span id="print-note" class="score" role="status"></span></div>':'')
     +(next?`<a class="next" href="#${next}">Next: ${PARTS[PAGES[next].part]&&PAGES[next].part!=='rules'?PARTS[PAGES[next].part]:PAGES[next].nav}</a>`:'')
     +(p.sheet?'<footer>Word lists from “Syllable Worksheets”, Teaching Reading Strategies, Pennington Publishing. Answers checked again and corrected with the American Heritage Dictionary, Webster’s Dictionary (1913), Wiktionary and the CMU Pronouncing Dictionary.</footer>':'')
-    +(id==='punctuation-3'||id==='listening'||p.audio||p.listen?'<footer>'+(p.audio||p.listen?'':'Fables: Aesop, translated by V. S. Vernon Jones (1912), from Project Gutenberg. ')+(id==='punctuation-3'?'':'Voices made with Piper. British voice, and base model of the American voice: Cori Samuel, Hi-Fi TTS dataset (NVIDIA), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Synthetic speech, adapted from the original recordings. American voice: Kathleen, CC0.')+'</footer>':'');
+    +(id==='punctuation-3'||id==='listening'||p.audio||p.listen||p.sheet?'<footer>'+(p.audio||p.listen||p.sheet?'':'Fables: Aesop, translated by V. S. Vernon Jones (1912), from Project Gutenberg. ')+(id==='punctuation-3'?'':'Voices made with Piper. British voice, and base model of the American voice: Cori Samuel, Hi-Fi TTS dataset (NVIDIA), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Synthetic speech, adapted from the original recordings. American voice: Kathleen, CC0.')+'</footer>':'');
   showCounts();
 };
 const mark=(g,i,a)=>{
@@ -3260,7 +3262,11 @@ main.addEventListener('click',e=>{
 const endPrint=()=>{document.title='English practice';document.documentElement.classList.remove('printing','results')};
 for(const k of ['pointerdown','keydown'])document.addEventListener(k,e=>{if(!e.target.closest?.('#sheet'))document.documentElement.classList.contains('printing')&&endPrint()},true);
 // A click outside the pop-up closes it. Esc and the Close button work without code.
-$('#info').addEventListener('click',e=>{if(e.target===$('#info'))$('#info').close()});
+$('#info').addEventListener('click',e=>{
+  const d=e.target.dataset;
+  if(e.target===$('#info'))$('#info').close();
+  if(d.word)say([{file:d.word}],0,d.dir);
+});
 const closeMenu=()=>$('nav details[open]')?.removeAttribute('open');
 document.addEventListener('click',e=>{if(!e.target.closest('nav details')||e.target.closest('nav a'))closeMenu()});
 // An open menu stays inside the window and starts at the current page.

@@ -2,6 +2,8 @@
 
 Run: python3 make-audio.py <voice .onnx, with its .json beside it> <output folder> [slowness of words]
 Voices come from huggingface.co/rhasspy/piper-voices. audio/us is en_US-kathleen-medium, audio/gb is en_GB-cori-medium.
+Clips that are already in the folder stay as they are. To record one again, delete it first.
+Each recording is a little different. For unclear words, several were made and the clearest one was kept.
 """
 import json, re, subprocess, sys, wave
 from pathlib import Path
@@ -16,6 +18,22 @@ for t in ["We weren’t in the same class.", "My shoes weren’t under the bed."
     STRESSED[t] = t.replace("weren’t", "[[wˈɜːnt]]")
 if "en_US" in sys.argv[1]:
     STRESSED["teacher"] = "[[tˈiːtʃɚɹ.]]"  # a clearer American final r
+# Words that the voices read with the wrong stress or the wrong sound: (American, British).
+for word, sounds in {
+    "bereavement": ("bᵻɹˈiːvmənt", "bɪɹˈiːvmənt"), "circumvent": ("sˌɜːkəmvˈɛnt", "sˌɜːkəmvˈɛnt"),
+    "collegial": ("kəlˈiːdʒiəl", "kəlˈiːdʒiəl"), "compote": ("kˈɑːmpˌoʊt", "kˈɒmpəʊt"),
+    "dislocate": ("dˈɪsloʊkˌeɪt", "dˈɪsləkˌeɪt"), "frantic": ("fɹˈæntɪk", "fɹˈæntɪk"),
+    "monster": ("mˈɑːnstɚ", "mˈɒnstɐ"), "obese": ("oʊbˈiːs", "əʊbˈiːs"), "payee": ("pˈeɪjˈiː", "pˈeɪjˈiː"),
+    "plastic": ("plˈæstɪk", "plˈæstɪk"), "readmitted": ("ɹˌiːədmˈɪɾᵻd", "ɹˌiːədmˈɪtɪd"),
+    "recitation": ("ɹˌɛsɪtˈeɪʃən", "ɹˌɛsɪtˈeɪʃən"), "sulfur": ("sˈʌlfɚ", "sˈʌlfɐ"), "vehicle": ("vˈiːɪkəl", "vˈiːɪkəl"),
+    # These were not clear enough. None keeps the voice's own reading.
+    "buddies": ("bˈʌdˌiz", None), "burglar": (None, "bˈɜːɡlˌɐ"), "cattleman": ("kˈætəlmˌæn", None),
+    "deathlike": ("dˈɛθ lˌaɪk", None), "diskette": ("dˌɪskˈɛt", "dˌɪskˈɛt"), "gladden": (None, "ɡlˈædn̩"),
+    "gravy": ("ɡɹˈeɪvˌi", None), "midwives": ("mˈɪdwˌaɪvz", None), "murmur": (None, "mˈɜːmˌɐ"),
+    "tepee": ("tˈiːpˌiː", None), "weighty": ("wˈeɪtˌi", None),
+}.items():
+    if sounds["en_GB" in sys.argv[1]]:
+        STRESSED[word] = f"[[{sounds['en_GB' in sys.argv[1]]}.]]"
 js = """const s=require('fs').readFileSync('index.html','utf8').match(/\\/\\/ --- logic[^\\n]*\\n([\\s\\S]*?)\\/\\/ --- end logic/)[1];
 console.log(JSON.stringify(Object.values(new Function(s+'return CLIPS')()).flat()))"""
 clips = json.loads(subprocess.check_output(["node", "-e", js]))
@@ -23,6 +41,8 @@ voice, out = PiperVoice.load(sys.argv[1]), Path(sys.argv[2])
 slow = float(sys.argv[3]) if len(sys.argv) > 3 else 1.5
 out.mkdir(parents=True, exist_ok=True)
 for c in clips:
+    if (out / f"{c['file']}.wav").exists():
+        continue
     text = STRESSED.get(c["text"]) or re.sub("[“”]", "", c["text"])
     if not re.search(r"[.!?](\]\])?$", text):
         text += "."  # a lone word sounds cut off without a full stop
