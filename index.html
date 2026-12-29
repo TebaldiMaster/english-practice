@@ -3187,14 +3187,22 @@ const accent=()=>store.accent==='gb'?'gb':'us';
 const accents=()=>`<div class="bar" role="group" aria-label="Accent"><span>Accent:</span>${Object.entries(ACCENTS).map(([k,name])=>`<button type="button" class="${k===accent()?'':'alt'}" aria-pressed="${k===accent()}" data-accent="${k}">${name}</button>`).join('')}</div>`;
 let clip;
 const stop=()=>{clip?.pause();clip=null};
+// Inside Claude, the words of a syllabification page come in one file (make-packs.mjs), because an artifact can hold only 512 files.
+const packs={};
+const play=(a,file,dir)=>{
+  if(!window.claude||!PAGES[id].sheet){a.src=`audio/${dir}/${file}.wav`;return a.play()}
+  const url=`audio/${dir}-${id}.json`;
+  packs[url]??=fetch(url).then(r=>r.json()).catch(e=>{delete packs[url];throw e});
+  return packs[url].then(p=>{if(clip===a){a.src='data:audio/wav;base64,'+p[file];return a.play()}});
+};
 const say=(list,slow,dir=accent())=>{
   stop();
   const out=$('#audio');out.textContent='';
   const next=i=>{
     if(i===list.length)return;
-    const a=clip=new Audio(`audio/${dir}/${list[i].file}.wav`);
-    a.playbackRate=slow?.7:1;a.onended=()=>next(i+1);
-    a.play().catch(()=>{if(clip===a)out.textContent='The audio did not play. Check your sound and try again.'});
+    const a=clip=new Audio();
+    a.defaultPlaybackRate=slow?.7:1;a.onended=()=>next(i+1);
+    play(a,list[i].file,dir).catch(()=>{if(clip===a)out.textContent='The audio did not play. Check your sound and try again.'});
   };
   next(0);
 };
