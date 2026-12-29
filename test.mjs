@@ -114,7 +114,7 @@ for(const e of SETS['past-2-2'].items)assert.equal(past[e.ask.match(/\((.+)\)/)[
 // Every word of the syllabification lists has a complete information pop-up, and nothing else is in the list.
 const listed=new Set(SHEETS.flatMap(s=>s.words.map(a=>a[0].p.join(''))));
 assert.deepEqual(Object.keys(WORD_INFO).sort(),[...listed].sort());
-for(const [w,x] of Object.entries(WORD_INFO))assert(x.meaning&&x.picture.length<12&&x.similar.every(y=>y.length<3&&y.every(z=>z&&z.trim()===z))&&!/undefined|\||\S=|=\S/.test(wordInfo(w).replace(/<[^>]*>/g,'')),w);
+for(const [w,x] of Object.entries(WORD_INFO))assert(x.meaning&&x.picture.length<12&&x.similar.every(y=>/^[^*=]+\*?$/.test(y))&&!/undefined|[|=*→]/.test(wordInfo(w).replace(/<[^>]*>/g,'')),w);
 
 // Draws the real pages with a minimal document. Every page must open from the menu, and every link and recording must exist.
 const script=html.match(/<script>\n([\s\S]*?)<\/script>/)[1];
