@@ -1047,62 +1047,89 @@ Phonology: Syllabification, page 1 of 14
 Syllabification: closed syllables
 Read the rules first
 A closed syllable ends in a consonant, and its vowel is usually short: mas-cot, bas-ket.
-Write / between the syllables. A dot or a space also works. Then choose the stressed syllable and press Check.
+Write / between the syllables. A dot or a space also works. Then choose the stressed syllable and press Check. Press i to see what a word means.
 0 of 27 correct
 Start again
 1. napkin
+i
 Answer: nap/kin (stress: nap)
 2. pencil
+i
 Answer: pen/cil (stress: pen)
 3. fidget
+i
 Answer: fid/get (stress: fid). Also correct: fidg/et (stress: fidg)
 4. picnic
+i
 Answer: pic/nic (stress: pic)
 5. contest
+i
 Answer: con/test (stress: con). Also correct: con/test (stress: test)
 6. bandit
+i
 Answer: ban/dit (stress: ban)
 7. atlas
+i
 Answer: at/las (stress: at)
 8. invented
+i
 Answer: in/vent/ed (stress: vent). Also correct: in/ven/ted (stress: ven)
 9. insult
+i
 Answer: in/sult (stress: in). Also correct: in/sult (stress: sult)
 10. plastic
+i
 Answer: plas/tic (stress: plas)
 11. sandwich
+i
 Answer: sand/wich (stress: sand)
 12. hundred
+i
 Answer: hun/dred (stress: hun)
 13. monster
+i
 Answer: mon/ster (stress: mon)
 14. trumpet
+i
 Answer: trum/pet (stress: trum). Also correct: trump/et (stress: trump)
 15. insect
+i
 Answer: in/sect (stress: in)
 16. fantastic
+i
 Answer: fan/tas/tic (stress: tas)
 17. splendid
+i
 Answer: splen/did (stress: splen)
 18. cactus
+i
 Answer: cac/tus (stress: cac)
 19. magnet
+i
 Answer: mag/net (stress: mag)
 20. canyon
+i
 Answer: can/yon (stress: can)
 21. actress
+i
 Answer: ac/tress (stress: ac)
 22. quintet
+i
 Answer: quin/tet (stress: tet)
 23. kidnap
+i
 Answer: kid/nap (stress: kid)
 24. locker
+i
 Answer: lock/er (stress: lock)
 25. pumpkin
+i
 Answer: pump/kin (stress: pump)
 26. subtract
+i
 Answer: sub/tract (stress: tract)
 27. frantic
+i
 Answer: fran/tic (stress: fran)
 Print my results or save a PDF
 Next: 2. Open syllables
@@ -1113,62 +1140,89 @@ Phonology: Syllabification, page 2 of 14
 Syllabification: open syllables
 Read the rules first
 An open syllable ends in a vowel, and that vowel is usually long: be-low.
-Write / between the syllables. A dot or a space also works. Then choose the stressed syllable and press Check.
+Write / between the syllables. A dot or a space also works. Then choose the stressed syllable and press Check. Press i to see what a word means.
 0 of 27 correct
 Start again
 1. lazy
+i
 Answer: la/zy (stress: la)
 2. photo
+i
 Answer: pho/to (stress: pho)
 3. freebie
+i
 Answer: free/bie (stress: free)
 4. ego
+i
 Answer: e/go (stress: e)
 5. ivy
+i
 Answer: i/vy (stress: i)
 6. hobo
+i
 Answer: ho/bo (stress: ho)
 7. tepee
+i
 Answer: te/pee (stress: te)
 8. decay
+i
 Answer: de/cay (stress: cay)
 9. spicy
+i
 Answer: spi/cy (stress: spi). Also correct: spic/y (stress: spic)
 10. slowly
+i
 Answer: slow/ly (stress: slow)
 11. payee
+i
 Answer: pay/ee (stress: ee)
 12. gravy
+i
 Answer: gra/vy (stress: gra)
 13. zero
+i
 Answer: ze/ro (stress: ze)
 14. pastry
+i
 Answer: pa/stry (stress: pa). Also correct: pas/try (stress: pas)
 15. solo
+i
 Answer: so/lo (stress: so)
 16. cocoa
+i
 Answer: co/coa (stress: co)
 17. slimy
+i
 Answer: sli/my (stress: sli). Also correct: slim/y (stress: slim)
 18. cutie
+i
 Answer: cu/tie (stress: cu). Also correct: cut/ie (stress: cut)
 19. reply
+i
 Answer: re/ply (stress: ply)
 20. halo
+i
 Answer: ha/lo (stress: ha)
 21. repay
+i
 Answer: re/pay (stress: pay)
 22. shady
+i
 Answer: sha/dy (stress: sha). Also correct: shad/y (stress: shad)
 23. deny
+i
 Answer: de/ny (stress: ny)
 24. veto
+i
 Answer: ve/to (stress: ve)
 25. tasty
+i
 Answer: ta/sty (stress: ta). Also correct: tast/y (stress: tast)
 26. below
+i
 Answer: be/low (stress: low)
 27. trophy
+i
 Answer: tro/phy (stress: tro)
 Print my results or save a PDF
 Next: 3. Silent final e
@@ -1179,64 +1233,92 @@ Phonology: Syllabification, page 3 of 14
 Syllabification: silent final e
 Read the rules first
 A silent e after one consonant usually makes the vowel before it long: late-ly. The silent e is not a syllable.
-Write / between the syllables. A dot or a space also works. Then choose the stressed syllable and press Check.
+Write / between the syllables. A dot or a space also works. Then choose the stressed syllable and press Check. Press i to see what a word means.
 0 of 28 correct
 Start again
 1. basement
+i
 Answer: base/ment (stress: base)
 2. obese
+i
 Answer: o/bese (stress: bese)
 3. statement
+i
 Answer: state/ment (stress: state)
 4. obscene
+i
 Answer: ob/scene (stress: scene)
 5. hateful
+i
 Answer: hate/ful (stress: hate)
 6. athlete
+i
 Answer: ath/lete (stress: ath)
 7. lively
+i
 Answer: live/ly (stress: live)
 8. decode
+i
 Answer: de/code (stress: code)
 9. enshrine
+i
 Answer: en/shrine (stress: shrine)
 10. lonely
+i
 Answer: lone/ly (stress: lone)
 11. gluing
+i
 Answer: glu/ing (stress: glu)
 12. misquote
+i
 Answer: mis/quote (stress: quote)
 13. release
+i
 Answer: re/lease (stress: lease)
 14. astute
+i
 Answer: as/tute (stress: tute)
 15. salesman
+i
 Answer: sales/man (stress: sales)
 16. misused
+i
 Answer: mis/used (stress: used)
 17. mudslide
+i
 Answer: mud/slide (stress: mud)
 18. forsake
+i
 Answer: for/sake (stress: sake)
 19. received
+i
 Answer: re/ceived (stress: ceived)
 20. supremely
+i
 Answer: su/preme/ly (stress: preme)
 21. online
+i
 Answer: on/line (stress: line). Also correct: on/line (stress: on)
 22. bridegroom
+i
 Answer: bride/groom (stress: bride)
 23. midwife
+i
 Answer: mid/wife (stress: mid)
 24. dispute
+i
 Answer: dis/pute (stress: pute)
 25. compote
+i
 Answer: com/pote (stress: com)
 26. excitement
+i
 Answer: ex/cite/ment (stress: cite)
 27. dislocate
+i
 Answer: dis/lo/cate (stress: dis). Also correct: dis/lo/cate (stress: lo)
 28. compete
+i
 Answer: com/pete (stress: pete)
 Print my results or save a PDF
 Next: 4. Vowel teams
@@ -1247,62 +1329,89 @@ Phonology: Syllabification, page 4 of 14
 Syllabification: vowel teams
 Read the rules first
 Vowels that work together as one sound usually stay in the same syllable: beau-ty.
-Write / between the syllables. A dot or a space also works. Then choose the stressed syllable and press Check.
+Write / between the syllables. A dot or a space also works. Then choose the stressed syllable and press Check. Press i to see what a word means.
 0 of 27 correct
 Start again
 1. ownership
+i
 Answer: own/er/ship (stress: own). Also correct: ow/ner/ship (stress: ow)
 2. throughout
+i
 Answer: through/out (stress: out)
 3. awful
+i
 Answer: aw/ful (stress: aw)
 4. eyebrows
+i
 Answer: eye/brows (stress: eye)
 5. ointment
+i
 Answer: oint/ment (stress: oint)
 6. cautiousness
+i
 Answer: cau/tious/ness (stress: cau)
 7. howling
+i
 Answer: howl/ing (stress: howl). Also correct: how/ling (stress: how)
 8. weighty
+i
 Answer: weight/y (stress: weight). Also correct: weigh/ty (stress: weigh)
 9. afterthought
+i
 Answer: af/ter/thought (stress: af)
 10. roughly
+i
 Answer: rough/ly (stress: rough)
 11. receipt
+i
 Answer: re/ceipt (stress: ceipt)
 12. boastful
+i
 Answer: boast/ful (stress: boast)
 13. rooster
+i
 Answer: roost/er (stress: roost). Also correct: roo/ster (stress: roo)
 14. cheapskate
+i
 Answer: cheap/skate (stress: cheap)
 15. undergoes
+i
 Answer: un/der/goes (stress: goes)
 16. wooden
+i
 Answer: wood/en (stress: wood). Also correct: woo/den (stress: woo)
 17. between
+i
 Answer: be/tween (stress: tween)
 18. rainfall
+i
 Answer: rain/fall (stress: rain)
 19. greatest
+i
 Answer: great/est (stress: great). Also correct: grea/test (stress: grea)
 20. mischief
+i
 Answer: mis/chief (stress: mis)
 21. spraying
+i
 Answer: spray/ing (stress: spray)
 22. deathlike
+i
 Answer: death/like (stress: death)
 23. friendship
+i
 Answer: friend/ship (stress: friend)
 24. sleighing
+i
 Answer: sleigh/ing (stress: sleigh)
 25. fruitful
+i
 Answer: fruit/ful (stress: fruit)
 26. fewest
+i
 Answer: few/est (stress: few)
 27. keystroke
+i
 Answer: key/stroke (stress: key)
 Print my results or save a PDF
 Next: 5. Vowels with r
@@ -1313,62 +1422,89 @@ Phonology: Syllabification, page 5 of 14
 Syllabification: vowels with r
 Read the rules first
 In ar, er, ir, or and ur, the r changes the sound of the vowel. The two letters usually stay together: gar-den.
-Write / between the syllables. A dot or a space also works. Then choose the stressed syllable and press Check.
+Write / between the syllables. A dot or a space also works. Then choose the stressed syllable and press Check. Press i to see what a word means.
 0 of 27 correct
 Start again
 1. argument
+i
 Answer: ar/gu/ment (stress: ar)
 2. artistic
+i
 Answer: ar/tis/tic (stress: tis)
 3. burglar
+i
 Answer: bur/glar (stress: bur)
 4. perspiration
+i
 Answer: per/spi/ra/tion (stress: ra)
 5. erratic
+i
 Answer: er/rat/ic (stress: rat)
 6. admirer
+i
 Answer: ad/mir/er (stress: mir)
 7. circumvent
+i
 Answer: cir/cum/vent (stress: vent)
 8. surname
+i
 Answer: sur/name (stress: sur)
 9. tornado
+i
 Answer: tor/na/do (stress: na)
 10. format
+i
 Answer: for/mat (stress: for)
 11. terrain
+i
 Answer: ter/rain (stress: rain)
 12. firmly
+i
 Answer: firm/ly (stress: firm)
 13. absurd
+i
 Answer: ab/surd (stress: surd)
 14. urgently
+i
 Answer: ur/gent/ly (stress: ur)
 15. sulfur
+i
 Answer: sul/fur (stress: sul)
 16. erroneous
+i
 Answer: er/ro/ne/ous (stress: ro)
 17. cigarette
+i
 Answer: cig/a/rette (stress: rette). Also correct: cig/a/rette (stress: cig)
 18. murmur
+i
 Answer: mur/mur (stress: mur)
 19. stirring
+i
 Answer: stir/ring (stress: stir)
 20. herder
+i
 Answer: herd/er (stress: herd). Also correct: her/der (stress: her)
 21. curtain
+i
 Answer: cur/tain (stress: cur)
 22. squirming
+i
 Answer: squirm/ing (stress: squirm). Also correct: squir/ming (stress: squir)
 23. virtual
+i
 Answer: vir/tu/al (stress: vir)
 24. charmer
+i
 Answer: charm/er (stress: charm). Also correct: char/mer (stress: char)
 25. enormous
+i
 Answer: e/nor/mous (stress: nor)
 26. immortal
+i
 Answer: im/mor/tal (stress: mor)
 27. uncertainty
+i
 Answer: un/cer/tain/ty (stress: cer)
 Print my results or save a PDF
 Next: 6. Double consonants
@@ -1379,64 +1515,92 @@ Phonology: Syllabification, page 6 of 14
 Syllabification: double consonants
 Read the rules first
 When two consonants stand between two vowels, the division is usually between them: din-ner. Keep ch, sh, th and wh together. The ending -ed is a syllable only after t or d: com-mit-ted, but con-fessed.
-Write / between the syllables. A dot or a space also works. Then choose the stressed syllable and press Check.
+Write / between the syllables. A dot or a space also works. Then choose the stressed syllable and press Check. Press i to see what a word means.
 0 of 28 correct
 Start again
 1. extended
+i
 Answer: ex/tend/ed (stress: tend). Also correct: ex/ten/ded (stress: ten)
 2. stopping
+i
 Answer: stop/ping (stress: stop)
 3. stutter
+i
 Answer: stut/ter (stress: stut)
 4. sincerely
+i
 Answer: sin/cere/ly (stress: cere)
 5. typhoid
+i
 Answer: ty/phoid (stress: ty)
 6. sluggishly
+i
 Answer: slug/gish/ly (stress: slug)
 7. important
+i
 Answer: im/por/tant (stress: por)
 8. permitted
+i
 Answer: per/mit/ted (stress: mit)
 9. forgotten
+i
 Answer: for/got/ten (stress: got)
 10. starvation
+i
 Answer: star/va/tion (stress: va)
 11. substantial
+i
 Answer: sub/stan/tial (stress: stan)
 12. readmitted
+i
 Answer: re/ad/mit/ted (stress: mit)
 13. bookworm
+i
 Answer: book/worm (stress: book)
 14. seamstress
+i
 Answer: seam/stress (stress: seam)
 15. kidnapped
+i
 Answer: kid/napped (stress: kid)
 16. starring
+i
 Answer: star/ring (stress: star)
 17. imprinted
+i
 Answer: im/print/ed (stress: print). Also correct: im/prin/ted (stress: prin)
 18. astonished
+i
 Answer: as/ton/ished (stress: ton)
 19. discussed
+i
 Answer: dis/cussed (stress: cussed)
 20. splitting
+i
 Answer: split/ting (stress: split)
 21. fitness
+i
 Answer: fit/ness (stress: fit)
 22. madness
+i
 Answer: mad/ness (stress: mad)
 23. gladden
+i
 Answer: glad/den (stress: glad)
 24. stirring
+i
 Answer: stir/ring (stress: stir)
 25. shipment
+i
 Answer: ship/ment (stress: ship)
 26. presentation
+i
 Answer: pres/en/ta/tion (stress: ta). Also correct: pre/sen/ta/tion (stress: ta)
 27. hiccupped
+i
 Answer: hic/cupped (stress: hic)
 28. purring
+i
 Answer: purr/ing (stress: purr). Also correct: pur/ring (stress: pur)
 Print my results or save a PDF
 Next: 7. Word endings
@@ -1447,62 +1611,89 @@ Phonology: Syllabification, page 7 of 14
 Syllabification: word endings
 Read the rules first
 Endings such as -s, -ed, -ing and -est change the grammar of a word. Some of them add a syllable: couch, couch-es.
-Write / between the syllables. A dot or a space also works. Then choose the stressed syllable and press Check.
+Write / between the syllables. A dot or a space also works. Then choose the stressed syllable and press Check. Press i to see what a word means.
 0 of 27 correct
 Start again
 1. radios
+i
 Answer: ra/di/os (stress: ra)
 2. diskette
+i
 Answer: dis/kette (stress: kette). Also correct: disk/ette (stress: ette)
 3. virtuous
+i
 Answer: vir/tu/ous (stress: vir)
 4. rodeos
+i
 Answer: ro/de/os (stress: ro). Also correct: ro/de/os (stress: de)
 5. possessed
+i
 Answer: pos/sessed (stress: sessed)
 6. misbehavior
+i
 Answer: mis/be/hav/ior (stress: hav). Also correct: mis/be/ha/vior (stress: ha)
 7. superheroes
+i
 Answer: su/per/he/roes (stress: su)
 8. undertaking
+i
 Answer: un/der/tak/ing (stress: un). Also correct: un/der/tak/ing (stress: tak). Also correct: un/der/ta/king (stress: un). Also correct: un/der/ta/king (stress: ta)
 9. bereavement
+i
 Answer: be/reave/ment (stress: reave)
 10. midwives
+i
 Answer: mid/wives (stress: mid)
 11. written
+i
 Answer: writ/ten (stress: writ)
 12. neighborhood
+i
 Answer: neigh/bor/hood (stress: neigh)
 13. buddies
+i
 Answer: bud/dies (stress: bud)
 14. microscope
+i
 Answer: mi/cro/scope (stress: mi)
 15. repulsion
+i
 Answer: re/pul/sion (stress: pul)
 16. monkeys
+i
 Answer: mon/keys (stress: mon)
 17. Middleville
+i
 Answer: Mid/dle/ville (stress: Mid)
 18. mutation
+i
 Answer: mu/ta/tion (stress: ta)
 19. eyebrows
+i
 Answer: eye/brows (stress: eye)
 20. sealant
+i
 Answer: seal/ant (stress: seal)
 21. furious
+i
 Answer: fu/ri/ous (stress: fu). Also correct: fur/i/ous (stress: fur)
 22. couches
+i
 Answer: couch/es (stress: couch). Also correct: cou/ches (stress: cou)
 23. inventor
+i
 Answer: in/ven/tor (stress: ven). Also correct: in/vent/or (stress: vent)
 24. wisdom
+i
 Answer: wis/dom (stress: wis)
 25. infatuated
+i
 Answer: in/fat/u/at/ed (stress: fat). Also correct: in/fat/u/a/ted (stress: fat)
 26. actress
+i
 Answer: ac/tress (stress: ac)
 27. unkindest
+i
 Answer: un/kind/est (stress: kind)
 Print my results or save a PDF
 Next: 8. The weak vowel (schwa)
@@ -1513,62 +1704,89 @@ Phonology: Syllabification, page 8 of 14
 Syllabification: the weak vowel (schwa)
 Read the rules first
 A vowel without stress often has a short, weak sound, like the a in about. Any vowel letter can have this sound.
-Write / between the syllables. A dot or a space also works. Then choose the stressed syllable and press Check.
+Write / between the syllables. A dot or a space also works. Then choose the stressed syllable and press Check. Press i to see what a word means.
 0 of 27 correct
 Start again
 1. about
+i
 Answer: a/bout (stress: bout)
 2. preparatory
+i
 Answer: pre/par/a/to/ry (stress: par). Also correct: prep/ar/a/to/ry (stress: prep)
 3. mountain
+i
 Answer: moun/tain (stress: moun)
 4. kitten
+i
 Answer: kit/ten (stress: kit)
 5. cemetery
+i
 Answer: cem/e/ter/y (stress: cem)
 6. mischievous
+i
 Answer: mis/chie/vous (stress: mis)
 7. easily
+i
 Answer: eas/i/ly (stress: eas). Also correct: ea/si/ly (stress: ea)
 8. engineer
+i
 Answer: en/gi/neer (stress: neer)
 9. vehicle
+i
 Answer: ve/hi/cle (stress: ve)
 10. galloping
+i
 Answer: gal/lop/ing (stress: gal). Also correct: gal/lo/ping (stress: gal)
 11. welcome
+i
 Answer: wel/come (stress: wel)
 12. porpoises
+i
 Answer: por/pois/es (stress: por). Also correct: por/poi/ses (stress: por)
 13. applicable
+i
 Answer: ap/pli/ca/ble (stress: pli). Also correct: ap/plic/a/ble (stress: plic). Also correct: ap/pli/ca/ble (stress: ap)
 14. representative
+i
 Answer: rep/re/sen/ta/tive (stress: sen). Also correct: rep/re/sent/a/tive (stress: sent)
 15. natural
+i
 Answer: nat/u/ral (stress: nat)
 16. mathematic
+i
 Answer: math/e/mat/ic (stress: mat)
 17. diagram
+i
 Answer: di/a/gram (stress: di)
 18. persecute
+i
 Answer: per/se/cute (stress: per)
 19. discovery
+i
 Answer: dis/cov/er/y (stress: cov)
 20. imaginary
+i
 Answer: i/mag/i/nar/y (stress: mag)
 21. invisible
+i
 Answer: in/vis/i/ble (stress: vis)
 22. wonderful
+i
 Answer: won/der/ful (stress: won)
 23. sophomore
+i
 Answer: soph/o/more (stress: soph)
 24. melody
+i
 Answer: mel/o/dy (stress: mel)
 25. deliberately
+i
 Answer: de/lib/er/ate/ly (stress: lib)
 26. symphony
+i
 Answer: sym/pho/ny (stress: sym)
 27. traveling
+i
 Answer: trav/el/ing (stress: trav)
 Print my results or save a PDF
 Next: 9. Consonant + le
@@ -1579,62 +1797,89 @@ Phonology: Syllabification, page 9 of 14
 Syllabification: consonant + le
 Read the rules first
 A consonant + le at the end of a word makes a syllable: ta-ble. The e is silent. Keep ck together: tick-le.
-Write / between the syllables. A dot or a space also works. Then choose the stressed syllable and press Check.
+Write / between the syllables. A dot or a space also works. Then choose the stressed syllable and press Check. Press i to see what a word means.
 0 of 27 correct
 Start again
 1. handle
+i
 Answer: han/dle (stress: han)
 2. hassled
+i
 Answer: has/sled (stress: has)
 3. trickled
+i
 Answer: trick/led (stress: trick)
 4. muscle
+i
 Answer: mus/cle (stress: mus)
 5. humble
+i
 Answer: hum/ble (stress: hum)
 6. cattleman
+i
 Answer: cat/tle/man (stress: cat)
 7. single
+i
 Answer: sin/gle (stress: sin)
 8. purple
+i
 Answer: pur/ple (stress: pur)
 9. rifle
+i
 Answer: ri/fle (stress: ri)
 10. paddling
+i
 Answer: pad/dling (stress: pad)
 11. measles
+i
 Answer: mea/sles (stress: mea)
 12. ticklish
+i
 Answer: tick/lish (stress: tick)
 13. circling
+i
 Answer: cir/cling (stress: cir)
 14. bottle
+i
 Answer: bot/tle (stress: bot)
 15. settlement
+i
 Answer: set/tle/ment (stress: set)
 16. toggle
+i
 Answer: tog/gle (stress: tog)
 17. sample
+i
 Answer: sam/ple (stress: sam)
 18. stifle
+i
 Answer: sti/fle (stress: sti)
 19. cradle
+i
 Answer: cra/dle (stress: cra)
 20. trifling
+i
 Answer: tri/fling (stress: tri)
 21. unbuckled
+i
 Answer: un/buck/led (stress: buck)
 22. uncle
+i
 Answer: un/cle (stress: un)
 23. fabled
+i
 Answer: fa/bled (stress: fa)
 24. gentlemen
+i
 Answer: gen/tle/men (stress: gen)
 25. encircle
+i
 Answer: en/cir/cle (stress: cir)
 26. triangle
+i
 Answer: tri/an/gle (stress: tri)
 27. reshuffle
+i
 Answer: re/shuf/fle (stress: shuf)
 Print my results or save a PDF
 Next: 10. Vowel changes
@@ -1645,62 +1890,89 @@ Phonology: Syllabification, page 10 of 14
 Syllabification: vowel changes
 Read the rules first
 A vowel can change its sound between related words: compete, competitive.
-Write / between the syllables. A dot or a space also works. Then choose the stressed syllable and press Check.
+Write / between the syllables. A dot or a space also works. Then choose the stressed syllable and press Check. Press i to see what a word means.
 0 of 27 correct
 Start again
 1. compete
+i
 Answer: com/pete (stress: pete)
 2. competitive
+i
 Answer: com/pet/i/tive (stress: pet)
 3. competition
+i
 Answer: com/pe/ti/tion (stress: ti)
 4. repeating
+i
 Answer: re/peat/ing (stress: peat). Also correct: re/pea/ting (stress: pea)
 5. repetitive
+i
 Answer: re/pet/i/tive (stress: pet)
 6. repetitious
+i
 Answer: rep/e/ti/tious (stress: ti)
 7. hypnotize
+i
 Answer: hyp/no/tize (stress: hyp)
 8. hypnotic
+i
 Answer: hyp/not/ic (stress: not)
 9. hypnosis
+i
 Answer: hyp/no/sis (stress: no)
 10. metal
+i
 Answer: met/al (stress: met)
 11. metallic
+i
 Answer: me/tal/lic (stress: tal)
 12. extremity
+i
 Answer: ex/trem/i/ty (stress: trem)
 13. extreme
+i
 Answer: ex/treme (stress: treme)
 14. local
+i
 Answer: lo/cal (stress: lo)
 15. locality
+i
 Answer: lo/cal/i/ty (stress: cal)
 16. dining
+i
 Answer: din/ing (stress: din). Also correct: di/ning (stress: di)
 17. dinner
+i
 Answer: din/ner (stress: din)
 18. insanity
+i
 Answer: in/san/i/ty (stress: san)
 19. insane
+i
 Answer: in/sane (stress: sane)
 20. pleasant
+i
 Answer: pleas/ant (stress: pleas)
 21. pleasing
+i
 Answer: pleas/ing (stress: pleas)
 22. presume
+i
 Answer: pre/sume (stress: sume)
 23. presumption
+i
 Answer: pre/sump/tion (stress: sump)
 24. defining
+i
 Answer: de/fin/ing (stress: fin). Also correct: de/fi/ning (stress: fi)
 25. definition
+i
 Answer: def/i/ni/tion (stress: ni)
 26. recitation
+i
 Answer: rec/i/ta/tion (stress: ta)
 27. recite
+i
 Answer: re/cite (stress: cite)
 Print my results or save a PDF
 Next: 11. Consonant changes
@@ -1711,62 +1983,89 @@ Phonology: Syllabification, page 11 of 14
 Syllabification: consonant changes
 Read the rules first
 A consonant can change its sound between related words: critic, criticize.
-Write / between the syllables. A dot or a space also works. Then choose the stressed syllable and press Check.
+Write / between the syllables. A dot or a space also works. Then choose the stressed syllable and press Check. Press i to see what a word means.
 0 of 27 correct
 Start again
 1. critic
+i
 Answer: crit/ic (stress: crit)
 2. criticize
+i
 Answer: crit/i/cize (stress: crit)
 3. critique
+i
 Answer: cri/tique (stress: tique)
 4. medicine
+i
 Answer: med/i/cine (stress: med)
 5. medical
+i
 Answer: med/i/cal (stress: med)
 6. medicinal
+i
 Answer: me/dic/i/nal (stress: dic)
 7. politics
+i
 Answer: pol/i/tics (stress: pol)
 8. politician
+i
 Answer: pol/i/ti/cian (stress: ti)
 9. policy
+i
 Answer: pol/i/cy (stress: pol)
 10. resign
+i
 Answer: re/sign (stress: sign)
 11. signature
+i
 Answer: sig/na/ture (stress: sig)
 12. election
+i
 Answer: e/lec/tion (stress: lec)
 13. elect
+i
 Answer: e/lect (stress: lect)
 14. vehicle
+i
 Answer: ve/hi/cle (stress: ve)
 15. vehicular
+i
 Answer: ve/hic/u/lar (stress: hic)
 16. condemn
+i
 Answer: con/demn (stress: demn)
 17. condemnation
+i
 Answer: con/dem/na/tion (stress: na)
 18. benefit
+i
 Answer: ben/e/fit (stress: ben)
 19. beneficial
+i
 Answer: ben/e/fi/cial (stress: fi)
 20. divide
+i
 Answer: di/vide (stress: vide)
 21. division
+i
 Answer: di/vi/sion (stress: vi)
 22. magic
+i
 Answer: mag/ic (stress: mag)
 23. magician
+i
 Answer: ma/gi/cian (stress: gi)
 24. college
+i
 Answer: col/lege (stress: col)
 25. collegial
+i
 Answer: col/le/gi/al (stress: le)
 26. practical
+i
 Answer: prac/ti/cal (stress: prac)
 27. practice
+i
 Answer: prac/tice (stress: prac)
 Print my results or save a PDF
 Next: 12. Stress changes
@@ -1777,56 +2076,80 @@ Phonology: Syllabification, page 12 of 14
 Syllabification: stress changes
 Read the rules first
 The stress can move between related words: moment, momentous.
-Write / between the syllables. A dot or a space also works. Then choose the stressed syllable and press Check.
+Write / between the syllables. A dot or a space also works. Then choose the stressed syllable and press Check. Press i to see what a word means.
 0 of 24 correct
 Start again
 1. moment
+i
 Answer: mo/ment (stress: mo)
 2. momentous
+i
 Answer: mo/men/tous (stress: men)
 3. abstraction
+i
 Answer: ab/strac/tion (stress: strac)
 4. abstract
+i
 Answer: ab/stract (stress: ab). Also correct: ab/stract (stress: stract)
 5. biological
+i
 Answer: bi/o/log/i/cal (stress: log)
 6. biology
+i
 Answer: bi/ol/o/gy (stress: ol)
 7. electric
+i
 Answer: e/lec/tric (stress: lec)
 8. electricity
+i
 Answer: e/lec/tric/i/ty (stress: tric)
 9. allergy
+i
 Answer: al/ler/gy (stress: al)
 10. allergic
+i
 Answer: al/ler/gic (stress: ler)
 11. conserve
+i
 Answer: con/serve (stress: serve)
 12. conservation
+i
 Answer: con/ser/va/tion (stress: va)
 13. magnet
+i
 Answer: mag/net (stress: mag)
 14. magnetic
+i
 Answer: mag/net/ic (stress: net)
 15. tranquil
+i
 Answer: tran/quil (stress: tran)
 16. tranquility
+i
 Answer: tran/quil/i/ty (stress: quil)
 17. photography
+i
 Answer: pho/tog/ra/phy (stress: tog)
 18. photograph
+i
 Answer: pho/to/graph (stress: pho)
 19. recede
+i
 Answer: re/cede (stress: cede)
 20. recession
+i
 Answer: re/ces/sion (stress: ces)
 21. injurious
+i
 Answer: in/ju/ri/ous (stress: ju). Also correct: in/jur/i/ous (stress: jur)
 22. injury
+i
 Answer: in/ju/ry (stress: in). Also correct: in/jur/y (stress: in)
 23. democrat
+i
 Answer: dem/o/crat (stress: dem)
 24. democracy
+i
 Answer: de/moc/ra/cy (stress: moc)
 Print my results or save a PDF
 Next: 13. Prefixes
@@ -1837,62 +2160,89 @@ Phonology: Syllabification, page 13 of 14
 Syllabification: prefixes
 Read the rules first
 A prefix comes at the beginning of a word and changes its meaning: active, inactive.
-Write / between the syllables. A dot or a space also works. Then choose the stressed syllable and press Check.
+Write / between the syllables. A dot or a space also works. Then choose the stressed syllable and press Check. Press i to see what a word means.
 0 of 27 correct
 Start again
 1. antidote
+i
 Answer: an/ti/dote (stress: an)
 2. community
+i
 Answer: com/mu/ni/ty (stress: mu)
 3. engage
+i
 Answer: en/gage (stress: gage)
 4. inactive
+i
 Answer: in/ac/tive (stress: ac)
 5. resurgence
+i
 Answer: re/sur/gence (stress: sur)
 6. emphatic
+i
 Answer: em/phat/ic (stress: phat)
 7. immobile
+i
 Answer: im/mo/bile (stress: mo)
 8. energetic
+i
 Answer: en/er/get/ic (stress: get)
 9. nonsense
+i
 Answer: non/sense (stress: non)
 10. superman
+i
 Answer: su/per/man (stress: su)
 11. understand
+i
 Answer: un/der/stand (stress: stand)
 12. illegal
+i
 Answer: il/le/gal (stress: le)
 13. irritant
+i
 Answer: ir/ri/tant (stress: ir)
 14. definitely
+i
 Answer: def/i/nite/ly (stress: def)
 15. foreword
+i
 Answer: fore/word (stress: fore)
 16. middle
+i
 Answer: mid/dle (stress: mid)
 17. prescription
+i
 Answer: pre/scrip/tion (stress: scrip)
 18. overview
+i
 Answer: o/ver/view (stress: o)
 19. unsanitary
+i
 Answer: un/san/i/tar/y (stress: san)
 20. semicircle
+i
 Answer: sem/i/cir/cle (stress: sem)
 21. transport
+i
 Answer: trans/port (stress: trans). Also correct: trans/port (stress: port)
 22. cooperate
+i
 Answer: co/op/er/ate (stress: op)
 23. distinguish
+i
 Answer: dis/tin/guish (stress: tin)
 24. prosper
+i
 Answer: pros/per (stress: pros)
 25. convention
+i
 Answer: con/ven/tion (stress: ven)
 26. misleading
+i
 Answer: mis/lead/ing (stress: lead)
 27. collects
+i
 Answer: col/lects (stress: lects)
 Print my results or save a PDF
 Next: 14. Suffixes
@@ -1903,62 +2253,89 @@ Phonology: Syllabification, page 14 of 14
 Syllabification: suffixes
 Read the rules first
 A suffix comes at the end of a word and changes its meaning or its grammar: event, eventful.
-Write / between the syllables. A dot or a space also works. Then choose the stressed syllable and press Check.
+Write / between the syllables. A dot or a space also works. Then choose the stressed syllable and press Check. Press i to see what a word means.
 0 of 27 correct
 Start again
 1. disable
+i
 Answer: dis/a/ble (stress: a)
 2. terrific
+i
 Answer: ter/rif/ic (stress: rif)
 3. envelope
+i
 Answer: en/ve/lope (stress: en)
 4. automobile
+i
 Answer: au/to/mo/bile (stress: au). Also correct: au/to/mo/bile (stress: bile). Also correct: au/to/mo/bile (stress: mo)
 5. expensive
+i
 Answer: ex/pen/sive (stress: pen)
 6. marrying
+i
 Answer: mar/ry/ing (stress: mar)
 7. eventful
+i
 Answer: e/vent/ful (stress: vent)
 8. tentative
+i
 Answer: ten/ta/tive (stress: ten)
 9. basement
+i
 Answer: base/ment (stress: base)
 10. immunity
+i
 Answer: im/mu/ni/ty (stress: mu)
 11. competitive
+i
 Answer: com/pet/i/tive (stress: pet)
 12. reviewer
+i
 Answer: re/view/er (stress: view)
 13. rarity
+i
 Answer: rar/i/ty (stress: rar)
 14. pedestrians
+i
 Answer: pe/des/tri/ans (stress: des)
 15. onion
+i
 Answer: on/ion (stress: on)
 16. adventurous
+i
 Answer: ad/ven/tur/ous (stress: ven)
 17. researches
+i
 Answer: re/search/es (stress: search). Also correct: re/search/es (stress: re)
 18. nation
+i
 Answer: na/tion (stress: na)
 19. courteous
+i
 Answer: cour/te/ous (stress: cour)
 20. targeted
+i
 Answer: tar/get/ed (stress: tar)
 21. creation
+i
 Answer: cre/a/tion (stress: a)
 22. cautious
+i
 Answer: cau/tious (stress: cau)
 23. family
+i
 Answer: fam/i/ly (stress: fam)
 24. ambition
+i
 Answer: am/bi/tion (stress: bi)
 25. relational
+i
 Answer: re/la/tion/al (stress: la)
 26. careless
+i
 Answer: care/less (stress: care)
 27. profess
+i
 Answer: pro/fess (stress: fess)
 Print my results or save a PDF
 Word lists from “Syllable Worksheets”, Teaching Reading Strategies, Pennington Publishing. Answers checked again and corrected with the American Heritage Dictionary, Webster’s Dictionary (1913), Wiktionary and the CMU Pronouncing Dictionary.
@@ -9807,6 +10184,3444 @@ Writing
 Rules and names of the marks 1. Name the marks 2. The missing mark 3. Complete the fable 4. Mixed practice 1 5. Mixed practice 2 6. Mixed practice 3 7. Mixed practice 4 8. Mixed practice 5 9. Mixed practice 6 10. Mixed practice 7 11. Mixed practice 8 12. Mixed practice 9 13. Mixed practice 10
 Listening
 Words and a fable Listening Simple past 1. Was, were, wasn’t, weren’t 2. Action verbs 3. Write the sentence
+
+## word information
+🍽️
+napkin
+A piece of cloth or paper to clean your mouth when you eat.
+Similar words
+serviette
+✏️
+pencil
+A tool to write or draw, with gray graphite inside.
+Similar words
+crayon
+Be careful
+It is not a “pincel” (paintbrush).
+fidget
+To move your hands or feet all the time because you are nervous or bored.
+Friend words: similar in Portuguese
+be agitated →
+agitado
+Other similar words
+be restless
+🧺
+picnic
+A meal that you eat outside, for example in a park.
+Friend words: similar in Portuguese
+picnic →
+piquenique
+Other similar words
+outdoor meal
+🏆
+contest
+An event where people try to win a prize.
+Friend words: similar in Portuguese
+competition →
+competição
+tournament →
+torneio
+Be careful
+As a verb, contest = contestar.
+bandit
+A person who robs people, usually in a group.
+Friend words: similar in Portuguese
+bandit →
+bandido
+criminal →
+criminoso
+Other similar words
+thief, robber
+🗺️
+atlas
+A book of maps.
+Friend words: similar in Portuguese
+atlas →
+atlas
+book of maps →
+mapas
+💡
+invented
+Made something new for the first time.
+Friend words: similar in Portuguese
+invented →
+inventado
+created →
+criado
+🤬
+insult
+To say something rude to a person; also the rude words.
+Friend words: similar in Portuguese
+insult →
+insulto
+offend →
+ofender
+offense →
+ofensa
+🥤
+plastic
+A light material used for bottles and bags.
+Friend words: similar in Portuguese
+plastic →
+plástico
+synthetic material →
+sintético
+🥪
+sandwich
+Two pieces of bread with food between them.
+Friend words: similar in Portuguese
+sandwich →
+sanduíche
+Other similar words
+sub
+💯
+hundred
+The number 100.
+Similar words
+one hundred, a century (100 years)
+👹
+monster
+A big and frightening creature in stories.
+Friend words: similar in Portuguese
+monster →
+monstro
+creature →
+criatura
+beast →
+besta
+🎺
+trumpet
+A metal musical instrument that you blow.
+Friend words: similar in Portuguese
+trumpet →
+trompete
+Other similar words
+horn
+🐞
+insect
+A small animal with six legs.
+Friend words: similar in Portuguese
+insect →
+inseto
+Other similar words
+bug
+🤩
+fantastic
+Extremely good.
+Friend words: similar in Portuguese
+fantastic →
+fantástico
+excellent →
+excelente
+marvelous →
+maravilhoso
+Other similar words
+wonderful
+🌟
+splendid
+Very beautiful or very good.
+Friend words: similar in Portuguese
+splendid →
+esplêndido
+magnificent →
+magnífico
+excellent →
+excelente
+🌵
+cactus
+A desert plant with sharp points.
+Friend words: similar in Portuguese
+cactus →
+cacto
+desert plant →
+planta
+🧲
+magnet
+An object that attracts iron.
+Friend words: similar in Portuguese
+magnet →
+magneto
+Other similar words
+lodestone
+🏜️
+canyon
+A deep valley with high walls of rock.
+Friend words: similar in Portuguese
+canyon →
+cânion
+valley →
+vale
+Other similar words
+gorge
+🎭
+actress
+A woman who acts in films or plays.
+Friend words: similar in Portuguese
+actress →
+atriz
+Other similar words
+performer, star
+🎻
+quintet
+A group of five musicians, or music for five.
+Friend words: similar in Portuguese
+quintet →
+quinteto
+group of five →
+grupo
+kidnap
+To take a person away by force and ask for money.
+Friend words: similar in Portuguese
+sequester →
+sequestrar
+Other similar words
+abduct, seize
+Be careful
+“Sequester” is formal. In everyday English, say “kidnap”.
+🔐
+locker
+A small cupboard with a lock, at a school or gym.
+Similar words
+cabinet, storage box
+🎃
+pumpkin
+A big round orange vegetable.
+Similar words
+squash, gourd
+➖
+subtract
+To take one number away from another.
+Friend words: similar in Portuguese
+subtract →
+subtrair
+deduct →
+deduzir
+Other similar words
+take away
+😱
+frantic
+Very worried or in a great hurry, without control.
+Friend words: similar in Portuguese
+frantic →
+frenético
+desperate →
+desesperado
+hysterical →
+histérico
+🦥
+lazy
+Not wanting to work or be active.
+Friend words: similar in Portuguese
+indolent →
+indolente
+inactive →
+inativo
+Other similar words
+idle
+📷
+photo
+A picture made with a camera.
+Friend words: similar in Portuguese
+photo →
+foto
+image →
+imagem
+Other similar words
+picture
+🎁
+freebie
+A small thing that you get for free.
+Similar words
+gift, free sample, giveaway
+😎
+ego
+Your opinion of how good or important you are.
+Friend words: similar in Portuguese
+ego →
+ego
+self-esteem →
+autoestima
+Other similar words
+pride
+🌿
+ivy
+A green plant that climbs up walls.
+Friend words: similar in Portuguese
+climbing plant →
+planta
+Other similar words
+vine
+🎒
+hobo
+An old word for a poor person who travels and has no home.
+Friend words: similar in Portuguese
+vagabond →
+vagabundo
+Other similar words
+vagrant, tramp
+Be careful
+This word can offend. Today, say “a homeless person”.
+⛺
+tepee
+A tall tent shaped like a cone, used by some Native Americans.
+Friend words: similar in Portuguese
+tent →
+tenda
+Other similar words
+tipi
+🍂
+decay
+To be slowly destroyed by natural causes.
+Friend words: similar in Portuguese
+decompose →
+decompor
+deteriorate →
+deteriorar
+decline →
+declinar
+Other similar words
+rot
+🌶️
+spicy
+With a strong, hot taste.
+Friend words: similar in Portuguese
+piquant →
+picante
+Other similar words
+hot, peppery
+Be careful
+Piquant is formal. In everyday English, say “spicy” or “hot”.
+🐢
+slowly
+Not fast.
+Friend words: similar in Portuguese
+gradually →
+gradualmente
+Other similar words
+without hurry, at a low speed
+💵
+payee
+The person who receives a payment.
+Friend words: similar in Portuguese
+beneficiary →
+beneficiário
+receiver →
+recebedor
+Other similar words
+recipient
+Be careful
+Recipient is a person here, not a “recipiente” (container).
+🍗
+gravy
+A brown sauce made from meat juices.
+Similar words
+meat sauce, juices
+Be careful
+It is not “grave” or “gravar”.
+0️⃣
+zero
+The number 0.
+Friend words: similar in Portuguese
+zero →
+zero
+Other similar words
+nothing, nil (UK)
+🥐
+pastry
+Dough of flour and fat, or a sweet cake made with it.
+Friend words: similar in Portuguese
+tart →
+torta
+Other similar words
+pie, small cake
+Be careful
+It is not “pasta” (macarrão).
+🎤
+solo
+Done by one person alone.
+Friend words: similar in Portuguese
+solo →
+solo
+individual →
+individual
+Other similar words
+alone
+Be careful
+It is not “solo” (soil, ground).
+☕
+cocoa
+Brown powder used to make chocolate, or a hot drink.
+Friend words: similar in Portuguese
+cacao →
+cacau
+hot chocolate →
+chocolate
+Be careful
+It is not “coco” (coconut).
+🐌
+slimy
+Wet, soft and unpleasant to touch.
+Friend words: similar in Portuguese
+viscous →
+viscoso
+Other similar words
+slippery, sticky
+🥰
+cutie
+A cute, attractive person, child or animal.
+Friend words: similar in Portuguese
+adorable person →
+adorável
+Other similar words
+sweetheart, darling
+↩️
+reply
+To answer, or an answer.
+Friend words: similar in Portuguese
+respond →
+responder
+response →
+resposta
+Other similar words
+answer
+😇
+halo
+A ring of light around the head of an angel.
+Friend words: similar in Portuguese
+halo →
+halo
+aureole →
+auréola
+Other similar words
+ring of light
+💸
+repay
+To give back money that you borrowed.
+Friend words: similar in Portuguese
+reimburse →
+reembolsar
+compensate →
+compensar
+Other similar words
+pay back
+🌳
+shady
+With little sun, because something blocks the light.
+Similar words
+shadowy, sheltered, dark
+Be careful
+A shady person is dishonest (suspeito).
+🙅
+deny
+To say that something is not true, or to refuse something.
+Friend words: similar in Portuguese
+negate →
+negar
+refuse →
+recusar
+contradict →
+contradizer
+🚫
+veto
+To officially refuse to allow something.
+Friend words: similar in Portuguese
+veto →
+vetar
+prohibit →
+proibir
+reject →
+rejeitar
+😋
+tasty
+With a very good taste.
+Friend words: similar in Portuguese
+delicious →
+delicioso
+appetizing →
+apetitoso
+savory →
+saboroso
+⬇️
+below
+In a lower place than something.
+Friend words: similar in Portuguese
+inferior to →
+inferior
+Other similar words
+under, beneath
+🏆
+trophy
+A cup or other prize for the winner.
+Friend words: similar in Portuguese
+trophy →
+troféu
+prize →
+prêmio
+cup →
+copa
+🏚️
+basement
+The part of a building under the ground.
+Friend words: similar in Portuguese
+subterranean floor →
+subterrâneo
+Other similar words
+cellar
+obese
+Very fat, in a way that is bad for your health.
+Friend words: similar in Portuguese
+obese →
+obeso
+Other similar words
+overweight
+📢
+statement
+Something that you say or write clearly.
+Friend words: similar in Portuguese
+declaration →
+declaração
+affirmation →
+afirmação
+announcement →
+anúncio
+🔞
+obscene
+Shocking and offensive, usually about sex.
+Friend words: similar in Portuguese
+obscene →
+obsceno
+indecent →
+indecente
+vulgar →
+vulgar
+😡
+hateful
+Very unkind, or full of hate.
+Friend words: similar in Portuguese
+odious →
+odioso
+detestable →
+detestável
+Other similar words
+nasty
+🏃
+athlete
+A person who is very good at a sport.
+Friend words: similar in Portuguese
+athlete →
+atleta
+Other similar words
+sportsperson
+🎉
+lively
+Full of life and energy.
+Friend words: similar in Portuguese
+animated →
+animado
+energetic →
+enérgico
+active →
+ativo
+vivacious →
+vivaz
+🕵️
+decode
+To find the meaning of a secret message or code.
+Friend words: similar in Portuguese
+decode →
+decodificar
+decipher →
+decifrar
+interpret →
+interpretar
+📜
+enshrine
+To keep something in a special, protected place or law.
+Friend words: similar in Portuguese
+preserve →
+preservar
+consecrate →
+consagrar
+protect →
+proteger
+😔
+lonely
+Sad because you are alone.
+Friend words: similar in Portuguese
+solitary →
+solitário
+isolated →
+isolado
+Other similar words
+alone
+gluing
+Joining things with glue.
+Friend words: similar in Portuguese
+adhering →
+aderindo
+joining →
+juntando
+Other similar words
+sticking
+💬
+misquote
+To repeat somebody’s words with mistakes.
+Friend words: similar in Portuguese
+cite incorrectly →
+citar
+distort →
+distorcer
+🕊️
+release
+To let somebody or something go free.
+Friend words: similar in Portuguese
+liberate →
+liberar
+Other similar words
+free, let go
+🦊
+astute
+Quick to understand a situation and use it well.
+Friend words: similar in Portuguese
+astute →
+astuto
+perspicacious →
+perspicaz
+intelligent →
+inteligente
+Other similar words
+clever
+💼
+salesman
+A man whose job is to sell things.
+Friend words: similar in Portuguese
+vendor →
+vendedor
+sales representative →
+representante
+Other similar words
+seller
+⚠️
+misused
+Used in the wrong way.
+Friend words: similar in Portuguese
+abused →
+abusado
+used incorrectly →
+incorretamente
+⛰️
+mudslide
+A lot of wet earth that falls down a hill.
+Friend words: similar in Portuguese
+avalanche of mud →
+avalanche
+Other similar words
+landslide
+👋
+forsake
+To leave a person or thing for ever (formal).
+Friend words: similar in Portuguese
+abandon →
+abandonar
+renounce →
+renunciar
+desert →
+desertar
+📬
+received
+Got something that was sent or given.
+Friend words: similar in Portuguese
+received →
+recebido
+obtained →
+obtido
+accepted →
+aceito
+👑
+supremely
+Extremely; more than all others.
+Friend words: similar in Portuguese
+supremely →
+supremamente
+extremely →
+extremamente
+completely →
+completamente
+🌐
+online
+Connected to the internet.
+Friend words: similar in Portuguese
+connected →
+conectado
+on the internet →
+internet
+🤵
+bridegroom
+A man on his wedding day.
+Friend words: similar in Portuguese
+future husband →
+futuro
+Other similar words
+groom
+👶
+midwife
+A person whose job is to help women when babies are born.
+Friend words: similar in Portuguese
+obstetric nurse →
+obstétrica
+Other similar words
+birth attendant
+🗣️
+dispute
+A serious disagreement.
+Friend words: similar in Portuguese
+dispute →
+disputa
+conflict →
+conflito
+controversy →
+controvérsia
+Other similar words
+argument
+🍑
+compote
+Fruit cooked with sugar.
+Friend words: similar in Portuguese
+compote →
+compota
+fruit dessert →
+fruta
+🤩
+excitement
+The feeling of being happy and full of energy.
+Friend words: similar in Portuguese
+enthusiasm →
+entusiasmo
+euphoria →
+euforia
+animation →
+animação
+Be careful
+“I’m excited” = estou animado. It is not about sex here.
+🦴
+dislocate
+To move a bone out of its normal place.
+Friend words: similar in Portuguese
+dislocate →
+deslocar
+Other similar words
+displace, put out of joint
+🏁
+compete
+To try to win against other people.
+Friend words: similar in Portuguese
+compete →
+competir
+rival →
+rivalizar
+Other similar words
+contend
+🔑
+ownership
+The fact of having something that is yours.
+Friend words: similar in Portuguese
+possession →
+posse
+proprietorship →
+propriedade
+title →
+título
+🔄
+throughout
+In every part of a place, or during all of a time.
+Friend words: similar in Portuguese
+during all of →
+durante
+Other similar words
+everywhere in, all through
+🤢
+awful
+Very bad.
+Friend words: similar in Portuguese
+horrible →
+horrível
+terrible →
+terrível
+Other similar words
+dreadful
+🤨
+eyebrows
+The lines of hair above your eyes.
+Similar words
+brows
+🧴
+ointment
+A soft cream that you put on your skin as medicine.
+Friend words: similar in Portuguese
+unguent →
+unguento
+cream →
+creme
+balm →
+bálsamo
+🚧
+cautiousness
+The quality of being careful to avoid danger.
+Friend words: similar in Portuguese
+caution →
+cautela
+prudence →
+prudência
+Other similar words
+care
+🐺
+howling
+Making a long, loud cry, like a wolf.
+Friend words: similar in Portuguese
+howling →
+uivando
+Other similar words
+crying, wailing
+🏋️
+weighty
+Heavy, or very important and serious.
+Friend words: similar in Portuguese
+important →
+importante
+serious →
+sério
+Other similar words
+ponderous, heavy
+💭
+afterthought
+Something that you think of or add later.
+Friend words: similar in Portuguese
+later addition →
+adição
+postscript →
+pós-escrito
+Other similar words
+second thought
+roughly
+Not exactly.
+Friend words: similar in Portuguese
+approximately →
+aproximadamente
+Other similar words
+more or less, about
+Be careful
+It can also mean “in a violent way”.
+🧾
+receipt
+A paper that shows what you paid.
+Friend words: similar in Portuguese
+receipt →
+recibo
+proof of purchase →
+prova
+Be careful
+It is not “receita” (recipe, or prescription).
+🦚
+boastful
+Talking too much about how good you are.
+Friend words: similar in Portuguese
+arrogant →
+arrogante
+vain →
+vaidoso
+Other similar words
+bragging
+🐓
+rooster
+An adult male chicken.
+Similar words
+cock (UK), male chicken
+🤑
+cheapskate
+A person who hates to spend money.
+Friend words: similar in Portuguese
+avaricious person →
+avarento
+Other similar words
+miser, penny-pincher
+🏥
+undergoes
+Experiences something difficult or a change.
+Friend words: similar in Portuguese
+experiences →
+experimenta
+suffers →
+sofre
+Other similar words
+goes through
+🚪
+wooden
+Made of wood.
+Friend words: similar in Portuguese
+ligneous →
+lenhoso
+Other similar words
+made of timber
+Be careful
+Ligneous is a word of botany. In everyday English, say “wooden”.
+↔️
+between
+In the space or time that separates two things.
+Friend words: similar in Portuguese
+in the middle of →
+meio
+Other similar words
+amid
+🌧️
+rainfall
+The amount of rain that falls.
+Friend words: similar in Portuguese
+precipitation →
+precipitação
+Other similar words
+rain
+🥇
+greatest
+The best, the biggest or the most important.
+Friend words: similar in Portuguese
+maximum →
+máximo
+supreme →
+supremo
+Other similar words
+best, biggest
+😈
+mischief
+Bad behavior of children that is not very serious.
+Similar words
+naughtiness, misbehavior, trouble
+💦
+spraying
+Sending out liquid in very small drops.
+Friend words: similar in Portuguese
+vaporizing →
+vaporizando
+Other similar words
+sprinkling, misting
+💀
+deathlike
+Similar to death.
+Friend words: similar in Portuguese
+cadaverous →
+cadavérico
+mortal →
+mortal
+Other similar words
+deathly
+🤝
+friendship
+The relationship between friends.
+Friend words: similar in Portuguese
+amity →
+amizade
+camaraderie →
+camaradagem
+Be careful
+Amity is formal. In everyday English, say “friendship”.
+🛷
+sleighing
+Traveling over snow in a sleigh.
+Similar words
+sledding, riding on snow
+🍇
+fruitful
+Producing good results, or a lot of fruit.
+Friend words: similar in Portuguese
+productive →
+produtivo
+fertile →
+fértil
+Other similar words
+successful
+📉
+fewest
+The smallest number of something.
+Friend words: similar in Portuguese
+minimum number of →
+mínimo
+Other similar words
+least
+⌨️
+keystroke
+One press of a key on a keyboard.
+Similar words
+key press, tap
+🗯️
+argument
+A conversation where people disagree and get angry.
+Friend words: similar in Portuguese
+dispute →
+disputa
+discussion →
+discussão
+Other similar words
+quarrel
+Be careful
+It can also mean “argumento” (a reason).
+🎨
+artistic
+Good at art, or about art.
+Friend words: similar in Portuguese
+artistic →
+artístico
+creative →
+criativo
+imaginative →
+imaginativo
+🏠
+burglar
+A person who enters a building to steal.
+Friend words: similar in Portuguese
+intruder →
+intruso
+Other similar words
+thief, robber
+😓
+perspiration
+The liquid that comes out of your skin when you are hot.
+Friend words: similar in Portuguese
+perspiration →
+perspiração
+transpiration →
+transpiração
+Other similar words
+sweat
+🎢
+erratic
+Not regular; impossible to predict.
+Friend words: similar in Portuguese
+irregular →
+irregular
+inconstant →
+inconstante
+unpredictable →
+imprevisível
+Be careful
+It is not “errado” (wrong).
+😍
+admirer
+A person who likes or respects somebody very much.
+Friend words: similar in Portuguese
+admirer →
+admirador
+fan →
+fã
+devotee →
+devoto
+🚧
+circumvent
+To find a way around a rule or a problem.
+Friend words: similar in Portuguese
+evade →
+evadir
+avoid →
+evitar
+Other similar words
+go around
+📛
+surname
+The name that you share with your family.
+Friend words: similar in Portuguese
+family name →
+família
+Other similar words
+last name
+Be careful
+It means “sobrenome”. A “nickname” is an “apelido”.
+🌪️
+tornado
+A very strong wind that turns in a circle.
+Friend words: similar in Portuguese
+tornado →
+tornado
+cyclone →
+ciclone
+Other similar words
+twister
+📄
+format
+The way that something is organized or presented.
+Friend words: similar in Portuguese
+format →
+formato
+structure →
+estrutura
+form →
+forma
+🏞️
+terrain
+An area of land and how it looks.
+Friend words: similar in Portuguese
+terrain →
+terreno
+territory →
+território
+Other similar words
+land
+✊
+firmly
+In a strong way that does not move or change.
+Friend words: similar in Portuguese
+firmly →
+firmemente
+solidly →
+solidamente
+Other similar words
+strongly
+🤪
+absurd
+Completely silly or not logical.
+Friend words: similar in Portuguese
+absurd →
+absurdo
+ridiculous →
+ridículo
+illogical →
+ilógico
+🚨
+urgently
+In a way that needs action now.
+Friend words: similar in Portuguese
+urgently →
+urgentemente
+immediately →
+imediatamente
+🌋
+sulfur
+A yellow chemical element with a bad smell when it burns.
+Similar words
+brimstone
+Be careful
+Portuguese has “sulfúrico” and “sulfato” from the same word.
+❌
+erroneous
+Wrong (formal).
+Friend words: similar in Portuguese
+erroneous →
+errôneo
+incorrect →
+incorreto
+false →
+falso
+Other similar words
+mistaken
+🚬
+cigarette
+A thin paper tube with tobacco that people smoke.
+Friend words: similar in Portuguese
+cigarette →
+cigarro
+Other similar words
+smoke
+Be careful
+It is not a “cigar” (charuto).
+🤫
+murmur
+To speak in a very low voice.
+Friend words: similar in Portuguese
+murmur →
+murmurar
+Other similar words
+whisper, mutter
+🥄
+stirring
+Moving a liquid in circles with a spoon; also, causing strong emotion.
+Friend words: similar in Portuguese
+mixing →
+misturando
+agitating →
+agitando
+emotional →
+emocionante
+🐑
+herder
+A person who takes care of a group of animals.
+Friend words: similar in Portuguese
+pastor →
+pastor
+Other similar words
+shepherd
+Be careful
+In everyday English, “pastor” is a church leader.
+🎭
+curtain
+A cloth that covers a window or a stage.
+Friend words: similar in Portuguese
+curtain →
+cortina
+Other similar words
+drape
+🐛
+squirming
+Moving your body from side to side.
+Friend words: similar in Portuguese
+contorting →
+contorcendo
+Other similar words
+twisting, wriggling
+🥽
+virtual
+Made by a computer, not physical.
+Friend words: similar in Portuguese
+virtual →
+virtual
+digital →
+digital
+simulated →
+simulado
+😉
+charmer
+A person who uses charm to please others.
+Friend words: similar in Portuguese
+seducer →
+sedutor
+enchanter →
+encantador
+Other similar words
+flatterer
+🐘
+enormous
+Very, very big.
+Friend words: similar in Portuguese
+enormous →
+enorme
+gigantic →
+gigantesco
+immense →
+imenso
+Other similar words
+huge
+🧛
+immortal
+Living for ever.
+Friend words: similar in Portuguese
+immortal →
+imortal
+eternal →
+eterno
+Other similar words
+undying
+🤷
+uncertainty
+The state of not being sure.
+Friend words: similar in Portuguese
+uncertainty →
+incerteza
+doubt →
+dúvida
+indecision →
+indecisão
+📏
+extended
+Made longer.
+Friend words: similar in Portuguese
+extended →
+estendido
+prolonged →
+prolongado
+amplified →
+ampliado
+🛑
+stopping
+Not continuing.
+Friend words: similar in Portuguese
+ceasing →
+cessando
+interrupting →
+interrompendo
+Other similar words
+ending
+😬
+stutter
+To repeat sounds when you speak, without wanting to.
+Friend words: similar in Portuguese
+speak with hesitation →
+hesitação
+Other similar words
+stammer
+✉️
+sincerely
+In an honest way; also used to end a formal letter.
+Friend words: similar in Portuguese
+sincerely →
+sinceramente
+honestly →
+honestamente
+Other similar words
+truly
+🦠
+typhoid
+A serious disease from dirty food or water.
+Friend words: similar in Portuguese
+typhoid fever →
+febre tifoide
+🐌
+sluggishly
+In a very slow way, with little energy.
+Friend words: similar in Portuguese
+lethargically →
+letargicamente
+Other similar words
+slowly, lazily
+❗
+important
+With great value or a big effect.
+Friend words: similar in Portuguese
+important →
+importante
+significant →
+significativo
+essential →
+essencial
+✅
+permitted
+Allowed.
+Friend words: similar in Portuguese
+permitted →
+permitido
+authorized →
+autorizado
+Other similar words
+allowed
+🤔
+forgotten
+Not remembered.
+Friend words: similar in Portuguese
+omitted →
+omitido
+abandoned →
+abandonado
+Other similar words
+unremembered
+starvation
+Suffering or death because there is no food.
+Friend words: similar in Portuguese
+famine →
+fome
+extreme hunger →
+extrema
+📦
+substantial
+Large in size, value or importance.
+Friend words: similar in Portuguese
+substantial →
+substancial
+considerable →
+considerável
+Other similar words
+large
+🚪
+readmitted
+Allowed to enter a place again.
+Friend words: similar in Portuguese
+readmitted →
+readmitido
+accepted again →
+aceito
+📚
+bookworm
+A person who loves to read.
+Friend words: similar in Portuguese
+avid reader →
+ávido
+Other similar words
+book lover
+🧵
+seamstress
+A woman whose job is to sew clothes.
+Similar words
+dressmaker, needlewoman
+kidnapped
+Taken away by force.
+Friend words: similar in Portuguese
+sequestered →
+sequestrado
+captured →
+capturado
+Other similar words
+abducted
+⭐
+starring
+With a famous actor in the main role.
+Friend words: similar in Portuguese
+in the principal role →
+principal
+Other similar words
+playing the lead, featuring
+🐾
+imprinted
+Marked by pressing, or fixed in the memory.
+Friend words: similar in Portuguese
+imprinted →
+impresso
+marked →
+marcado
+engraved →
+gravado
+😲
+astonished
+Very surprised.
+Friend words: similar in Portuguese
+surprised →
+surpreso
+stupefied →
+estupefato
+Other similar words
+amazed
+💬
+discussed
+Talked about something with other people.
+Friend words: similar in Portuguese
+debated →
+debatido
+examined →
+examinado
+Other similar words
+talked about
+Be careful
+It is a calm conversation. To fight with words is “to argue”.
+✂️
+splitting
+Dividing into parts.
+Friend words: similar in Portuguese
+dividing →
+dividindo
+separating →
+separando
+Other similar words
+breaking
+💪
+fitness
+The condition of being healthy and strong.
+Friend words: similar in Portuguese
+good physical condition →
+condição física
+Other similar words
+health
+🤯
+madness
+The state of being mad; very silly behavior.
+Friend words: similar in Portuguese
+insanity →
+insanidade
+dementia →
+demência
+Other similar words
+craziness
+😊
+gladden
+To make somebody happy.
+Friend words: similar in Portuguese
+content →
+contentar
+Other similar words
+please, cheer up
+🚢
+shipment
+Goods that are sent from one place to another.
+Friend words: similar in Portuguese
+cargo →
+carga
+consignment →
+consignação
+freight →
+frete
+📊
+presentation
+A talk where you show information to a group.
+Friend words: similar in Portuguese
+presentation →
+apresentação
+exposition →
+exposição
+Other similar words
+talk
+hiccupped
+Made a sudden sound from the throat, again and again.
+Friend words: similar in Portuguese
+had a spasm →
+espasmo
+Other similar words
+had the hiccups
+🐱
+purring
+Making the low, soft sound of a happy cat.
+Friend words: similar in Portuguese
+vibrating softly →
+vibrando
+Other similar words
+humming
+📻
+radios
+Machines that receive sound programs.
+Friend words: similar in Portuguese
+radios →
+rádios
+receivers →
+receptores
+💾
+diskette
+An old, flat object to save computer files.
+Friend words: similar in Portuguese
+diskette →
+disquete
+floppy disk →
+disco
+😇
+virtuous
+With very good moral behavior.
+Friend words: similar in Portuguese
+virtuous →
+virtuoso
+moral →
+moral
+honest →
+honesto
+🤠
+rodeos
+Shows where cowboys ride wild horses and bulls.
+Friend words: similar in Portuguese
+rodeos →
+rodeios
+cowboy competitions →
+competições
+🔑
+possessed
+Had or owned something.
+Friend words: similar in Portuguese
+possessed →
+possuído
+Other similar words
+owned, had
+Be careful
+A possessed person is controlled by a spirit (possesso).
+😈
+misbehavior
+Bad behavior.
+Friend words: similar in Portuguese
+indiscipline →
+indisciplina
+bad conduct →
+conduta
+Other similar words
+mischief
+🦸
+superheroes
+Characters in stories with special powers.
+Friend words: similar in Portuguese
+superheroes →
+super-heróis
+heroes →
+heróis
+🏗️
+undertaking
+A big or difficult job or project.
+Friend words: similar in Portuguese
+project →
+projeto
+task →
+tarefa
+Other similar words
+enterprise
+🕯️
+bereavement
+The death of a person that you love, and the sad time after it.
+Similar words
+loss, mourning, grief
+👶
+midwives
+People whose job is to help women when babies are born.
+Friend words: similar in Portuguese
+obstetric nurses →
+obstétricas
+Other similar words
+birth attendants
+✍️
+written
+Put on paper or a screen in words.
+Friend words: similar in Portuguese
+written →
+escrito
+in text →
+texto
+noted →
+anotado
+🏘️
+neighborhood
+A part of a town where people live.
+Friend words: similar in Portuguese
+district →
+distrito
+residential area →
+área residencial
+community →
+comunidade
+👬
+buddies
+Good friends (informal).
+Friend words: similar in Portuguese
+companions →
+companheiros
+comrades →
+camaradas
+Other similar words
+pals
+🔬
+microscope
+An instrument that makes very small things look big.
+Friend words: similar in Portuguese
+microscope →
+microscópio
+optical instrument →
+instrumento óptico
+🤮
+repulsion
+A very strong feeling of dislike.
+Friend words: similar in Portuguese
+repulsion →
+repulsa
+aversion →
+aversão
+Other similar words
+disgust
+Be careful
+Disgust means “nojo”, not “desgosto” (sorrow).
+🐒
+monkeys
+Animals with long tails that climb trees.
+Friend words: similar in Portuguese
+primates →
+primatas
+Other similar words
+apes
+🏙️
+Middleville
+The name of a town, as in Middleville, Michigan.
+Similar words
+a small town
+🧬
+mutation
+A change in the genes of a living thing.
+Friend words: similar in Portuguese
+mutation →
+mutação
+alteration →
+alteração
+transformation →
+transformação
+🧴
+sealant
+A material that closes holes so that air or water cannot pass.
+Friend words: similar in Portuguese
+sealant →
+selante
+silicone →
+silicone
+Other similar words
+filler
+😠
+furious
+Extremely angry.
+Friend words: similar in Portuguese
+furious →
+furioso
+enraged →
+enraivecido
+Other similar words
+very angry
+🛋️
+couches
+Long, soft seats for two or more people.
+Friend words: similar in Portuguese
+sofas →
+sofás
+Other similar words
+settees
+👨‍🔬
+inventor
+A person who creates new things.
+Friend words: similar in Portuguese
+inventor →
+inventor
+creator →
+criador
+🦉
+wisdom
+Good judgment that comes from experience.
+Friend words: similar in Portuguese
+sapience →
+sapiência
+prudence →
+prudência
+Other similar words
+knowledge
+😍
+infatuated
+With a strong but usually short love for somebody.
+Friend words: similar in Portuguese
+passionate about →
+apaixonado
+obsessed →
+obcecado
+Other similar words
+in love
+Be careful
+It is not “enfatuado” (vain).
+💔
+unkindest
+The most cruel.
+Friend words: similar in Portuguese
+most cruel →
+cruel
+Other similar words
+meanest, harshest
+ℹ️
+about
+On the subject of; also, not exactly.
+Friend words: similar in Portuguese
+concerning →
+concernente
+approximately →
+aproximadamente
+Other similar words
+regarding
+📝
+preparatory
+Done to get ready for something.
+Friend words: similar in Portuguese
+preparatory →
+preparatório
+preliminary →
+preliminar
+introductory →
+introdutório
+⛰️
+mountain
+A very high hill.
+Friend words: similar in Portuguese
+mountain →
+montanha
+mount →
+monte
+peak →
+pico
+🐱
+kitten
+A very young cat.
+Similar words
+baby cat, kitty
+⚰️
+cemetery
+A place where dead people are buried.
+Friend words: similar in Portuguese
+cemetery →
+cemitério
+necropolis →
+necrópole
+Other similar words
+graveyard
+😜
+mischievous
+Liking to play tricks on people.
+Friend words: similar in Portuguese
+malicious →
+malicioso
+Other similar words
+naughty, playful
+Be careful
+“Malicious” is stronger: it wants to hurt people.
+👌
+easily
+With no difficulty.
+Friend words: similar in Portuguese
+facilely →
+facilmente
+without difficulty →
+dificuldade
+simply →
+simplesmente
+Be careful
+“Facilely” is rare. In everyday English, say “easily”.
+👷
+engineer
+A person who designs machines, roads or buildings.
+Friend words: similar in Portuguese
+engineer →
+engenheiro
+technician →
+técnico
+Other similar words
+designer
+🚗
+vehicle
+A car, bus, truck or other machine that carries people or things.
+Friend words: similar in Portuguese
+vehicle →
+veículo
+means of transport →
+transporte
+automobile →
+automóvel
+🐎
+galloping
+Running fast, like a horse.
+Friend words: similar in Portuguese
+galloping →
+galopando
+Other similar words
+racing, running
+🤗
+welcome
+A word to greet a person who arrives.
+Friend words: similar in Portuguese
+reception →
+recepção
+Other similar words
+greeting
+🐬
+porpoises
+Sea animals similar to small dolphins.
+Friend words: similar in Portuguese
+small cetaceans →
+cetáceos
+sea mammals →
+mamíferos
+✔️
+applicable
+That can be used in a situation.
+Friend words: similar in Portuguese
+applicable →
+aplicável
+relevant →
+relevante
+appropriate →
+apropriado
+🙋
+representative
+A person who speaks or acts for a group.
+Friend words: similar in Portuguese
+representative →
+representante
+delegate →
+delegado
+agent →
+agente
+Be careful
+Delegate is not a police “delegado”.
+🌱
+natural
+From nature, not made by people.
+Friend words: similar in Portuguese
+natural →
+natural
+organic →
+orgânico
+pure →
+puro
+➗
+mathematic
+About numbers and calculation; “mathematical” is more common.
+Friend words: similar in Portuguese
+mathematical →
+matemático
+numerical →
+numérico
+📐
+diagram
+A simple drawing that explains something.
+Friend words: similar in Portuguese
+diagram →
+diagrama
+graphic →
+gráfico
+scheme →
+esquema
+persecute
+To treat people badly because of their religion, race or ideas.
+Friend words: similar in Portuguese
+persecute →
+perseguir
+oppress →
+oprimir
+maltreat →
+maltratar
+Be careful
+To run after somebody is “to chase” or “to pursue”.
+🔭
+discovery
+The act of finding something for the first time.
+Friend words: similar in Portuguese
+discovery →
+descoberta
+revelation →
+revelação
+Other similar words
+finding
+🦄
+imaginary
+Existing only in the mind.
+Friend words: similar in Portuguese
+imaginary →
+imaginário
+fictitious →
+fictício
+unreal →
+irreal
+👻
+invisible
+That nobody can see.
+Friend words: similar in Portuguese
+invisible →
+invisível
+imperceptible →
+imperceptível
+Other similar words
+unseen
+🌈
+wonderful
+Extremely good.
+Friend words: similar in Portuguese
+marvelous →
+maravilhoso
+fantastic →
+fantástico
+excellent →
+excelente
+🎓
+sophomore
+A student in the second year of high school or college (US).
+Friend words: similar in Portuguese
+second-year student →
+estudante
+🎵
+melody
+The notes of a song; a tune.
+Friend words: similar in Portuguese
+melody →
+melodia
+air →
+ária
+Other similar words
+tune
+🎯
+deliberately
+On purpose, not by accident.
+Friend words: similar in Portuguese
+deliberately →
+deliberadamente
+intentionally →
+intencionalmente
+on purpose →
+propósito
+🎼
+symphony
+A long piece of music for an orchestra.
+Friend words: similar in Portuguese
+symphony →
+sinfonia
+orchestral composition →
+composição orquestral
+✈️
+traveling
+Going from one place to another.
+Friend words: similar in Portuguese
+voyaging →
+viajando
+Other similar words
+touring, journeying
+🚪
+handle
+The part that you hold to open or carry something; to deal with something.
+Friend words: similar in Portuguese
+manage →
+manejar
+manipulate →
+manipular
+Other similar words
+grip, knob
+😤
+hassled
+Annoyed by somebody again and again.
+Friend words: similar in Portuguese
+irritated →
+irritado
+Other similar words
+bothered, harassed
+💧
+trickled
+Moved slowly in a thin line of liquid.
+Friend words: similar in Portuguese
+flowed slowly →
+fluiu
+Other similar words
+dripped
+💪
+muscle
+A part of the body that makes you move.
+Friend words: similar in Portuguese
+muscle →
+músculo
+Other similar words
+strength
+🙇
+humble
+Not proud; not thinking that you are better than others.
+Friend words: similar in Portuguese
+humble →
+humilde
+modest →
+modesto
+simple →
+simples
+🐄
+cattleman
+A man who owns or takes care of cows.
+Friend words: similar in Portuguese
+rancher →
+rancheiro
+Other similar words
+cowboy, cattle farmer
+1️⃣
+single
+Only one; also, not married.
+Friend words: similar in Portuguese
+sole →
+só
+unique →
+único
+Other similar words
+unmarried
+🟣
+purple
+The color between red and blue.
+Friend words: similar in Portuguese
+violet →
+violeta
+lilac →
+lilás
+mauve →
+malva
+🎯
+rifle
+A long gun.
+Friend words: similar in Portuguese
+rifle →
+rifle
+carbine →
+carabina
+Other similar words
+long gun
+🛶
+paddling
+Moving a small boat with a short oar.
+Friend words: similar in Portuguese
+canoeing →
+canoagem
+Other similar words
+rowing
+🤒
+measles
+A disease with fever and red spots on the skin.
+Friend words: similar in Portuguese
+a viral infection →
+infecção viral
+Other similar words
+rubeola
+Be careful
+In English medicine, rubeola is measles (sarampo). “Rubéola” is rubella.
+🤭
+ticklish
+Laughing easily when somebody touches you; also, difficult to deal with.
+Friend words: similar in Portuguese
+sensitive to touch →
+sensível
+delicate →
+delicado
+⭕
+circling
+Moving around something, or drawing a circle around it.
+Friend words: similar in Portuguese
+circling →
+circulando
+Other similar words
+surrounding, going round
+🍾
+bottle
+A glass or plastic container for liquids.
+Friend words: similar in Portuguese
+flask →
+frasco
+Other similar words
+container
+🤝
+settlement
+An agreement that ends a dispute; also, a new place where people live.
+Friend words: similar in Portuguese
+colony →
+colônia
+resolution →
+resolução
+accord →
+acordo
+Other similar words
+agreement
+🔛
+toggle
+To change between two states, such as on and off.
+Friend words: similar in Portuguese
+alternate →
+alternar
+Other similar words
+switch
+🧪
+sample
+A small part that shows what the rest is like.
+Friend words: similar in Portuguese
+example →
+exemplo
+specimen →
+espécime
+portion →
+porção
+😷
+stifle
+To stop something, or to make it hard to breathe.
+Friend words: similar in Portuguese
+suffocate →
+sufocar
+suppress →
+suprimir
+repress →
+reprimir
+👶
+cradle
+A small bed for a baby.
+Similar words
+crib, baby’s bed
+🤏
+trifling
+Very small or not important.
+Friend words: similar in Portuguese
+trivial →
+trivial
+insignificant →
+insignificante
+minor →
+menor
+unbuckled
+Opened a belt or its metal part.
+Similar words
+unfastened, opened, released
+👨
+uncle
+The brother of your mother or father.
+Similar words
+your parent’s brother
+🐉
+fabled
+Famous from old stories.
+Friend words: similar in Portuguese
+legendary →
+lendário
+mythical →
+mítico
+fabulous →
+fabuloso
+🎩
+gentlemen
+Polite men; a polite word for a group of men.
+Friend words: similar in Portuguese
+cavaliers →
+cavalheiros
+Other similar words
+men, sirs
+Be careful
+“Cavaliers” is an old word. Say “gentlemen”.
+⭕
+encircle
+To make a circle around something.
+Friend words: similar in Portuguese
+circle →
+circular
+Other similar words
+surround, enclose
+🔺
+triangle
+A shape with three sides.
+Friend words: similar in Portuguese
+triangle →
+triângulo
+three-sided figure →
+figura
+🃏
+reshuffle
+To mix cards again, or to change the jobs in a team.
+Friend words: similar in Portuguese
+reorganize →
+reorganizar
+mix again →
+misturar
+Other similar words
+rearrange
+🥊
+competitive
+Wanting to win; with a lot of competition.
+Friend words: similar in Portuguese
+competitive →
+competitivo
+ambitious →
+ambicioso
+🏅
+competition
+An event where people try to win.
+Friend words: similar in Portuguese
+competition →
+competição
+tournament →
+torneio
+rivalry →
+rivalidade
+Other similar words
+contest
+🔁
+repeating
+Doing or saying something again.
+Friend words: similar in Portuguese
+repeating →
+repetindo
+reiterating →
+reiterando
+🔂
+repetitive
+Boring because the same thing happens many times.
+Friend words: similar in Portuguese
+repetitive →
+repetitivo
+monotonous →
+monótono
+🔂
+repetitious
+With too much repetition.
+Friend words: similar in Portuguese
+repetitive →
+repetitivo
+monotonous →
+monótono
+redundant →
+redundante
+😵
+hypnotize
+To put somebody in a state like sleep and influence the mind.
+Friend words: similar in Portuguese
+hypnotize →
+hipnotizar
+fascinate →
+fascinar
+Other similar words
+mesmerize
+🌀
+hypnotic
+Making you feel sleepy or unable to look away.
+Friend words: similar in Portuguese
+hypnotic →
+hipnótico
+magnetic →
+magnético
+Other similar words
+mesmerizing
+😵
+hypnosis
+A state like sleep in which a person can be influenced.
+Friend words: similar in Portuguese
+hypnosis →
+hipnose
+trance →
+transe
+🔩
+metal
+A hard, shiny material such as iron or gold.
+Friend words: similar in Portuguese
+metal →
+metal
+Other similar words
+iron, steel
+🤖
+metallic
+Made of metal, or like metal.
+Friend words: similar in Portuguese
+metallic →
+metálico
+made of metal →
+metal
+👆
+extremity
+The end of something; a hand or a foot.
+Friend words: similar in Portuguese
+extremity →
+extremidade
+limit →
+limite
+Other similar words
+end
+🌡️
+extreme
+Very great in degree; far from normal.
+Friend words: similar in Portuguese
+extreme →
+extremo
+radical →
+radical
+intense →
+intenso
+📍
+local
+From or in the area near you.
+Friend words: similar in Portuguese
+local →
+local
+regional →
+regional
+Other similar words
+nearby
+Be careful
+It is an adjective. For “um local”, say “a place”.
+🗺️
+locality
+A small area or place.
+Friend words: similar in Portuguese
+locality →
+localidade
+area →
+área
+district →
+distrito
+🍽️
+dining
+Eating dinner.
+Similar words
+eating, having dinner, supping
+🍲
+dinner
+The main meal of the day, usually in the evening.
+Similar words
+supper, evening meal
+🤪
+insanity
+The state of being mad; something very silly.
+Friend words: similar in Portuguese
+insanity →
+insanidade
+dementia →
+demência
+Other similar words
+madness
+🤯
+insane
+Mad; very silly or dangerous.
+Friend words: similar in Portuguese
+insane →
+insano
+demented →
+demente
+Other similar words
+crazy
+😊
+pleasant
+Nice, enjoyable or friendly.
+Friend words: similar in Portuguese
+agreeable →
+agradável
+Other similar words
+nice, enjoyable
+😌
+pleasing
+Giving pleasure.
+Friend words: similar in Portuguese
+pleasing →
+prazeroso
+agreeable →
+agradável
+satisfying →
+satisfatório
+🤔
+presume
+To think that something is true, without being sure.
+Friend words: similar in Portuguese
+presume →
+presumir
+suppose →
+supor
+Other similar words
+assume
+Be careful
+Here “assume” means “supor”, not “assumir”.
+🤔
+presumption
+Something that you believe is true, without proof.
+Friend words: similar in Portuguese
+presumption →
+presunção
+supposition →
+suposição
+Other similar words
+assumption
+📖
+defining
+Explaining the exact meaning of something.
+Friend words: similar in Portuguese
+defining →
+definindo
+specifying →
+especificando
+describing →
+descrevendo
+📖
+definition
+The explanation of the meaning of a word.
+Friend words: similar in Portuguese
+definition →
+definição
+explanation →
+explicação
+Other similar words
+meaning
+📜
+recitation
+The act of saying a poem or text from memory.
+Friend words: similar in Portuguese
+recitation →
+recitação
+declamation →
+declamação
+🗣️
+recite
+To say a poem or text from memory, for other people.
+Friend words: similar in Portuguese
+recite →
+recitar
+declaim →
+declamar
+🧐
+critic
+A person who gives opinions about films, books or art.
+Friend words: similar in Portuguese
+critic →
+crítico
+commentator →
+comentarista
+Other similar words
+reviewer
+Be careful
+It is a person. “Uma crítica” is a review or criticism.
+👎
+criticize
+To say what is bad about somebody or something.
+Friend words: similar in Portuguese
+criticize →
+criticar
+censure →
+censurar
+Other similar words
+find fault with
+📝
+critique
+A careful written opinion about a work.
+Friend words: similar in Portuguese
+critique →
+crítica
+analysis →
+análise
+evaluation →
+avaliação
+💊
+medicine
+Something that you take to get well; also, the work of doctors.
+Friend words: similar in Portuguese
+remedy →
+remédio
+medication →
+medicação
+drug →
+droga
+Be careful
+Medicine = medicina and also remédio.
+🩺
+medical
+About doctors, medicine and health.
+Friend words: similar in Portuguese
+medical →
+médico
+clinical →
+clínico
+Be careful
+It is an adjective. The person is “a doctor”.
+🌿
+medicinal
+Used to treat illness.
+Friend words: similar in Portuguese
+medicinal →
+medicinal
+therapeutic →
+terapêutico
+curative →
+curativo
+🏛️
+politics
+The activities of government and power.
+Friend words: similar in Portuguese
+politics →
+política
+government →
+governo
+Other similar words
+public affairs
+🗳️
+politician
+A person who works in politics.
+Friend words: similar in Portuguese
+politician →
+político
+senator →
+senador
+legislator →
+legislador
+📋
+policy
+A plan of action of a government or company.
+Friend words: similar in Portuguese
+policy →
+política
+strategy →
+estratégia
+plan →
+plano
+Be careful
+It is not “polícia” (police). An insurance policy is an “apólice”.
+👋
+resign
+To leave your job because you decided to.
+Friend words: similar in Portuguese
+renounce →
+renunciar
+abdicate →
+abdicar
+Other similar words
+quit, step down
+Be careful
+It usually means “pedir demissão”, not “resignar-se”.
+✍️
+signature
+Your name, written by you in your own way.
+Friend words: similar in Portuguese
+autograph →
+autógrafo
+Other similar words
+signed name
+Be careful
+It means “assinatura” of a name. For a magazine, say “subscription”.
+🗳️
+election
+An event where people vote to choose somebody.
+Friend words: similar in Portuguese
+election →
+eleição
+vote →
+voto
+Other similar words
+ballot
+✅
+elect
+To choose somebody by voting.
+Friend words: similar in Portuguese
+elect →
+eleger
+select →
+selecionar
+vote for →
+votar
+🚙
+vehicular
+About cars and other vehicles.
+Friend words: similar in Portuguese
+vehicular →
+veicular
+automotive →
+automotivo
+👨‍⚖️
+condemn
+To say strongly that something is wrong, or to give a punishment.
+Friend words: similar in Portuguese
+condemn →
+condenar
+censure →
+censurar
+denounce →
+denunciar
+👎
+condemnation
+The act of saying that something is very wrong.
+Friend words: similar in Portuguese
+condemnation →
+condenação
+censure →
+censura
+disapproval →
+desaprovação
+🎁
+benefit
+A good effect or an advantage.
+Friend words: similar in Portuguese
+benefit →
+benefício
+advantage →
+vantagem
+gain →
+ganho
+👍
+beneficial
+Having a good effect.
+Friend words: similar in Portuguese
+beneficial →
+benéfico
+advantageous →
+vantajoso
+favorable →
+favorável
+➗
+divide
+To separate into parts.
+Friend words: similar in Portuguese
+divide →
+dividir
+separate →
+separar
+Other similar words
+split
+➗
+division
+The act of dividing; one part of a group.
+Friend words: similar in Portuguese
+division →
+divisão
+separation →
+separação
+section →
+seção
+✨
+magic
+The power to do impossible things; tricks for a show.
+Friend words: similar in Portuguese
+magic →
+magia
+enchantment →
+encantamento
+Other similar words
+sorcery
+🎩
+magician
+A person who does magic tricks.
+Friend words: similar in Portuguese
+magician →
+mágico
+illusionist →
+ilusionista
+Other similar words
+sorcerer
+🏫
+college
+A place where you study after high school.
+Friend words: similar in Portuguese
+university →
+universidade
+higher education →
+educação
+Be careful
+It is not “colégio” (school).
+🤝
+collegial
+With work and responsibility shared between colleagues.
+Friend words: similar in Portuguese
+cooperative →
+cooperativo
+collaborative →
+colaborativo
+Other similar words
+friendly
+🛠️
+practical
+Useful in real life, not only in theory.
+Friend words: similar in Portuguese
+practical →
+prático
+functional →
+funcional
+pragmatic →
+pragmático
+Other similar words
+useful
+🎹
+practice
+To do something many times to get better; also, the activity itself.
+Friend words: similar in Portuguese
+practice →
+praticar
+train →
+treinar
+exercise →
+exercitar
+⏱️
+moment
+A very short time.
+Friend words: similar in Portuguese
+moment →
+momento
+instant →
+instante
+second →
+segundo
+🌍
+momentous
+Very important, because of its effects.
+Friend words: similar in Portuguese
+historic →
+histórico
+crucial →
+crucial
+important →
+importante
+Be careful
+It is not “momentâneo” (momentary).
+💭
+abstraction
+A general idea, not a real object.
+Friend words: similar in Portuguese
+abstraction →
+abstração
+concept →
+conceito
+general idea →
+ideia geral
+🌀
+abstract
+About ideas, not about real things.
+Friend words: similar in Portuguese
+abstract →
+abstrato
+theoretical →
+teórico
+conceptual →
+conceitual
+🧬
+biological
+About living things.
+Friend words: similar in Portuguese
+biological →
+biológico
+organic →
+orgânico
+natural →
+natural
+🌿
+biology
+The science of living things.
+Friend words: similar in Portuguese
+biology →
+biologia
+life science →
+ciência
+🔌
+electric
+Using or carrying electricity.
+Friend words: similar in Portuguese
+electric →
+elétrico
+Other similar words
+electrical, powered
+⚡
+electricity
+The energy used for light and machines.
+Friend words: similar in Portuguese
+electricity →
+eletricidade
+electric energy →
+energia elétrica
+current →
+corrente
+🤧
+allergy
+A bad reaction of the body to a food, animal or plant.
+Friend words: similar in Portuguese
+allergy →
+alergia
+hypersensitivity →
+hipersensibilidade
+🤧
+allergic
+Having an allergy.
+Friend words: similar in Portuguese
+allergic →
+alérgico
+hypersensitive →
+hipersensível
+♻️
+conserve
+To protect something, or to use little of it.
+Friend words: similar in Portuguese
+conserve →
+conservar
+preserve →
+preservar
+economize →
+economizar
+Other similar words
+save
+🌳
+conservation
+The protection of nature or of old things.
+Friend words: similar in Portuguese
+conservation →
+conservação
+preservation →
+preservação
+protection →
+proteção
+🧲
+magnetic
+Attracting iron, like a magnet.
+Friend words: similar in Portuguese
+magnetic →
+magnético
+attractive →
+atrativo
+🏖️
+tranquil
+Quiet and peaceful.
+Friend words: similar in Portuguese
+tranquil →
+tranquilo
+calm →
+calmo
+serene →
+sereno
+peaceful →
+pacífico
+🧘
+tranquility
+A quiet and peaceful state.
+Friend words: similar in Portuguese
+tranquility →
+tranquilidade
+calm →
+calma
+serenity →
+serenidade
+peace →
+paz
+📸
+photography
+The art or activity of taking photos.
+Friend words: similar in Portuguese
+photography →
+fotografia
+Be careful
+It is the art. One picture is “a photograph” or “a photo”.
+🖼️
+photograph
+A picture made with a camera.
+Friend words: similar in Portuguese
+photograph →
+fotografia
+photo →
+foto
+image →
+imagem
+Be careful
+The person with the camera is “a photographer” (fotógrafo).
+🌊
+recede
+To move back or become smaller.
+Friend words: similar in Portuguese
+retrocede →
+retroceder
+diminish →
+diminuir
+Other similar words
+retreat, go back
+📉
+recession
+A period when the economy of a country is weak.
+Friend words: similar in Portuguese
+recession →
+recessão
+economic crisis →
+crise econômica
+Other similar words
+slump
+🤕
+injurious
+Causing harm (formal).
+Friend words: similar in Portuguese
+noxious →
+nocivo
+prejudicial →
+prejudicial
+Other similar words
+harmful, damaging
+Be careful
+It is not only “injurioso” (insulting).
+🩹
+injury
+Damage to the body.
+Friend words: similar in Portuguese
+lesion →
+lesão
+trauma →
+trauma
+Other similar words
+wound
+Be careful
+It is not “injúria” (insult).
+🗳️
+democrat
+A person who believes in democracy.
+Friend words: similar in Portuguese
+democrat →
+democrata
+supporter of democracy →
+democracia
+Be careful
+With a capital D, it is a member of a US party.
+🗳️
+democracy
+A system where the people choose the government.
+Friend words: similar in Portuguese
+democracy →
+democracia
+government by the people →
+governo
+💉
+antidote
+A medicine that stops the effect of a poison.
+Friend words: similar in Portuguese
+antidote →
+antídoto
+remedy →
+remédio
+cure →
+cura
+👨‍👩‍👧‍👦
+community
+The people who live in one area or share something.
+Friend words: similar in Portuguese
+community →
+comunidade
+society →
+sociedade
+group →
+grupo
+🤝
+engage
+To take part in something, or to get somebody’s interest.
+Friend words: similar in Portuguese
+participate →
+participar
+involve →
+envolver
+attract →
+atrair
+Be careful
+“Engaged” often means “noivo” or “noiva”.
+😴
+inactive
+Not doing anything.
+Friend words: similar in Portuguese
+inactive →
+inativo
+passive →
+passivo
+sedentary →
+sedentário
+Other similar words
+idle
+📈
+resurgence
+The return of something that had disappeared.
+Friend words: similar in Portuguese
+resurgence →
+ressurgimento
+renaissance →
+renascença
+revival →
+revivescimento
+❗
+emphatic
+Said or done in a strong and clear way.
+Friend words: similar in Portuguese
+emphatic →
+enfático
+vigorous →
+vigoroso
+categorical →
+categórico
+Be careful
+It is not “empathetic” (empático).
+🗿
+immobile
+Not moving, or not able to move.
+Friend words: similar in Portuguese
+immobile →
+imóvel
+static →
+estático
+Other similar words
+motionless
+Be careful
+“Um imóvel” (a house or land) is “a property”.
+⚡
+energetic
+Full of energy.
+Friend words: similar in Portuguese
+energetic →
+enérgico
+active →
+ativo
+dynamic →
+dinâmico
+🙃
+nonsense
+Words or ideas with no meaning or that are silly.
+Friend words: similar in Portuguese
+absurdity →
+absurdo
+Other similar words
+foolishness, rubbish (UK)
+🦸‍♂️
+superman
+A man with much greater powers than normal.
+Friend words: similar in Portuguese
+superman →
+super-homem
+hero →
+herói
+💡
+understand
+To know the meaning of something.
+Friend words: similar in Portuguese
+comprehend →
+compreender
+Other similar words
+get, grasp
+🚔
+illegal
+Not allowed by law.
+Friend words: similar in Portuguese
+illegal →
+ilegal
+prohibited →
+proibido
+illicit →
+ilícito
+Other similar words
+unlawful
+🧅
+irritant
+Something that makes your skin or eyes hurt; also, an annoying thing.
+Friend words: similar in Portuguese
+irritant →
+irritante
+Other similar words
+annoyance
+💯
+definitely
+Without any doubt.
+Friend words: similar in Portuguese
+certainly →
+certamente
+absolutely →
+absolutamente
+without doubt →
+dúvida
+Be careful
+It is stronger than “definitivamente”: it means “com certeza”.
+📖
+foreword
+A short text at the start of a book.
+Friend words: similar in Portuguese
+preface →
+prefácio
+prologue →
+prólogo
+introduction →
+introdução
+🎯
+middle
+The center of something.
+Friend words: similar in Portuguese
+center →
+centro
+Other similar words
+midpoint, core
+📝
+prescription
+A paper from a doctor with the name of your medicine.
+Friend words: similar in Portuguese
+prescription →
+prescrição
+doctor’s order →
+ordem
+Be careful
+It means “receita médica”. A “receipt” is a “recibo”.
+🔎
+overview
+A short, general description.
+Friend words: similar in Portuguese
+summary →
+sumário
+synopsis →
+sinopse
+general view →
+visão geral
+🦠
+unsanitary
+Dirty and bad for your health.
+Friend words: similar in Portuguese
+insalubrious →
+insalubre
+unhygienic →
+anti-higiênico
+Other similar words
+dirty
+🌓
+semicircle
+Half of a circle.
+Friend words: similar in Portuguese
+semicircle →
+semicírculo
+half circle →
+círculo
+🚚
+transport
+To carry people or things to another place.
+Friend words: similar in Portuguese
+transport →
+transportar
+carry →
+carregar
+move →
+mover
+🤝
+cooperate
+To work together.
+Friend words: similar in Portuguese
+cooperate →
+cooperar
+collaborate →
+colaborar
+Other similar words
+help
+🔍
+distinguish
+To see the difference between two things.
+Friend words: similar in Portuguese
+distinguish →
+distinguir
+differentiate →
+diferenciar
+discern →
+discernir
+💰
+prosper
+To be successful, especially with money.
+Friend words: similar in Portuguese
+prosper →
+prosperar
+flourish →
+florescer
+Other similar words
+thrive
+👥
+convention
+A big meeting; also, a normal way of doing things.
+Friend words: similar in Portuguese
+convention →
+convenção
+congress →
+congresso
+conference →
+conferência
+custom →
+costume
+🎭
+misleading
+Giving a wrong idea.
+Friend words: similar in Portuguese
+false →
+falso
+confusing →
+confuso
+Other similar words
+deceptive
+Be careful
+“Deceptive” means “enganoso”, not “decepcionante”.
+🧺
+collects
+Brings things together.
+Friend words: similar in Portuguese
+collects →
+coleta
+accumulates →
+acumula
+Other similar words
+gathers
+🔕
+disable
+To stop something from working.
+Friend words: similar in Portuguese
+deactivate →
+desativar
+incapacitate →
+incapacitar
+Other similar words
+turn off
+🤩
+terrific
+Extremely good.
+Friend words: similar in Portuguese
+fantastic →
+fantástico
+excellent →
+excelente
+magnificent →
+magnífico
+Be careful
+It is not “terrível” or “terrífico”. It is a good thing!
+✉️
+envelope
+A paper cover for a letter.
+Friend words: similar in Portuguese
+envelope →
+envelope
+Other similar words
+cover
+🚗
+automobile
+A car.
+Friend words: similar in Portuguese
+automobile →
+automóvel
+car →
+carro
+vehicle →
+veículo
+💎
+expensive
+Costing a lot of money.
+Friend words: similar in Portuguese
+costly →
+custoso
+high-priced →
+preço
+Be careful
+It is not “expansivo” (outgoing).
+💍
+marrying
+Becoming somebody’s husband or wife.
+Friend words: similar in Portuguese
+uniting in matrimony →
+matrimônio
+Other similar words
+wedding
+🎢
+eventful
+Full of important or exciting events.
+Friend words: similar in Portuguese
+full of events →
+eventos
+memorable →
+memorável
+Other similar words
+busy
+Be careful
+It is not “eventual” (occasional).
+🤏
+tentative
+Not certain, or done without confidence.
+Friend words: similar in Portuguese
+provisional →
+provisório
+hesitant →
+hesitante
+Other similar words
+unsure
+Be careful
+It is not “tentativa” (attempt).
+🛡️
+immunity
+The body’s protection against a disease.
+Friend words: similar in Portuguese
+immunity →
+imunidade
+resistance →
+resistência
+protection →
+proteção
+🧐
+reviewer
+A person who writes opinions about books, films or products.
+Friend words: similar in Portuguese
+critic →
+crítico
+evaluator →
+avaliador
+💎
+rarity
+Something that is not common.
+Friend words: similar in Portuguese
+rarity →
+raridade
+curiosity →
+curiosidade
+🚶
+pedestrians
+People who are walking in the street.
+Friend words: similar in Portuguese
+pedestrians →
+pedestres
+Other similar words
+walkers
+🧅
+onion
+A round vegetable that can make you cry.
+Friend words: similar in Portuguese
+bulb vegetable →
+bulbo
+Other similar words
+shallot
+🧗
+adventurous
+Liking new and dangerous experiences.
+Friend words: similar in Portuguese
+adventurous →
+aventureiro
+audacious →
+audacioso
+intrepid →
+intrépido
+🔬
+researches
+Studies something carefully to learn new facts.
+Friend words: similar in Portuguese
+investigates →
+investiga
+studies →
+estuda
+examines →
+examina
+🏳️
+nation
+A country and its people.
+Friend words: similar in Portuguese
+nation →
+nação
+state →
+estado
+Other similar words
+country
+🙇
+courteous
+Polite and kind.
+Friend words: similar in Portuguese
+courteous →
+cortês
+gentle →
+gentil
+polite →
+polido
+Be careful
+Today, “gentle” usually means soft or calm. For “gentil”, say “kind”.
+🎯
+targeted
+Aimed at a special person, group or place.
+Friend words: similar in Portuguese
+directed at →
+dirigido
+selected →
+selecionado
+Other similar words
+aimed
+🎨
+creation
+The act of making something new, or the thing itself.
+Friend words: similar in Portuguese
+creation →
+criação
+invention →
+invenção
+production →
+produção
+⚠️
+cautious
+Careful to avoid danger.
+Friend words: similar in Portuguese
+cautious →
+cauteloso
+prudent →
+prudente
+Other similar words
+careful
+👨‍👩‍👧
+family
+Parents, children and other relatives.
+Friend words: similar in Portuguese
+family →
+família
+Other similar words
+relatives, household
+🚀
+ambition
+A strong wish to have success.
+Friend words: similar in Portuguese
+ambition →
+ambição
+aspiration →
+aspiração
+objective →
+objetivo
+🔗
+relational
+About the way that things or people are connected.
+Friend words: similar in Portuguese
+relational →
+relacional
+connected →
+conectado
+relative →
+relativo
+🤦
+careless
+Not giving enough attention to what you do.
+Friend words: similar in Portuguese
+negligent →
+negligente
+imprudent →
+imprudente
+inattentive →
+desatento
+🙏
+profess
+To say openly that you feel or believe something.
+Friend words: similar in Portuguese
+profess →
+professar
+declare →
+declarar
+affirm →
+afirmar
 
 ## recordings
 us/about.wav f552ce0b19a8

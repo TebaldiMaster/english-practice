@@ -70,6 +70,13 @@ button:disabled,input:disabled,textarea:disabled{cursor:default;opacity:.75}
 .watch ul{margin:0;padding-left:1.2em}
 .word{font-size:28px;line-height:1.2}
 .ask{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 16px}.ask .word,.listen{margin:0}.listen{align-items:center}
+.named{justify-content:flex-start;flex-wrap:nowrap}
+.info{flex:none;width:44px;padding:0;border-radius:50%;font:italic 700 22px/1 Georgia,serif}
+#info{width:min(440px,calc(100% - 32px));max-height:calc(100dvh - 32px);overflow:auto;padding:0;border:2px solid var(--line);border-radius:18px;background:var(--card);color:var(--ink)}
+#info::backdrop{background:#000a}
+#info form{padding:24px}#info h2{margin:0 0 4px;font-size:32px}#info h3{margin:16px 0 4px;font-size:16px}
+#info ul{margin:0;padding-left:1.2em}#info b{color:var(--ok)}#info form>button{margin-top:20px;width:100%}
+.picture{font-size:104px;line-height:1.2;text-align:center}
 .sounds{display:grid;gap:8px;flex:1 1 100%}.sounds .row{align-items:center;margin:0}.sounds span{min-width:72px}
 .stress{align-items:center;margin:0}
 .stress:empty{display:none}
@@ -117,6 +124,7 @@ footer{font-size:14px;margin-top:20px}
 <header><nav id="nav" aria-label="Exercises"></nav></header>
 <main id="main"></main>
 <div id="sheet"></div>
+<dialog id="info" aria-labelledby="info-word"><form method="dialog"><div></div><button>Close</button></form></dialog>
 <script>
 {
 // --- logic (tested by test.mjs)
@@ -227,6 +235,388 @@ const given=(a,alts)=>a.p?`/${a.p.join('')}/`:alts&&a.v?`${a.v}${a.k==null?'':` 
 // rules: "preposition: main idea" then "use → examples". quiz: "sentence # explanation". drill: "phrase", with "# choices" when they differ.
 const NONE='no preposition',TOWARDS='towards / toward';
 const lines=s=>s.trim().split('\n').map(x=>x.trim());
+// The information pop-up of each word in the syllabification lists: "word | picture, or - | meaning | similar words | be careful".
+// "indolent=indolente" is a friend word: the English word looks like the Portuguese one.
+const WORD_INFO=Object.fromEntries(lines(`
+napkin | 🍽️ | a piece of cloth or paper to clean your mouth when you eat | serviette
+pencil | ✏️ | a tool to write or draw, with gray graphite inside | crayon | It is not a “pincel” (paintbrush).
+fidget | - | to move your hands or feet all the time because you are nervous or bored | be restless, be agitated=agitado
+picnic | 🧺 | a meal that you eat outside, for example in a park | picnic=piquenique, outdoor meal
+contest | 🏆 | an event where people try to win a prize | competition=competição, tournament=torneio | As a verb, contest = contestar.
+bandit | - | a person who robs people, usually in a group | bandit=bandido, thief, robber, criminal=criminoso
+atlas | 🗺️ | a book of maps | atlas=atlas, book of maps=mapas
+invented | 💡 | made something new for the first time | invented=inventado, created=criado
+insult | 🤬 | to say something rude to a person; also the rude words | insult=insulto, offend=ofender, offense=ofensa
+plastic | 🥤 | a light material used for bottles and bags | plastic=plástico, synthetic material=sintético
+sandwich | 🥪 | two pieces of bread with food between them | sandwich=sanduíche, sub
+hundred | 💯 | the number 100 | one hundred, a century (100 years)
+monster | 👹 | a big and frightening creature in stories | monster=monstro, creature=criatura, beast=besta
+trumpet | 🎺 | a metal musical instrument that you blow | trumpet=trompete, horn
+insect | 🐞 | a small animal with six legs | insect=inseto, bug
+fantastic | 🤩 | extremely good | fantastic=fantástico, excellent=excelente, marvelous=maravilhoso, wonderful
+splendid | 🌟 | very beautiful or very good | splendid=esplêndido, magnificent=magnífico, excellent=excelente
+cactus | 🌵 | a desert plant with sharp points | cactus=cacto, desert plant=planta
+magnet | 🧲 | an object that attracts iron | magnet=magneto, lodestone
+canyon | 🏜️ | a deep valley with high walls of rock | canyon=cânion, valley=vale, gorge
+actress | 🎭 | a woman who acts in films or plays | actress=atriz, performer, star
+quintet | 🎻 | a group of five musicians, or music for five | quintet=quinteto, group of five=grupo
+kidnap | - | to take a person away by force and ask for money | abduct, seize, sequester=sequestrar | “Sequester” is formal. In everyday English, say “kidnap”.
+locker | 🔐 | a small cupboard with a lock, at a school or gym | cabinet, storage box
+pumpkin | 🎃 | a big round orange vegetable | squash, gourd
+subtract | ➖ | to take one number away from another | subtract=subtrair, deduct=deduzir, take away
+frantic | 😱 | very worried or in a great hurry, without control | frantic=frenético, desperate=desesperado, hysterical=histérico
+lazy | 🦥 | not wanting to work or be active | indolent=indolente, inactive=inativo, idle
+photo | 📷 | a picture made with a camera | photo=foto, image=imagem, picture
+freebie | 🎁 | a small thing that you get for free | gift, free sample, giveaway
+ego | 😎 | your opinion of how good or important you are | ego=ego, self-esteem=autoestima, pride
+ivy | 🌿 | a green plant that climbs up walls | climbing plant=planta, vine
+hobo | 🎒 | an old word for a poor person who travels and has no home | vagabond=vagabundo, vagrant, tramp | This word can offend. Today, say “a homeless person”.
+tepee | ⛺ | a tall tent shaped like a cone, used by some Native Americans | tent=tenda, tipi
+decay | 🍂 | to be slowly destroyed by natural causes | decompose=decompor, deteriorate=deteriorar, decline=declinar, rot
+spicy | 🌶️ | with a strong, hot taste | piquant=picante, hot, peppery | Piquant is formal. In everyday English, say “spicy” or “hot”.
+slowly | 🐢 | not fast | gradually=gradualmente, without hurry, at a low speed
+payee | 💵 | the person who receives a payment | beneficiary=beneficiário, recipient, receiver=recebedor | Recipient is a person here, not a “recipiente” (container).
+gravy | 🍗 | a brown sauce made from meat juices | meat sauce, juices | It is not “grave” or “gravar”.
+zero | 0️⃣ | the number 0 | zero=zero, nothing, nil (UK)
+pastry | 🥐 | dough of flour and fat, or a sweet cake made with it | tart=torta, pie, small cake | It is not “pasta” (macarrão).
+solo | 🎤 | done by one person alone | solo=solo, individual=individual, alone | It is not “solo” (soil, ground).
+cocoa | ☕ | brown powder used to make chocolate, or a hot drink | cacao=cacau, hot chocolate=chocolate | It is not “coco” (coconut).
+slimy | 🐌 | wet, soft and unpleasant to touch | viscous=viscoso, slippery, sticky
+cutie | 🥰 | a cute, attractive person, child or animal | sweetheart, darling, adorable person=adorável
+reply | ↩️ | to answer, or an answer | respond=responder, response=resposta, answer
+halo | 😇 | a ring of light around the head of an angel | halo=halo, aureole=auréola, ring of light
+repay | 💸 | to give back money that you borrowed | reimburse=reembolsar, compensate=compensar, pay back
+shady | 🌳 | with little sun, because something blocks the light | shadowy, sheltered, dark | A shady person is dishonest (suspeito).
+deny | 🙅 | to say that something is not true, or to refuse something | negate=negar, refuse=recusar, contradict=contradizer
+veto | 🚫 | to officially refuse to allow something | veto=vetar, prohibit=proibir, reject=rejeitar
+tasty | 😋 | with a very good taste | delicious=delicioso, appetizing=apetitoso, savory=saboroso
+below | ⬇️ | in a lower place than something | under, beneath, inferior to=inferior
+trophy | 🏆 | a cup or other prize for the winner | trophy=troféu, prize=prêmio, cup=copa
+basement | 🏚️ | the part of a building under the ground | cellar, subterranean floor=subterrâneo
+obese | - | very fat, in a way that is bad for your health | obese=obeso, overweight
+statement | 📢 | something that you say or write clearly | declaration=declaração, affirmation=afirmação, announcement=anúncio
+obscene | 🔞 | shocking and offensive, usually about sex | obscene=obsceno, indecent=indecente, vulgar=vulgar
+hateful | 😡 | very unkind, or full of hate | odious=odioso, detestable=detestável, nasty
+athlete | 🏃 | a person who is very good at a sport | athlete=atleta, sportsperson
+lively | 🎉 | full of life and energy | animated=animado, energetic=enérgico, active=ativo, vivacious=vivaz
+decode | 🕵️ | to find the meaning of a secret message or code | decode=decodificar, decipher=decifrar, interpret=interpretar
+enshrine | 📜 | to keep something in a special, protected place or law | preserve=preservar, consecrate=consagrar, protect=proteger
+lonely | 😔 | sad because you are alone | solitary=solitário, isolated=isolado, alone
+gluing | - | joining things with glue | sticking, adhering=aderindo, joining=juntando
+misquote | 💬 | to repeat somebody’s words with mistakes | cite incorrectly=citar, distort=distorcer
+release | 🕊️ | to let somebody or something go free | liberate=liberar, free, let go
+astute | 🦊 | quick to understand a situation and use it well | astute=astuto, perspicacious=perspicaz, intelligent=inteligente, clever
+salesman | 💼 | a man whose job is to sell things | seller, vendor=vendedor, sales representative=representante
+misused | ⚠️ | used in the wrong way | abused=abusado, used incorrectly=incorretamente
+mudslide | ⛰️ | a lot of wet earth that falls down a hill | landslide, avalanche of mud=avalanche
+forsake | 👋 | to leave a person or thing for ever (formal) | abandon=abandonar, renounce=renunciar, desert=desertar
+received | 📬 | got something that was sent or given | received=recebido, obtained=obtido, accepted=aceito
+supremely | 👑 | extremely; more than all others | supremely=supremamente, extremely=extremamente, completely=completamente
+online | 🌐 | connected to the internet | connected=conectado, on the internet=internet
+bridegroom | 🤵 | a man on his wedding day | groom, future husband=futuro
+midwife | 👶 | a person whose job is to help women when babies are born | birth attendant, obstetric nurse=obstétrica
+dispute | 🗣️ | a serious disagreement | dispute=disputa, conflict=conflito, controversy=controvérsia, argument
+compote | 🍑 | fruit cooked with sugar | compote=compota, fruit dessert=fruta
+excitement | 🤩 | the feeling of being happy and full of energy | enthusiasm=entusiasmo, euphoria=euforia, animation=animação | “I’m excited” = estou animado. It is not about sex here.
+dislocate | 🦴 | to move a bone out of its normal place | dislocate=deslocar, displace, put out of joint
+compete | 🏁 | to try to win against other people | compete=competir, rival=rivalizar, contend
+ownership | 🔑 | the fact of having something that is yours | possession=posse, proprietorship=propriedade, title=título
+throughout | 🔄 | in every part of a place, or during all of a time | during all of=durante, everywhere in, all through
+awful | 🤢 | very bad | horrible=horrível, terrible=terrível, dreadful
+eyebrows | 🤨 | the lines of hair above your eyes | brows
+ointment | 🧴 | a soft cream that you put on your skin as medicine | unguent=unguento, cream=creme, balm=bálsamo
+cautiousness | 🚧 | the quality of being careful to avoid danger | caution=cautela, prudence=prudência, care
+howling | 🐺 | making a long, loud cry, like a wolf | howling=uivando, crying, wailing
+weighty | 🏋️ | heavy, or very important and serious | important=importante, serious=sério, ponderous, heavy
+afterthought | 💭 | something that you think of or add later | later addition=adição, postscript=pós-escrito, second thought
+roughly | - | not exactly | approximately=aproximadamente, more or less, about | It can also mean “in a violent way”.
+receipt | 🧾 | a paper that shows what you paid | receipt=recibo, proof of purchase=prova | It is not “receita” (recipe, or prescription).
+boastful | 🦚 | talking too much about how good you are | arrogant=arrogante, vain=vaidoso, bragging
+rooster | 🐓 | an adult male chicken | cock (UK), male chicken
+cheapskate | 🤑 | a person who hates to spend money | miser, avaricious person=avarento, penny-pincher
+undergoes | 🏥 | experiences something difficult or a change | experiences=experimenta, suffers=sofre, goes through
+wooden | 🚪 | made of wood | made of timber, ligneous=lenhoso | Ligneous is a word of botany. In everyday English, say “wooden”.
+between | ↔️ | in the space or time that separates two things | in the middle of=meio, amid
+rainfall | 🌧️ | the amount of rain that falls | precipitation=precipitação, rain
+greatest | 🥇 | the best, the biggest or the most important | maximum=máximo, supreme=supremo, best, biggest
+mischief | 😈 | bad behavior of children that is not very serious | naughtiness, misbehavior, trouble
+spraying | 💦 | sending out liquid in very small drops | vaporizing=vaporizando, sprinkling, misting
+deathlike | 💀 | similar to death | cadaverous=cadavérico, mortal=mortal, deathly
+friendship | 🤝 | the relationship between friends | amity=amizade, camaraderie=camaradagem | Amity is formal. In everyday English, say “friendship”.
+sleighing | 🛷 | traveling over snow in a sleigh | sledding, riding on snow
+fruitful | 🍇 | producing good results, or a lot of fruit | productive=produtivo, fertile=fértil, successful
+fewest | 📉 | the smallest number of something | minimum number of=mínimo, least
+keystroke | ⌨️ | one press of a key on a keyboard | key press, tap
+argument | 🗯️ | a conversation where people disagree and get angry | dispute=disputa, discussion=discussão, quarrel | It can also mean “argumento” (a reason).
+artistic | 🎨 | good at art, or about art | artistic=artístico, creative=criativo, imaginative=imaginativo
+burglar | 🏠 | a person who enters a building to steal | thief, robber, intruder=intruso
+perspiration | 😓 | the liquid that comes out of your skin when you are hot | perspiration=perspiração, transpiration=transpiração, sweat
+erratic | 🎢 | not regular; impossible to predict | irregular=irregular, inconstant=inconstante, unpredictable=imprevisível | It is not “errado” (wrong).
+admirer | 😍 | a person who likes or respects somebody very much | admirer=admirador, fan=fã, devotee=devoto
+circumvent | 🚧 | to find a way around a rule or a problem | evade=evadir, avoid=evitar, go around
+surname | 📛 | the name that you share with your family | last name, family name=família | It means “sobrenome”. A “nickname” is an “apelido”.
+tornado | 🌪️ | a very strong wind that turns in a circle | tornado=tornado, cyclone=ciclone, twister
+format | 📄 | the way that something is organized or presented | format=formato, structure=estrutura, form=forma
+terrain | 🏞️ | an area of land and how it looks | terrain=terreno, territory=território, land
+firmly | ✊ | in a strong way that does not move or change | firmly=firmemente, solidly=solidamente, strongly
+absurd | 🤪 | completely silly or not logical | absurd=absurdo, ridiculous=ridículo, illogical=ilógico
+urgently | 🚨 | in a way that needs action now | urgently=urgentemente, immediately=imediatamente
+sulfur | 🌋 | a yellow chemical element with a bad smell when it burns | brimstone | Portuguese has “sulfúrico” and “sulfato” from the same word.
+erroneous | ❌ | wrong (formal) | erroneous=errôneo, incorrect=incorreto, false=falso, mistaken
+cigarette | 🚬 | a thin paper tube with tobacco that people smoke | cigarette=cigarro, smoke | It is not a “cigar” (charuto).
+murmur | 🤫 | to speak in a very low voice | murmur=murmurar, whisper, mutter
+stirring | 🥄 | moving a liquid in circles with a spoon; also, causing strong emotion | mixing=misturando, agitating=agitando, emotional=emocionante
+herder | 🐑 | a person who takes care of a group of animals | pastor=pastor, shepherd | In everyday English, “pastor” is a church leader.
+curtain | 🎭 | a cloth that covers a window or a stage | curtain=cortina, drape
+squirming | 🐛 | moving your body from side to side | twisting, contorting=contorcendo, wriggling
+virtual | 🥽 | made by a computer, not physical | virtual=virtual, digital=digital, simulated=simulado
+charmer | 😉 | a person who uses charm to please others | seducer=sedutor, enchanter=encantador, flatterer
+enormous | 🐘 | very, very big | enormous=enorme, gigantic=gigantesco, immense=imenso, huge
+immortal | 🧛 | living for ever | immortal=imortal, eternal=eterno, undying
+uncertainty | 🤷 | the state of not being sure | uncertainty=incerteza, doubt=dúvida, indecision=indecisão
+extended | 📏 | made longer | extended=estendido, prolonged=prolongado, amplified=ampliado
+stopping | 🛑 | not continuing | ceasing=cessando, interrupting=interrompendo, ending
+stutter | 😬 | to repeat sounds when you speak, without wanting to | stammer, speak with hesitation=hesitação
+sincerely | ✉️ | in an honest way; also used to end a formal letter | sincerely=sinceramente, honestly=honestamente, truly
+typhoid | 🦠 | a serious disease from dirty food or water | typhoid fever=febre tifoide
+sluggishly | 🐌 | in a very slow way, with little energy | lethargically=letargicamente, slowly, lazily
+important | ❗ | with great value or a big effect | important=importante, significant=significativo, essential=essencial
+permitted | ✅ | allowed | permitted=permitido, authorized=autorizado, allowed
+forgotten | 🤔 | not remembered | omitted=omitido, abandoned=abandonado, unremembered
+starvation | - | suffering or death because there is no food | famine=fome, extreme hunger=extrema
+substantial | 📦 | large in size, value or importance | substantial=substancial, considerable=considerável, large
+readmitted | 🚪 | allowed to enter a place again | readmitted=readmitido, accepted again=aceito
+bookworm | 📚 | a person who loves to read | avid reader=ávido, book lover
+seamstress | 🧵 | a woman whose job is to sew clothes | dressmaker, needlewoman
+kidnapped | - | taken away by force | abducted, sequestered=sequestrado, captured=capturado
+starring | ⭐ | with a famous actor in the main role | in the principal role=principal, playing the lead, featuring
+imprinted | 🐾 | marked by pressing, or fixed in the memory | imprinted=impresso, marked=marcado, engraved=gravado
+astonished | 😲 | very surprised | surprised=surpreso, stupefied=estupefato, amazed
+discussed | 💬 | talked about something with other people | debated=debatido, talked about, examined=examinado | It is a calm conversation. To fight with words is “to argue”.
+splitting | ✂️ | dividing into parts | dividing=dividindo, separating=separando, breaking
+fitness | 💪 | the condition of being healthy and strong | good physical condition=condição física, health
+madness | 🤯 | the state of being mad; very silly behavior | insanity=insanidade, dementia=demência, craziness
+gladden | 😊 | to make somebody happy | please, content=contentar, cheer up
+shipment | 🚢 | goods that are sent from one place to another | cargo=carga, consignment=consignação, freight=frete
+presentation | 📊 | a talk where you show information to a group | presentation=apresentação, exposition=exposição, talk
+hiccupped | - | made a sudden sound from the throat, again and again | had the hiccups, had a spasm=espasmo
+purring | 🐱 | making the low, soft sound of a happy cat | vibrating softly=vibrando, humming
+radios | 📻 | machines that receive sound programs | radios=rádios, receivers=receptores
+diskette | 💾 | an old, flat object to save computer files | diskette=disquete, floppy disk=disco
+virtuous | 😇 | with very good moral behavior | virtuous=virtuoso, moral=moral, honest=honesto
+rodeos | 🤠 | shows where cowboys ride wild horses and bulls | rodeos=rodeios, cowboy competitions=competições
+possessed | 🔑 | had or owned something | possessed=possuído, owned, had | A possessed person is controlled by a spirit (possesso).
+misbehavior | 😈 | bad behavior | indiscipline=indisciplina, bad conduct=conduta, mischief
+superheroes | 🦸 | characters in stories with special powers | superheroes=super-heróis, heroes=heróis
+undertaking | 🏗️ | a big or difficult job or project | project=projeto, enterprise, task=tarefa
+bereavement | 🕯️ | the death of a person that you love, and the sad time after it | loss, mourning, grief
+midwives | 👶 | people whose job is to help women when babies are born | birth attendants, obstetric nurses=obstétricas
+written | ✍️ | put on paper or a screen in words | written=escrito, in text=texto, noted=anotado
+neighborhood | 🏘️ | a part of a town where people live | district=distrito, residential area=área residencial, community=comunidade
+buddies | 👬 | good friends (informal) | companions=companheiros, comrades=camaradas, pals
+microscope | 🔬 | an instrument that makes very small things look big | microscope=microscópio, optical instrument=instrumento óptico
+repulsion | 🤮 | a very strong feeling of dislike | repulsion=repulsa, aversion=aversão, disgust | Disgust means “nojo”, not “desgosto” (sorrow).
+monkeys | 🐒 | animals with long tails that climb trees | primates=primatas, apes
+Middleville | 🏙️ | the name of a town, as in Middleville, Michigan | a small town
+mutation | 🧬 | a change in the genes of a living thing | mutation=mutação, alteration=alteração, transformation=transformação
+sealant | 🧴 | a material that closes holes so that air or water cannot pass | sealant=selante, silicone=silicone, filler
+furious | 😠 | extremely angry | furious=furioso, enraged=enraivecido, very angry
+couches | 🛋️ | long, soft seats for two or more people | sofas=sofás, settees
+inventor | 👨‍🔬 | a person who creates new things | inventor=inventor, creator=criador
+wisdom | 🦉 | good judgment that comes from experience | sapience=sapiência, prudence=prudência, knowledge
+infatuated | 😍 | with a strong but usually short love for somebody | passionate about=apaixonado, obsessed=obcecado, in love | It is not “enfatuado” (vain).
+unkindest | 💔 | the most cruel | most cruel=cruel, meanest, harshest
+about | ℹ️ | on the subject of; also, not exactly | concerning=concernente, approximately=aproximadamente, regarding
+preparatory | 📝 | done to get ready for something | preparatory=preparatório, preliminary=preliminar, introductory=introdutório
+mountain | ⛰️ | a very high hill | mountain=montanha, mount=monte, peak=pico
+kitten | 🐱 | a very young cat | baby cat, kitty
+cemetery | ⚰️ | a place where dead people are buried | cemetery=cemitério, necropolis=necrópole, graveyard
+mischievous | 😜 | liking to play tricks on people | naughty, playful, malicious=malicioso | “Malicious” is stronger: it wants to hurt people.
+easily | 👌 | with no difficulty | facilely=facilmente, without difficulty=dificuldade, simply=simplesmente | “Facilely” is rare. In everyday English, say “easily”.
+engineer | 👷 | a person who designs machines, roads or buildings | engineer=engenheiro, designer, technician=técnico
+vehicle | 🚗 | a car, bus, truck or other machine that carries people or things | vehicle=veículo, means of transport=transporte, automobile=automóvel
+galloping | 🐎 | running fast, like a horse | galloping=galopando, racing, running
+welcome | 🤗 | a word to greet a person who arrives | greeting, reception=recepção
+porpoises | 🐬 | sea animals similar to small dolphins | small cetaceans=cetáceos, sea mammals=mamíferos
+applicable | ✔️ | that can be used in a situation | applicable=aplicável, relevant=relevante, appropriate=apropriado
+representative | 🙋 | a person who speaks or acts for a group | representative=representante, delegate=delegado, agent=agente | Delegate is not a police “delegado”.
+natural | 🌱 | from nature, not made by people | natural=natural, organic=orgânico, pure=puro
+mathematic | ➗ | about numbers and calculation; “mathematical” is more common | mathematical=matemático, numerical=numérico
+diagram | 📐 | a simple drawing that explains something | diagram=diagrama, graphic=gráfico, scheme=esquema
+persecute | - | to treat people badly because of their religion, race or ideas | persecute=perseguir, oppress=oprimir, maltreat=maltratar | To run after somebody is “to chase” or “to pursue”.
+discovery | 🔭 | the act of finding something for the first time | discovery=descoberta, revelation=revelação, finding
+imaginary | 🦄 | existing only in the mind | imaginary=imaginário, fictitious=fictício, unreal=irreal
+invisible | 👻 | that nobody can see | invisible=invisível, imperceptible=imperceptível, unseen
+wonderful | 🌈 | extremely good | marvelous=maravilhoso, fantastic=fantástico, excellent=excelente
+sophomore | 🎓 | a student in the second year of high school or college (US) | second-year student=estudante
+melody | 🎵 | the notes of a song; a tune | melody=melodia, tune, air=ária
+deliberately | 🎯 | on purpose, not by accident | deliberately=deliberadamente, intentionally=intencionalmente, on purpose=propósito
+symphony | 🎼 | a long piece of music for an orchestra | symphony=sinfonia, orchestral composition=composição orquestral
+traveling | ✈️ | going from one place to another | voyaging=viajando, touring, journeying
+handle | 🚪 | the part that you hold to open or carry something; to deal with something | grip, knob, manage=manejar, manipulate=manipular
+hassled | 😤 | annoyed by somebody again and again | bothered, irritated=irritado, harassed
+trickled | 💧 | moved slowly in a thin line of liquid | dripped, flowed slowly=fluiu
+muscle | 💪 | a part of the body that makes you move | muscle=músculo, strength
+humble | 🙇 | not proud; not thinking that you are better than others | humble=humilde, modest=modesto, simple=simples
+cattleman | 🐄 | a man who owns or takes care of cows | rancher=rancheiro, cowboy, cattle farmer
+single | 1️⃣ | only one; also, not married | sole=só, unique=único, unmarried
+purple | 🟣 | the color between red and blue | violet=violeta, lilac=lilás, mauve=malva
+rifle | 🎯 | a long gun | rifle=rifle, long gun, carbine=carabina
+paddling | 🛶 | moving a small boat with a short oar | rowing, canoeing=canoagem
+measles | 🤒 | a disease with fever and red spots on the skin | rubeola, a viral infection=infecção viral | In English medicine, rubeola is measles (sarampo). “Rubéola” is rubella.
+ticklish | 🤭 | laughing easily when somebody touches you; also, difficult to deal with | sensitive to touch=sensível, delicate=delicado
+circling | ⭕ | moving around something, or drawing a circle around it | circling=circulando, surrounding, going round
+bottle | 🍾 | a glass or plastic container for liquids | flask=frasco, container
+settlement | 🤝 | an agreement that ends a dispute; also, a new place where people live | agreement, colony=colônia, resolution=resolução, accord=acordo
+toggle | 🔛 | to change between two states, such as on and off | alternate=alternar, switch
+sample | 🧪 | a small part that shows what the rest is like | example=exemplo, specimen=espécime, portion=porção
+stifle | 😷 | to stop something, or to make it hard to breathe | suffocate=sufocar, suppress=suprimir, repress=reprimir
+cradle | 👶 | a small bed for a baby | crib, baby’s bed
+trifling | 🤏 | very small or not important | trivial=trivial, insignificant=insignificante, minor=menor
+unbuckled | - | opened a belt or its metal part | unfastened, opened, released
+uncle | 👨 | the brother of your mother or father | your parent’s brother
+fabled | 🐉 | famous from old stories | legendary=lendário, mythical=mítico, fabulous=fabuloso
+gentlemen | 🎩 | polite men; a polite word for a group of men | cavaliers=cavalheiros, men, sirs | “Cavaliers” is an old word. Say “gentlemen”.
+encircle | ⭕ | to make a circle around something | circle=circular, surround, enclose
+triangle | 🔺 | a shape with three sides | triangle=triângulo, three-sided figure=figura
+reshuffle | 🃏 | to mix cards again, or to change the jobs in a team | reorganize=reorganizar, rearrange, mix again=misturar
+competitive | 🥊 | wanting to win; with a lot of competition | competitive=competitivo, ambitious=ambicioso
+competition | 🏅 | an event where people try to win | competition=competição, contest, tournament=torneio, rivalry=rivalidade
+repeating | 🔁 | doing or saying something again | repeating=repetindo, reiterating=reiterando
+repetitive | 🔂 | boring because the same thing happens many times | repetitive=repetitivo, monotonous=monótono
+repetitious | 🔂 | with too much repetition | repetitive=repetitivo, monotonous=monótono, redundant=redundante
+hypnotize | 😵 | to put somebody in a state like sleep and influence the mind | hypnotize=hipnotizar, fascinate=fascinar, mesmerize
+hypnotic | 🌀 | making you feel sleepy or unable to look away | hypnotic=hipnótico, magnetic=magnético, mesmerizing
+hypnosis | 😵 | a state like sleep in which a person can be influenced | hypnosis=hipnose, trance=transe
+metal | 🔩 | a hard, shiny material such as iron or gold | metal=metal, iron, steel
+metallic | 🤖 | made of metal, or like metal | metallic=metálico, made of metal=metal
+extremity | 👆 | the end of something; a hand or a foot | extremity=extremidade, limit=limite, end
+extreme | 🌡️ | very great in degree; far from normal | extreme=extremo, radical=radical, intense=intenso
+local | 📍 | from or in the area near you | local=local, regional=regional, nearby | It is an adjective. For “um local”, say “a place”.
+locality | 🗺️ | a small area or place | locality=localidade, area=área, district=distrito
+dining | 🍽️ | eating dinner | eating, having dinner, supping
+dinner | 🍲 | the main meal of the day, usually in the evening | supper, evening meal
+insanity | 🤪 | the state of being mad; something very silly | insanity=insanidade, dementia=demência, madness
+insane | 🤯 | mad; very silly or dangerous | insane=insano, demented=demente, crazy
+pleasant | 😊 | nice, enjoyable or friendly | agreeable=agradável, nice, enjoyable
+pleasing | 😌 | giving pleasure | pleasing=prazeroso, agreeable=agradável, satisfying=satisfatório
+presume | 🤔 | to think that something is true, without being sure | presume=presumir, suppose=supor, assume | Here “assume” means “supor”, not “assumir”.
+presumption | 🤔 | something that you believe is true, without proof | presumption=presunção, supposition=suposição, assumption
+defining | 📖 | explaining the exact meaning of something | defining=definindo, specifying=especificando, describing=descrevendo
+definition | 📖 | the explanation of the meaning of a word | definition=definição, explanation=explicação, meaning
+recitation | 📜 | the act of saying a poem or text from memory | recitation=recitação, declamation=declamação
+recite | 🗣️ | to say a poem or text from memory, for other people | recite=recitar, declaim=declamar
+critic | 🧐 | a person who gives opinions about films, books or art | critic=crítico, reviewer, commentator=comentarista | It is a person. “Uma crítica” is a review or criticism.
+criticize | 👎 | to say what is bad about somebody or something | criticize=criticar, censure=censurar, find fault with
+critique | 📝 | a careful written opinion about a work | critique=crítica, analysis=análise, evaluation=avaliação
+medicine | 💊 | something that you take to get well; also, the work of doctors | remedy=remédio, medication=medicação, drug=droga | Medicine = medicina and also remédio.
+medical | 🩺 | about doctors, medicine and health | medical=médico, clinical=clínico | It is an adjective. The person is “a doctor”.
+medicinal | 🌿 | used to treat illness | medicinal=medicinal, therapeutic=terapêutico, curative=curativo
+politics | 🏛️ | the activities of government and power | politics=política, government=governo, public affairs
+politician | 🗳️ | a person who works in politics | politician=político, senator=senador, legislator=legislador
+policy | 📋 | a plan of action of a government or company | policy=política, strategy=estratégia, plan=plano | It is not “polícia” (police). An insurance policy is an “apólice”.
+resign | 👋 | to leave your job because you decided to | renounce=renunciar, abdicate=abdicar, quit, step down | It usually means “pedir demissão”, not “resignar-se”.
+signature | ✍️ | your name, written by you in your own way | autograph=autógrafo, signed name | It means “assinatura” of a name. For a magazine, say “subscription”.
+election | 🗳️ | an event where people vote to choose somebody | election=eleição, vote=voto, ballot
+elect | ✅ | to choose somebody by voting | elect=eleger, select=selecionar, vote for=votar
+vehicular | 🚙 | about cars and other vehicles | vehicular=veicular, automotive=automotivo
+condemn | 👨‍⚖️ | to say strongly that something is wrong, or to give a punishment | condemn=condenar, censure=censurar, denounce=denunciar
+condemnation | 👎 | the act of saying that something is very wrong | condemnation=condenação, censure=censura, disapproval=desaprovação
+benefit | 🎁 | a good effect or an advantage | benefit=benefício, advantage=vantagem, gain=ganho
+beneficial | 👍 | having a good effect | beneficial=benéfico, advantageous=vantajoso, favorable=favorável
+divide | ➗ | to separate into parts | divide=dividir, separate=separar, split
+division | ➗ | the act of dividing; one part of a group | division=divisão, separation=separação, section=seção
+magic | ✨ | the power to do impossible things; tricks for a show | magic=magia, sorcery, enchantment=encantamento
+magician | 🎩 | a person who does magic tricks | magician=mágico, illusionist=ilusionista, sorcerer
+college | 🏫 | a place where you study after high school | university=universidade, higher education=educação | It is not “colégio” (school).
+collegial | 🤝 | with work and responsibility shared between colleagues | cooperative=cooperativo, collaborative=colaborativo, friendly
+practical | 🛠️ | useful in real life, not only in theory | practical=prático, functional=funcional, pragmatic=pragmático, useful
+practice | 🎹 | to do something many times to get better; also, the activity itself | practice=praticar, train=treinar, exercise=exercitar
+moment | ⏱️ | a very short time | moment=momento, instant=instante, second=segundo
+momentous | 🌍 | very important, because of its effects | historic=histórico, crucial=crucial, important=importante | It is not “momentâneo” (momentary).
+abstraction | 💭 | a general idea, not a real object | abstraction=abstração, concept=conceito, general idea=ideia geral
+abstract | 🌀 | about ideas, not about real things | abstract=abstrato, theoretical=teórico, conceptual=conceitual
+biological | 🧬 | about living things | biological=biológico, organic=orgânico, natural=natural
+biology | 🌿 | the science of living things | biology=biologia, life science=ciência
+electric | 🔌 | using or carrying electricity | electric=elétrico, electrical, powered
+electricity | ⚡ | the energy used for light and machines | electricity=eletricidade, electric energy=energia elétrica, current=corrente
+allergy | 🤧 | a bad reaction of the body to a food, animal or plant | allergy=alergia, hypersensitivity=hipersensibilidade
+allergic | 🤧 | having an allergy | allergic=alérgico, hypersensitive=hipersensível
+conserve | ♻️ | to protect something, or to use little of it | conserve=conservar, preserve=preservar, economize=economizar, save
+conservation | 🌳 | the protection of nature or of old things | conservation=conservação, preservation=preservação, protection=proteção
+magnetic | 🧲 | attracting iron, like a magnet | magnetic=magnético, attractive=atrativo
+tranquil | 🏖️ | quiet and peaceful | tranquil=tranquilo, calm=calmo, serene=sereno, peaceful=pacífico
+tranquility | 🧘 | a quiet and peaceful state | tranquility=tranquilidade, calm=calma, serenity=serenidade, peace=paz
+photography | 📸 | the art or activity of taking photos | photography=fotografia | It is the art. One picture is “a photograph” or “a photo”.
+photograph | 🖼️ | a picture made with a camera | photograph=fotografia, photo=foto, image=imagem | The person with the camera is “a photographer” (fotógrafo).
+recede | 🌊 | to move back or become smaller | retreat, retrocede=retroceder, diminish=diminuir, go back
+recession | 📉 | a period when the economy of a country is weak | recession=recessão, economic crisis=crise econômica, slump
+injurious | 🤕 | causing harm (formal) | harmful, damaging, noxious=nocivo, prejudicial=prejudicial | It is not only “injurioso” (insulting).
+injury | 🩹 | damage to the body | lesion=lesão, trauma=trauma, wound | It is not “injúria” (insult).
+democrat | 🗳️ | a person who believes in democracy | democrat=democrata, supporter of democracy=democracia | With a capital D, it is a member of a US party.
+democracy | 🗳️ | a system where the people choose the government | democracy=democracia, government by the people=governo
+antidote | 💉 | a medicine that stops the effect of a poison | antidote=antídoto, remedy=remédio, cure=cura
+community | 👨‍👩‍👧‍👦 | the people who live in one area or share something | community=comunidade, society=sociedade, group=grupo
+engage | 🤝 | to take part in something, or to get somebody’s interest | participate=participar, involve=envolver, attract=atrair | “Engaged” often means “noivo” or “noiva”.
+inactive | 😴 | not doing anything | inactive=inativo, passive=passivo, sedentary=sedentário, idle
+resurgence | 📈 | the return of something that had disappeared | resurgence=ressurgimento, renaissance=renascença, revival=revivescimento
+emphatic | ❗ | said or done in a strong and clear way | emphatic=enfático, vigorous=vigoroso, categorical=categórico | It is not “empathetic” (empático).
+immobile | 🗿 | not moving, or not able to move | immobile=imóvel, static=estático, motionless | “Um imóvel” (a house or land) is “a property”.
+energetic | ⚡ | full of energy | energetic=enérgico, active=ativo, dynamic=dinâmico
+nonsense | 🙃 | words or ideas with no meaning or that are silly | absurdity=absurdo, foolishness, rubbish (UK)
+superman | 🦸‍♂️ | a man with much greater powers than normal | superman=super-homem, hero=herói
+understand | 💡 | to know the meaning of something | comprehend=compreender, get, grasp
+illegal | 🚔 | not allowed by law | illegal=ilegal, prohibited=proibido, illicit=ilícito, unlawful
+irritant | 🧅 | something that makes your skin or eyes hurt; also, an annoying thing | irritant=irritante, annoyance
+definitely | 💯 | without any doubt | certainly=certamente, absolutely=absolutamente, without doubt=dúvida | It is stronger than “definitivamente”: it means “com certeza”.
+foreword | 📖 | a short text at the start of a book | preface=prefácio, prologue=prólogo, introduction=introdução
+middle | 🎯 | the center of something | center=centro, midpoint, core
+prescription | 📝 | a paper from a doctor with the name of your medicine | prescription=prescrição, doctor’s order=ordem | It means “receita médica”. A “receipt” is a “recibo”.
+overview | 🔎 | a short, general description | summary=sumário, synopsis=sinopse, general view=visão geral
+unsanitary | 🦠 | dirty and bad for your health | dirty, insalubrious=insalubre, unhygienic=anti-higiênico
+semicircle | 🌓 | half of a circle | semicircle=semicírculo, half circle=círculo
+transport | 🚚 | to carry people or things to another place | transport=transportar, carry=carregar, move=mover
+cooperate | 🤝 | to work together | cooperate=cooperar, collaborate=colaborar, help
+distinguish | 🔍 | to see the difference between two things | distinguish=distinguir, differentiate=diferenciar, discern=discernir
+prosper | 💰 | to be successful, especially with money | prosper=prosperar, flourish=florescer, thrive
+convention | 👥 | a big meeting; also, a normal way of doing things | convention=convenção, congress=congresso, conference=conferência, custom=costume
+misleading | 🎭 | giving a wrong idea | deceptive, false=falso, confusing=confuso | “Deceptive” means “enganoso”, not “decepcionante”.
+collects | 🧺 | brings things together | collects=coleta, accumulates=acumula, gathers
+disable | 🔕 | to stop something from working | deactivate=desativar, incapacitate=incapacitar, turn off
+terrific | 🤩 | extremely good | fantastic=fantástico, excellent=excelente, magnificent=magnífico | It is not “terrível” or “terrífico”. It is a good thing!
+envelope | ✉️ | a paper cover for a letter | envelope=envelope, cover
+automobile | 🚗 | a car | automobile=automóvel, car=carro, vehicle=veículo
+expensive | 💎 | costing a lot of money | costly=custoso, high-priced=preço | It is not “expansivo” (outgoing).
+marrying | 💍 | becoming somebody’s husband or wife | wedding, uniting in matrimony=matrimônio
+eventful | 🎢 | full of important or exciting events | full of events=eventos, busy, memorable=memorável | It is not “eventual” (occasional).
+tentative | 🤏 | not certain, or done without confidence | provisional=provisório, hesitant=hesitante, unsure | It is not “tentativa” (attempt).
+immunity | 🛡️ | the body’s protection against a disease | immunity=imunidade, resistance=resistência, protection=proteção
+reviewer | 🧐 | a person who writes opinions about books, films or products | critic=crítico, evaluator=avaliador
+rarity | 💎 | something that is not common | rarity=raridade, curiosity=curiosidade
+pedestrians | 🚶 | people who are walking in the street | pedestrians=pedestres, walkers
+onion | 🧅 | a round vegetable that can make you cry | bulb vegetable=bulbo, shallot
+adventurous | 🧗 | liking new and dangerous experiences | adventurous=aventureiro, audacious=audacioso, intrepid=intrépido
+researches | 🔬 | studies something carefully to learn new facts | investigates=investiga, studies=estuda, examines=examina
+nation | 🏳️ | a country and its people | nation=nação, country, state=estado
+courteous | 🙇 | polite and kind | courteous=cortês, gentle=gentil, polite=polido | Today, “gentle” usually means soft or calm. For “gentil”, say “kind”.
+targeted | 🎯 | aimed at a special person, group or place | directed at=dirigido, selected=selecionado, aimed
+creation | 🎨 | the act of making something new, or the thing itself | creation=criação, invention=invenção, production=produção
+cautious | ⚠️ | careful to avoid danger | cautious=cauteloso, prudent=prudente, careful
+family | 👨‍👩‍👧 | parents, children and other relatives | family=família, relatives, household
+ambition | 🚀 | a strong wish to have success | ambition=ambição, aspiration=aspiração, objective=objetivo
+relational | 🔗 | about the way that things or people are connected | relational=relacional, connected=conectado, relative=relativo
+careless | 🤦 | not giving enough attention to what you do | negligent=negligente, imprudent=imprudente, inattentive=desatento
+profess | 🙏 | to say openly that you feel or believe something | profess=professar, declare=declarar, affirm=afirmar`).map(l=>{
+  const [word,picture,meaning,similar,careful='']=l.split(' | ');
+  return [word,{picture:picture==='-'?'':picture,meaning,careful,similar:similar.split(', ').map(x=>x.split('='))}];
+}));
+const wordInfo=word=>{
+  const {picture,meaning,similar,careful}=WORD_INFO[word],friends=similar.filter(x=>x[1]),others=similar.filter(x=>!x[1]);
+  return `${picture?`<div class="picture" aria-hidden="true">${picture}</div>`:''}<h2 id="info-word">${word}</h2><p>${meaning[0].toUpperCase()+meaning.slice(1)}.</p>`
+    +(friends.length?`<h3>Friend words: similar in Portuguese</h3><ul>${friends.map(([en,pt])=>`<li><b>${en}</b> → <i lang="pt-BR">${pt}</i></li>`).join('')}</ul>`:'')
+    +(others.length?`<h3>${friends.length?'Other similar':'Similar'} words</h3><p>${others.join(', ')}</p>`:'')
+    +(careful?`<h3>Be careful</h3><p>${careful}</p>`:'');
+};
 const TOPICS=[
 {nav:'1. Time: at, in, on',title:'Prepositions of time: at, in, on',choices:['at','in','on',NONE],rules:[`
 at: an exact point in time
@@ -2606,7 +2996,7 @@ const build=()=>{
     return {...e,q:p.audio==='pairs'?'Listen to the word.':q,why:esc(e.note),top:p.audio?`<strong>${p.audio==='pairs'?'Word':'Sentence'} ${i+1}</strong>${player(p.audio+'-'+i)}${p.audio==='pairs'?'':ask}`:p.listen?`<div class="ask">${ask}${listen(heard(e),i)}</div>`:ask,label:esc(e.ask),answer:esc(e.answer),note:esc(e.note)};
   })};
   if(p.mixed)return {[id]:p.mixed.map(l=>{const c={...mixedCard(l),rule:nameRule};c.why=markRule(c.key);return c.big?{...c,q:`<b>${esc(c.big)}</b> in: ${esc(c.example)}`,top:`<div class="big">${esc(c.big)}</div><small>${esc(c.example)}</small>`,label:'Name of this mark'}:{...c,sentence:esc(c.sentence)}})};
-  if(p.sheet)return {[id]:p.sheet.words.map((alts,i)=>{const word=alts[0].p.join('');return {top:`<strong class="word">${i+1}. ${word}</strong>`,label:`Divide ${word}`,alts,word,q:word,why:`${alts[0].p.length} syllable${alts[0].p.length>1?'s':''}. The stress is on the ${ORDINALS[alts[0].k]} one.`,answer:showSyllables(alts)}})};
+  if(p.sheet)return {[id]:p.sheet.words.map((alts,i)=>{const word=alts[0].p.join('');return {top:`<div class="ask named"><strong class="word">${i+1}. ${word}</strong><button type="button" class="alt info" data-info="${word}" aria-label="Information about ${word}" title="Meaning and similar words">i</button></div>`,label:`Divide ${word}`,alts,word,q:word,why:`${alts[0].p.length} syllable${alts[0].p.length>1?'s':''}. The stress is on the ${ORDINALS[alts[0].k]} one.`,answer:showSyllables(alts)}})};
   if(p.topic){const k=p.part,make={quiz:quizCard,drill:drillCard}[k];return make?{[setKey(k)]:p.topic[k][setOf(k)].map(l=>{const c=make(l,p.topic);return {...c,why:c.note||prepRule(p.topic,c.ans),rule:v=>prepRule(p.topic,v)}})}:{}}
   if(id==='listening')return {...Object.fromEntries(Object.entries(WORDS).map(([g,l])=>[g,l.map(([w,type],i)=>({
     top:`${player(g+'-'+i)}<small>${type}</small>`,label:`Word ${i+1}, ${type}`,check:v=>clean(v)===w,q:`Listen to the ${type}.`,why:SPELLING[w],answer:w}))])),
@@ -2741,7 +3131,7 @@ const render=()=>{
     :p.mixed
     ?`<p>Write the name of the mark, or choose the name of the missing mark. Common marks appear more often.</p>${list(id,'Start again')}`
     :p.sheet
-    ?`<p>${p.sheet.rule}</p><p>Write / between the syllables. A dot or a space also works. Then choose the stressed syllable and press Check.</p>${list(id,'Start again')}`
+    ?`<p>${p.sheet.rule}</p><p>Write / between the syllables. A dot or a space also works. Then choose the stressed syllable and press Check. Press i to see what a word means.</p>${list(id,'Start again')}`
     :id==='listening'
     ?`<p>Three exercises. Press Play, listen, and write what you hear.</p><p id="audio" role="alert" class="score"></p>
       <h2>Nouns</h2>${accents()}${list('nouns','Start again')}
@@ -2762,7 +3152,7 @@ const mark=(g,i,a)=>{
   if(!groups[g])return;
   $(`#li-${g}-${i}`).innerHTML=card(g,i);$('#score-'+g).textContent=score(g);showCounts();
   if(a.s==='no'){$(`#li-${g}-${i} :is(input,textarea), #li-${g}-${i} :is([data-pick="${a.v}"],[data-sound])`)?.focus();return}
-  document.querySelector(`#li-${g}-${+i+1} form :is(input,textarea,button):not(:disabled)`)?.focus();
+  document.querySelector(`#li-${g}-${+i+1} form :is(input,textarea,button):not(:disabled,.info)`)?.focus();
 };
 let sample;
 window.claude?.use?.('sample').then(x=>sample=x,()=>{});
@@ -2823,6 +3213,7 @@ main.addEventListener('click',e=>{
   const d=b.dataset,{g,i}=b.form?.dataset||{};
   if(d.say){const [k,n]=d.say.split('-');say(n?[CLIPS[k][n]]:CLIPS[k],d.slow)}
   if(d.word)say([{file:d.word}],0,d.dir);
+  if(d.info){$('#info div').innerHTML=wordInfo(d.info);$('#info').showModal();$('#info').scrollTop=0;return}
   if(d.stop)stop();
   if(d.print){
     const x=sheet(),note=$('#print-note');
@@ -2868,6 +3259,8 @@ main.addEventListener('click',e=>{
 // The next touch or key ends the printed view, so that Ctrl+P prints the page again. (On phones, “afterprint” can come too early.)
 const endPrint=()=>{document.title='English practice';document.documentElement.classList.remove('printing','results')};
 for(const k of ['pointerdown','keydown'])document.addEventListener(k,e=>{if(!e.target.closest?.('#sheet'))document.documentElement.classList.contains('printing')&&endPrint()},true);
+// A click outside the pop-up closes it. Esc and the Close button work without code.
+$('#info').addEventListener('click',e=>{if(e.target===$('#info'))$('#info').close()});
 const closeMenu=()=>$('nav details[open]')?.removeAttribute('open');
 document.addEventListener('click',e=>{if(!e.target.closest('nav details')||e.target.closest('nav a'))closeMenu()});
 // An open menu stays inside the window and starts at the current page.
@@ -2878,7 +3271,7 @@ $('#nav').addEventListener('toggle',e=>{
   if(now)box.scrollTop=now.offsetTop-90;
 },true);
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){const m=$('nav details[open] summary');closeMenu();m?.focus()}});
-addEventListener('hashchange',()=>{stop();endPrint();render();scrollTo(0,0)});
+addEventListener('hashchange',()=>{stop();endPrint();$('#info').close();render();scrollTo(0,0)});
 render();
 }
 </script>

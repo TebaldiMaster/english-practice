@@ -6,7 +6,7 @@ import {readFileSync,writeFileSync,existsSync,readdirSync} from 'node:fs';
 import {createHash} from 'node:crypto';
 const html=readFileSync(new URL('index.html',import.meta.url),'utf8');
 const src=html.match(/\/\/ --- logic[^\n]*\n([\s\S]*?)\/\/ --- end logic/)[1];
-const {words,isWords,isName,CLIPS,STORY,hasIdeas,isCopy,SHEETS,judgeSyllables,TOPICS,NONE,parseGaps,prepName,isPrep,quizCard,drillCard,SIGNS,MIXED,mixedCard,GUIDES,ORDINALS,COUNT,SETS,said,judgeSounds}=new Function(src+'return {words,isWords,isName,CLIPS,STORY,hasIdeas,isCopy,SHEETS,judgeSyllables,TOPICS,NONE,parseGaps,prepName,isPrep,quizCard,drillCard,SIGNS,MIXED,mixedCard,GUIDES,ORDINALS,COUNT,SETS,said,judgeSounds}')();
+const {words,isWords,isName,CLIPS,STORY,hasIdeas,isCopy,SHEETS,judgeSyllables,TOPICS,NONE,parseGaps,prepName,isPrep,quizCard,drillCard,SIGNS,MIXED,mixedCard,GUIDES,ORDINALS,COUNT,SETS,said,judgeSounds,WORD_INFO,wordInfo}=new Function(src+'return {words,isWords,isName,CLIPS,STORY,hasIdeas,isCopy,SHEETS,judgeSyllables,TOPICS,NONE,parseGaps,prepName,isPrep,quizCard,drillCard,SIGNS,MIXED,mixedCard,GUIDES,ORDINALS,COUNT,SETS,said,judgeSounds,WORD_INFO,wordInfo}')();
 assert.equal(words(0),'zero');
 assert.equal(words(40),'forty');
 assert.equal(words(1005),'one thousand and five');
@@ -111,10 +111,15 @@ assert.equal(verbs.length,167);assert.deepEqual(verbs.map(v=>v[0]),[...new Set(v
 for(const [b,p] of GUIDES['past-2'].tables[0][2])assert.equal(past[b],p,b);
 for(const e of SETS['past-2-2'].items)assert.equal(past[e.ask.match(/\((.+)\)/)[1]],e.answer,e.ask);
 
+// Every word of the syllabification lists has a complete information pop-up, and nothing else is in the list.
+const listed=new Set(SHEETS.flatMap(s=>s.words.map(a=>a[0].p.join(''))));
+assert.deepEqual(Object.keys(WORD_INFO).sort(),[...listed].sort());
+for(const [w,x] of Object.entries(WORD_INFO))assert(x.meaning&&x.picture.length<12&&x.similar.every(y=>y.length<3&&y.every(z=>z&&z.trim()===z))&&!/undefined|\||\S=|=\S/.test(wordInfo(w).replace(/<[^>]*>/g,'')),w);
+
 // Draws the real pages with a minimal document. Every page must open from the menu, and every link and recording must exist.
 const script=html.match(/<script>\n([\s\S]*?)<\/script>/)[1];
 const site=saved=>{
-  const el={'#main':{},'#nav':{},'#sheet':{},'#print-note':{}},location={hash:''},on={};
+  const el={'#main':{},'#nav':{},'#sheet':{},'#print-note':{},'#info':{close(){},showModal(){}}},location={hash:''},on={};
   for(const e of Object.values(el))e.addEventListener=(k,f)=>e['on'+k]=f;
   const document={documentElement:{classList:{add(){},remove(){},contains(){}}},querySelector:s=>el[s]||null,querySelectorAll:()=>[],addEventListener(){}};
   new Function('document','location','localStorage','window','addEventListener','scrollTo',script)(document,location,{getItem:()=>JSON.stringify(saved),setItem(){}},{print(){}},(k,f)=>on[k]=f,()=>{});
@@ -169,6 +174,7 @@ for(const n of [0,1,2]){
   assert(/Comma: separates.*[\s\S]*Why: Question mark: ends a question\./.test(y),y);
 }
 now.set('menu',text(blank('home').nav));
+now.set('word information',Object.keys(WORD_INFO).flatMap(w=>text(wordInfo(w))));
 now.set('recordings',['us','gb'].flatMap(d=>readdirSync(new URL(`audio/${d}/`,import.meta.url)).sort().map(f=>`${d}/${f} ${createHash('sha256').update(readFileSync(new URL(`audio/${d}/${f}`,import.meta.url))).digest('hex').slice(0,12)}`)));
 const file=new URL('snapshot.txt',import.meta.url);
 if(process.argv.includes('--update'))writeFileSync(file,[...now].map(([k,l])=>`## ${k}\n${l.join('\n')}\n`).join('\n'));
