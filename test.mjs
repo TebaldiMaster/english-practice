@@ -101,7 +101,7 @@ assert.equal(new Set(weighed.map(heard)).size,110);
 for(const s of weights)assert(s.choices.every(c=>s.items.filter(e=>e.answer===c).length>2),s.nav);
 for(const {ask,answer} of weighed){
   const [,vowel,coda]=ask.match(/\/[^æɛɪʊʌəaeoɔiu]*(aɪ|aʊ|ɔɪ|eɪ|oʊ|[ɔiu]ː|[æɛɪʊʌə])(.*)\/$/);
-  assert.equal(answer,['light','heavy','super-heavy'][vowel.length-1+(coda?1:0)],ask);
+  assert.equal(answer,['light','heavy','super-heavy'][vowel.length-1+(coda.match(/tʃ|dʒ|./g)||[]).length],ask);
 }
 // The word-to-IPA pages do not repeat words of the IPA-to-word page or of each other.
 const used=['phonetics-2','phonetics-4','phonetics-5'].flatMap(k=>SETS[k].items.flatMap(e=>k==='phonetics-2'?e.answer.split(' / '):e.ask));
