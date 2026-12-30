@@ -85,7 +85,7 @@ for(const [k,g] of Object.entries(GUIDES)){
 // Semi-vowels can be in the nucleus, but only in a diphthong.
 for(const k of ['syllables-rules','weight-rules'])assert(/^yes, but only together with a vowel/.test(GUIDES[k].tables[0][2][1][2]),k);
 // The topics with three exercise pages for each subject.
-assert.equal(Object.keys(SETS).length,111);
+assert.equal(Object.keys(SETS).length,131);
 for(const [k,s] of Object.entries(SETS)){
   assert.equal(s.items.length,10,k);assert(GUIDES[k.split('-')[0]+'-rules']||GUIDES[k.replace(/-\d+$/,'')]?.sub||k.startsWith('listenpast-'),k);
   assert.equal(new Set(s.items.map(e=>e.ask)).size,10,k);
@@ -96,13 +96,16 @@ for(const [k,s] of Object.entries(SETS)){
   }
 }
 // The question pages: ten exercises for each topic, all nine question words on the pages for all of them, and typical answers.
-for(const k of ['present-1','present-2','present-3','past-4','past-5','past-6'])assert.equal(Object.keys(SETS).filter(x=>x.startsWith(k+'-')).length,10,k);
+for(const k of ['present-1','present-2','present-3','present-4','past-4','past-5','past-6','past-7'])assert.equal(Object.keys(SETS).filter(x=>x.startsWith(k+'-')).length,10,k);
+const marked=Object.entries(SETS).filter(([k,s])=>s.kind==='ask');
+assert.equal(new Set(marked.flatMap(([,s])=>s.items.map(e=>e.ask.replace(/ \([a-z ]+\)$/,'')))).size,marked.length*10);
+for(const [k,s] of marked)if(/^(present-4|past-7)-/.test(k))for(const e of s.items)assert(/\*.+\*/.test(e.ask)&&/ \((what|which|who|with whom|whose|where|when|why|how)( [a-z]+)*\)$/.test(e.ask)===(k.split('-')[2]<6),k+e.ask);
 for(const k of ['present-2','past-5'])for(let n=4;n<11;n++){
   const all=SETS[`${k}-${n}`].items.map(e=>(n<7?e.ask.replace('_',e.answer):e.answer).toLowerCase()).join(' ');
   for(const w of 'what which who whom whose where when why how'.split(' '))assert(new RegExp(`\\b${w}\\b`).test(all),`${k}-${n} ${w}`);
 }
 for(const [k,n,v] of [['present-1-5',2,'What’s your favorite color?'],['present-1-9',6,'whom do you love'],['present-2-10',4,'Who does he talk to every day?'],['past-4-9',5,'who did you see at the party']])assert(SETS[k].items[n-1].check(v),k+v);
-for(const [k,n,v] of [['present-1-9',3,'Where they live?'],['present-1-9',10,'How does she makes the soup'],['past-4-7',3,'Did your sister bought a new computer'],['present-2-6',7,'who’s']])assert(!SETS[k].items[n-1].check(v),k+v);
+for(const [k,n,v] of [['present-1-9',3,'Where they live?'],['present-1-9',10,'How does she makes the soup'],['past-4-7',3,'Did your sister bought a new computer'],['present-2-6',7,'who’s'],['present-4-10',1,'Whom drives the children to school?']])assert(!SETS[k].items[n-1].check(v),k+v);
 // Weight practice: the answer agrees with the sounds, every page has the three answers, and no word comes back.
 const weights=Array.from({length:10},(_,i)=>SETS['weight-'+(i+4)]),weighed=[...SETS['weight-2'].items,...weights.flatMap(s=>s.items)];
 assert.equal(new Set(weighed.map(heard)).size,110);

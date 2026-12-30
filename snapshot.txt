@@ -4119,7 +4119,7 @@ between Ana and Leo, but among my friends.
 Next: Multiple choice
 
 ## present-1
-Grammar: Simple present, topic 1 of 3
+Grammar: Simple present, topic 1 of 4
 Simple present: basic questions order
 Explanation 1. Name the parts (0/10) 2. Am, is, are, do or does (0/10) 3. Yes or no: to be (0/10) 4. Yes or no: do and does (0/10) 5. Question word + to be (0/10) 6. Question word + do or does (0/10) 7. Sentence to question (0/10) 8. Choose the question (0/10) 9. Ask about the marked words 1 (0/10) 10. Ask about the marked words 2 (0/10)
 English questions have a fixed order: question word (if there is one) + do, does or be + subject + main verb (if the first verb is not be) + complement.
@@ -4215,7 +4215,7 @@ Questions: word order and question words, Test-English (the model for the exerci
 Next: 1. Name the parts
 
 ## present-2
-Grammar: Simple present, topic 2 of 3
+Grammar: Simple present, topic 2 of 4
 Simple present: the nine question words
 Explanation 1. What or which (0/10) 2. Who, whom or whose (0/10) 3. Where, when or why (0/10) 4. All nine words 1 (0/10) 5. All nine words 2 (0/10) 6. Write the word (0/10) 7. Put in order (0/10) 8. Choose the question (0/10) 9. Ask about the marked words 1 (0/10) 10. Ask about the marked words 2 (0/10)
 The nine main question words are what, which, who, whom, whose, where, when, why and how. The question word comes first, and then the question has the usual order.
@@ -4316,7 +4316,7 @@ Questions: word order and question words, Test-English (the model for the exerci
 Next: 1. What or which
 
 ## present-3
-Grammar: Simple present, topic 3 of 3
+Grammar: Simple present, topic 3 of 4
 Simple present: questions with how
 Explanation 1. How many or how much (0/10) 2. How old, tall or high (0/10) 3. How far, long, wide or deep (0/10) 4. How often, long, fast or well (0/10) 5. Many hows together (0/10) 6. Write the words (0/10) 7. Put in order (0/10) 8. Choose the question (0/10) 9. Ask about the marked words 1 (0/10) 10. Ask about the marked words 2 (0/10)
 Put an adjective or an adverb after how to ask about a quantity, an age, a size, a distance and much more. The two words stay together at the start of the question.
@@ -4423,8 +4423,86 @@ English interrogative words, Wikipedia
 Questions: word order and question words, Test-English (the model for the exercises about marked words; the sentences here are new)
 Next: 1. How many or how much
 
+## present-4
+Grammar: Simple present, topic 4 of 4
+Simple present: ask about the marked words
+Explanation 1. To be, with help (0/10) 2. Do and does, with help (0/10) 3. Question words, with help (0/10) 4. How + one more word, with help (0/10) 5. All together, with help (0/10) 6. To be (0/10) 7. Do and does (0/10) 8. One sentence, many questions (0/10) 9. How + one more word (0/10) 10. All together (0/10)
+The marked words are the answer. Take them out of the sentence and ask for them with a question word. Exercises 1 to 5 give you the question word. In exercises 6 to 10, you choose it.
+Step by step
+Read the marked words. Are they a place, a time, a person, a reason or a quantity? Choose the question word.
+Take the marked words out: He works at the airport becomes He works.
+Find the verb. With am, is or are, put it before the subject. With another verb, put do or does before the subject and use the base form.
+Change I and we to you, and my and our to your.
+Put the question word first: Where does he work?
+Sentences with to be
+Move am, is or are.
+In the drawer
+The keys are in the drawer. Where are the keys?
+Because I miss you
+I am sad because I miss you. Why are you sad?
+Sources: 1
+Sentences with other verbs
+Add do or does and use the base form.
+Biology
+She studies biology. What does she study?
+After lunch
+They play after lunch. When do they play?
+Sources: 1 , 2
+The marked words are the subject
+Do not use do or does.
+A person
+Leo knows the password. Who knows the password?
+A thing
+A noise wakes the baby. What wakes the baby?
+Sources: 1 , 2
+Numbers and quantities
+How + one more word.
+Two sisters
+She has two sisters. How many sisters does she have?
+12 dollars
+It costs 12 dollars. How much does it cost?
+Two hours
+It takes two hours. How long does it take?
+Be careful
+Do not repeat the answer in the question: Where does she live? Not “Where does she live in Rome?”
+The -s goes to does, so the verb has no -s : What does he need? Not “What does he needs?”
+After how many and how much, repeat the noun: How many cars do they have?
+Keep the other parts of the sentence: I call Ana every Sunday. Who do you call every Sunday?
+Tables
+From the marked words to the question word
+Marked words
+Question word
+in the drawer
+where
+on Thursday, in March
+when
+at 6:15
+what time, when
+because it is cold
+why
+my mother
+who
+my mother’s
+whose
+by boat, with an app
+how
+twice a day, never
+how often
+two sisters
+how many sisters
+12 dollars
+how much
+the small one, not the large one
+which one
+Sources
+Question forms, British Council LearnEnglish
+Present simple, British Council LearnEnglish
+English interrogative words, Wikipedia
+Questions: word order and question words, Test-English (the model for the exercises about marked words; the sentences here are new)
+Next: 1. To be, with help
+
 ## past-1
-Grammar: Simple past, topic 1 of 6
+Grammar: Simple past, topic 1 of 7
 Simple past: the verb to be
 Explanation 1. Was or were (0/10) 2. Negatives and questions (0/10) 3. Write the sentence (0/10)
 Use was and were to talk about people, places and situations in the past. They are the past forms of am, is and are.
@@ -4524,7 +4602,7 @@ Sidney Greenbaum, The Oxford English Grammar (Oxford University Press, 1996), se
 Next: 1. Was or were
 
 ## past-2
-Grammar: Simple past, topic 2 of 6
+Grammar: Simple past, topic 2 of 7
 Simple past: action verbs
 Explanation 1. Regular verbs (0/10) 2. Irregular verbs (0/10) 3. Mixed practice (0/10)
 Use the simple past for finished actions. Regular verbs end in -ed. Irregular verbs have their own forms, and you need to learn them.
@@ -5198,7 +5276,7 @@ List of English irregular verbs, Wikipedia
 Next: 1. Regular verbs
 
 ## past-3
-Grammar: Simple past, topic 3 of 6
+Grammar: Simple past, topic 3 of 7
 Simple past: to be and action verbs together
 Explanation 1. Was, were or did (0/10) 2. Complete the story (0/10) 3. Write the sentence (0/10)
 First find the main verb. If it is be, use was or were. If it is another verb, use its past form, or did with the base verb.
@@ -5263,7 +5341,7 @@ Sidney Greenbaum, The Oxford English Grammar (Oxford University Press, 1996), se
 Next: 1. Was, were or did
 
 ## past-4
-Grammar: Simple past, topic 4 of 6
+Grammar: Simple past, topic 4 of 7
 Simple past: basic questions order
 Explanation 1. Name the parts (0/10) 2. Was, were or did (0/10) 3. Yes or no: to be (0/10) 4. Yes or no: did (0/10) 5. Question word + to be (0/10) 6. Question word + did (0/10) 7. Sentence to question (0/10) 8. Choose the question (0/10) 9. Ask about the marked words 1 (0/10) 10. Ask about the marked words 2 (0/10)
 The order is the same as in the simple present: question word (if there is one) + did, was or were + subject + main verb (if the first verb is not be) + complement.
@@ -5357,7 +5435,7 @@ Questions: word order and question words, Test-English (the model for the exerci
 Next: 1. Name the parts
 
 ## past-5
-Grammar: Simple past, topic 5 of 6
+Grammar: Simple past, topic 5 of 7
 Simple past: the nine question words
 Explanation 1. What or which (0/10) 2. Who, whom or whose (0/10) 3. Where, when or why (0/10) 4. All nine words 1 (0/10) 5. All nine words 2 (0/10) 6. Write the word (0/10) 7. Put in order (0/10) 8. Choose the question (0/10) 9. Ask about the marked words 1 (0/10) 10. Ask about the marked words 2 (0/10)
 The nine main question words have the same meanings in all tenses. In the simple past, put did, was or were after the question word.
@@ -5458,7 +5536,7 @@ Questions: word order and question words, Test-English (the model for the exerci
 Next: 1. What or which
 
 ## past-6
-Grammar: Simple past, topic 6 of 6
+Grammar: Simple past, topic 6 of 7
 Simple past: questions with how
 Explanation 1. How many or how much (0/10) 2. How old, tall or high (0/10) 3. How far, long, wide or deep (0/10) 4. How often, long, fast or well (0/10) 5. Many hows together (0/10) 6. Write the words (0/10) 7. Put in order (0/10) 8. Choose the question (0/10) 9. Ask about the marked words 1 (0/10) 10. Ask about the marked words 2 (0/10)
 Put an adjective or an adverb after how to ask about a quantity, an age, a size, a distance and much more. After these words, use did, was or were.
@@ -5549,6 +5627,84 @@ Past simple, British Council LearnEnglish
 English interrogative words, Wikipedia
 Questions: word order and question words, Test-English (the model for the exercises about marked words; the sentences here are new)
 Next: 1. How many or how much
+
+## past-7
+Grammar: Simple past, topic 7 of 7
+Simple past: ask about the marked words
+Explanation 1. To be, with help (0/10) 2. Did, with help (0/10) 3. Question words, with help (0/10) 4. How + one more word, with help (0/10) 5. All together, with help (0/10) 6. To be (0/10) 7. Did (0/10) 8. One sentence, many questions (0/10) 9. How + one more word (0/10) 10. All together (0/10)
+The marked words are the answer. Take them out of the sentence and ask for them with a question word. Exercises 1 to 5 give you the question word. In exercises 6 to 10, you choose it.
+Step by step
+Read the marked words. Are they a place, a time, a person, a reason or a quantity? Choose the question word.
+Take the marked words out: She left her phone in the taxi becomes She left her phone.
+Find the verb. With was or were, put it before the subject. With another verb, put did before the subject and use the base form.
+Change I and we to you, and my and our to your.
+Put the question word first: Where did she leave her phone?
+Sentences with to be
+Move was or were.
+In the safe
+The passports were in the safe. Where were the passports?
+Because it was my first day
+I was nervous because it was my first day. Why were you nervous?
+Sources: 1
+Sentences with other verbs
+Add did and use the base form.
+His arm
+He broke his arm. What did he break?
+Last summer
+They built it last summer. When did they build it?
+Sources: 1 , 2
+The marked words are the subject
+Do not use did.
+A person
+Vitor found the keys. Who found the keys?
+A thing
+The wind opened the door. What opened the door?
+Sources: 1 , 2
+Numbers and quantities
+How + one more word.
+Six mistakes
+She made six mistakes. How many mistakes did she make?
+900 dollars
+It cost 900 dollars. How much did it cost?
+Three hours
+It lasted three hours. How long did it last?
+Be careful
+Do not repeat the answer in the question: Where did she go? Not “Where did she go to Rome?”
+The past goes to did, so the verb goes back to the base form: What did he break? Not “What did he broke?”
+After how many and how much, repeat the noun: How many goals did they score?
+Keep the other parts of the sentence: I met Ana in Rio. Who did you meet in Rio?
+Tables
+From the marked words to the question word
+Marked words
+Question word
+in the safe
+where
+last summer, in 2019
+when
+at 5:30
+what time, when
+because it was late
+why
+my brother
+who
+my brother’s
+whose
+by card, with a knife
+how
+every month, sometimes
+how often
+six mistakes
+how many mistakes
+900 dollars
+how much
+the old one, not the new one
+which one
+Sources
+Question forms, British Council LearnEnglish
+Past simple, British Council LearnEnglish
+English interrogative words, Wikipedia
+Questions: word order and question words, Test-English (the model for the exercises about marked words; the sentences here are new)
+Next: 1. To be, with help
 
 ## time-1
 Vocabulary: Time and scheduling, topic 1 of 5
@@ -8968,7 +9124,7 @@ Answer: towards / toward
 Print my results or save a PDF
 
 ## present-1-1
-Grammar: Simple present, topic 1 of 3
+Grammar: Simple present, topic 1 of 4
 Simple present: basic questions order
 Explanation 1. Name the parts (0/10) 2. Am, is, are, do or does (0/10) 3. Yes or no: to be (0/10) 4. Yes or no: do and does (0/10) 5. Question word + to be (0/10) 6. Question word + do or does (0/10) 7. Sentence to question (0/10) 8. Choose the question (0/10) 9. Ask about the marked words 1 (0/10) 10. Ask about the marked words 2 (0/10)
 Name the parts of the question
@@ -9059,7 +9215,7 @@ Print my results or save a PDF
 Next: 2. Am, is, are, do or does
 
 ## present-1-2
-Grammar: Simple present, topic 1 of 3
+Grammar: Simple present, topic 1 of 4
 Simple present: basic questions order
 Explanation 1. Name the parts (0/10) 2. Am, is, are, do or does (0/10) 3. Yes or no: to be (0/10) 4. Yes or no: do and does (0/10) 5. Question word + to be (0/10) 6. Question word + do or does (0/10) 7. Sentence to question (0/10) 8. Choose the question (0/10) 9. Ask about the marked words 1 (0/10) 10. Ask about the marked words 2 (0/10)
 Am, is, are, do or does?
@@ -9140,7 +9296,7 @@ Print my results or save a PDF
 Next: 3. Yes or no: to be
 
 ## present-1-3
-Grammar: Simple present, topic 1 of 3
+Grammar: Simple present, topic 1 of 4
 Simple present: basic questions order
 Explanation 1. Name the parts (0/10) 2. Am, is, are, do or does (0/10) 3. Yes or no: to be (0/10) 4. Yes or no: do and does (0/10) 5. Question word + to be (0/10) 6. Question word + do or does (0/10) 7. Sentence to question (0/10) 8. Choose the question (0/10) 9. Ask about the marked words 1 (0/10) 10. Ask about the marked words 2 (0/10)
 Yes or no questions with to be
@@ -9171,7 +9327,7 @@ Print my results or save a PDF
 Next: 4. Yes or no: do and does
 
 ## present-1-4
-Grammar: Simple present, topic 1 of 3
+Grammar: Simple present, topic 1 of 4
 Simple present: basic questions order
 Explanation 1. Name the parts (0/10) 2. Am, is, are, do or does (0/10) 3. Yes or no: to be (0/10) 4. Yes or no: do and does (0/10) 5. Question word + to be (0/10) 6. Question word + do or does (0/10) 7. Sentence to question (0/10) 8. Choose the question (0/10) 9. Ask about the marked words 1 (0/10) 10. Ask about the marked words 2 (0/10)
 Yes or no questions with do and does
@@ -9202,7 +9358,7 @@ Print my results or save a PDF
 Next: 5. Question word + to be
 
 ## present-1-5
-Grammar: Simple present, topic 1 of 3
+Grammar: Simple present, topic 1 of 4
 Simple present: basic questions order
 Explanation 1. Name the parts (0/10) 2. Am, is, are, do or does (0/10) 3. Yes or no: to be (0/10) 4. Yes or no: do and does (0/10) 5. Question word + to be (0/10) 6. Question word + do or does (0/10) 7. Sentence to question (0/10) 8. Choose the question (0/10) 9. Ask about the marked words 1 (0/10) 10. Ask about the marked words 2 (0/10)
 Question word + to be
@@ -9233,7 +9389,7 @@ Print my results or save a PDF
 Next: 6. Question word + do or does
 
 ## present-1-6
-Grammar: Simple present, topic 1 of 3
+Grammar: Simple present, topic 1 of 4
 Simple present: basic questions order
 Explanation 1. Name the parts (0/10) 2. Am, is, are, do or does (0/10) 3. Yes or no: to be (0/10) 4. Yes or no: do and does (0/10) 5. Question word + to be (0/10) 6. Question word + do or does (0/10) 7. Sentence to question (0/10) 8. Choose the question (0/10) 9. Ask about the marked words 1 (0/10) 10. Ask about the marked words 2 (0/10)
 Question word + do or does
@@ -9264,7 +9420,7 @@ Print my results or save a PDF
 Next: 7. Sentence to question
 
 ## present-1-7
-Grammar: Simple present, topic 1 of 3
+Grammar: Simple present, topic 1 of 4
 Simple present: basic questions order
 Explanation 1. Name the parts (0/10) 2. Am, is, are, do or does (0/10) 3. Yes or no: to be (0/10) 4. Yes or no: do and does (0/10) 5. Question word + to be (0/10) 6. Question word + do or does (0/10) 7. Sentence to question (0/10) 8. Choose the question (0/10) 9. Ask about the marked words 1 (0/10) 10. Ask about the marked words 2 (0/10)
 Change the sentence into a question
@@ -9295,7 +9451,7 @@ Print my results or save a PDF
 Next: 8. Choose the question
 
 ## present-1-8
-Grammar: Simple present, topic 1 of 3
+Grammar: Simple present, topic 1 of 4
 Simple present: basic questions order
 Explanation 1. Name the parts (0/10) 2. Am, is, are, do or does (0/10) 3. Yes or no: to be (0/10) 4. Yes or no: do and does (0/10) 5. Question word + to be (0/10) 6. Question word + do or does (0/10) 7. Sentence to question (0/10) 8. Choose the question (0/10) 9. Ask about the marked words 1 (0/10) 10. Ask about the marked words 2 (0/10)
 Which question is correct?
@@ -9356,7 +9512,7 @@ Print my results or save a PDF
 Next: 9. Ask about the marked words 1
 
 ## present-1-9
-Grammar: Simple present, topic 1 of 3
+Grammar: Simple present, topic 1 of 4
 Simple present: basic questions order
 Explanation 1. Name the parts (0/10) 2. Am, is, are, do or does (0/10) 3. Yes or no: to be (0/10) 4. Yes or no: do and does (0/10) 5. Question word + to be (0/10) 6. Question word + do or does (0/10) 7. Sentence to question (0/10) 8. Choose the question (0/10) 9. Ask about the marked words 1 (0/10) 10. Ask about the marked words 2 (0/10)
 Ask about the marked words, with help
@@ -9387,7 +9543,7 @@ Print my results or save a PDF
 Next: 10. Ask about the marked words 2
 
 ## present-1-10
-Grammar: Simple present, topic 1 of 3
+Grammar: Simple present, topic 1 of 4
 Simple present: basic questions order
 Explanation 1. Name the parts (0/10) 2. Am, is, are, do or does (0/10) 3. Yes or no: to be (0/10) 4. Yes or no: do and does (0/10) 5. Question word + to be (0/10) 6. Question word + do or does (0/10) 7. Sentence to question (0/10) 8. Choose the question (0/10) 9. Ask about the marked words 1 (0/10) 10. Ask about the marked words 2 (0/10)
 Ask about the marked words, without help
@@ -9418,7 +9574,7 @@ Print my results or save a PDF
 Next: 2. Question words
 
 ## present-2-1
-Grammar: Simple present, topic 2 of 3
+Grammar: Simple present, topic 2 of 4
 Simple present: the nine question words
 Explanation 1. What or which (0/10) 2. Who, whom or whose (0/10) 3. Where, when or why (0/10) 4. All nine words 1 (0/10) 5. All nine words 2 (0/10) 6. Write the word (0/10) 7. Put in order (0/10) 8. Choose the question (0/10) 9. Ask about the marked words 1 (0/10) 10. Ask about the marked words 2 (0/10)
 What or which?
@@ -9469,7 +9625,7 @@ Print my results or save a PDF
 Next: 2. Who, whom or whose
 
 ## present-2-2
-Grammar: Simple present, topic 2 of 3
+Grammar: Simple present, topic 2 of 4
 Simple present: the nine question words
 Explanation 1. What or which (0/10) 2. Who, whom or whose (0/10) 3. Where, when or why (0/10) 4. All nine words 1 (0/10) 5. All nine words 2 (0/10) 6. Write the word (0/10) 7. Put in order (0/10) 8. Choose the question (0/10) 9. Ask about the marked words 1 (0/10) 10. Ask about the marked words 2 (0/10)
 Who, whom or whose?
@@ -9530,7 +9686,7 @@ Print my results or save a PDF
 Next: 3. Where, when or why
 
 ## present-2-3
-Grammar: Simple present, topic 2 of 3
+Grammar: Simple present, topic 2 of 4
 Simple present: the nine question words
 Explanation 1. What or which (0/10) 2. Who, whom or whose (0/10) 3. Where, when or why (0/10) 4. All nine words 1 (0/10) 5. All nine words 2 (0/10) 6. Write the word (0/10) 7. Put in order (0/10) 8. Choose the question (0/10) 9. Ask about the marked words 1 (0/10) 10. Ask about the marked words 2 (0/10)
 Where, when or why?
@@ -9591,7 +9747,7 @@ Print my results or save a PDF
 Next: 4. All nine words 1
 
 ## present-2-4
-Grammar: Simple present, topic 2 of 3
+Grammar: Simple present, topic 2 of 4
 Simple present: the nine question words
 Explanation 1. What or which (0/10) 2. Who, whom or whose (0/10) 3. Where, when or why (0/10) 4. All nine words 1 (0/10) 5. All nine words 2 (0/10) 6. Write the word (0/10) 7. Put in order (0/10) 8. Choose the question (0/10) 9. Ask about the marked words 1 (0/10) 10. Ask about the marked words 2 (0/10)
 All nine question words: choose, part 1
@@ -9652,7 +9808,7 @@ Print my results or save a PDF
 Next: 5. All nine words 2
 
 ## present-2-5
-Grammar: Simple present, topic 2 of 3
+Grammar: Simple present, topic 2 of 4
 Simple present: the nine question words
 Explanation 1. What or which (0/10) 2. Who, whom or whose (0/10) 3. Where, when or why (0/10) 4. All nine words 1 (0/10) 5. All nine words 2 (0/10) 6. Write the word (0/10) 7. Put in order (0/10) 8. Choose the question (0/10) 9. Ask about the marked words 1 (0/10) 10. Ask about the marked words 2 (0/10)
 All nine question words: choose, part 2
@@ -9713,7 +9869,7 @@ Print my results or save a PDF
 Next: 6. Write the word
 
 ## present-2-6
-Grammar: Simple present, topic 2 of 3
+Grammar: Simple present, topic 2 of 4
 Simple present: the nine question words
 Explanation 1. What or which (0/10) 2. Who, whom or whose (0/10) 3. Where, when or why (0/10) 4. All nine words 1 (0/10) 5. All nine words 2 (0/10) 6. Write the word (0/10) 7. Put in order (0/10) 8. Choose the question (0/10) 9. Ask about the marked words 1 (0/10) 10. Ask about the marked words 2 (0/10)
 All nine question words: write the word
@@ -9744,7 +9900,7 @@ Print my results or save a PDF
 Next: 7. Put in order
 
 ## present-2-7
-Grammar: Simple present, topic 2 of 3
+Grammar: Simple present, topic 2 of 4
 Simple present: the nine question words
 Explanation 1. What or which (0/10) 2. Who, whom or whose (0/10) 3. Where, when or why (0/10) 4. All nine words 1 (0/10) 5. All nine words 2 (0/10) 6. Write the word (0/10) 7. Put in order (0/10) 8. Choose the question (0/10) 9. Ask about the marked words 1 (0/10) 10. Ask about the marked words 2 (0/10)
 Put the question in order
@@ -9775,7 +9931,7 @@ Print my results or save a PDF
 Next: 8. Choose the question
 
 ## present-2-8
-Grammar: Simple present, topic 2 of 3
+Grammar: Simple present, topic 2 of 4
 Simple present: the nine question words
 Explanation 1. What or which (0/10) 2. Who, whom or whose (0/10) 3. Where, when or why (0/10) 4. All nine words 1 (0/10) 5. All nine words 2 (0/10) 6. Write the word (0/10) 7. Put in order (0/10) 8. Choose the question (0/10) 9. Ask about the marked words 1 (0/10) 10. Ask about the marked words 2 (0/10)
 Which question is correct?
@@ -9836,7 +9992,7 @@ Print my results or save a PDF
 Next: 9. Ask about the marked words 1
 
 ## present-2-9
-Grammar: Simple present, topic 2 of 3
+Grammar: Simple present, topic 2 of 4
 Simple present: the nine question words
 Explanation 1. What or which (0/10) 2. Who, whom or whose (0/10) 3. Where, when or why (0/10) 4. All nine words 1 (0/10) 5. All nine words 2 (0/10) 6. Write the word (0/10) 7. Put in order (0/10) 8. Choose the question (0/10) 9. Ask about the marked words 1 (0/10) 10. Ask about the marked words 2 (0/10)
 Ask about the marked words, with help
@@ -9867,7 +10023,7 @@ Print my results or save a PDF
 Next: 10. Ask about the marked words 2
 
 ## present-2-10
-Grammar: Simple present, topic 2 of 3
+Grammar: Simple present, topic 2 of 4
 Simple present: the nine question words
 Explanation 1. What or which (0/10) 2. Who, whom or whose (0/10) 3. Where, when or why (0/10) 4. All nine words 1 (0/10) 5. All nine words 2 (0/10) 6. Write the word (0/10) 7. Put in order (0/10) 8. Choose the question (0/10) 9. Ask about the marked words 1 (0/10) 10. Ask about the marked words 2 (0/10)
 Ask about the marked words, without help
@@ -9898,7 +10054,7 @@ Print my results or save a PDF
 Next: 3. Questions with how
 
 ## present-3-1
-Grammar: Simple present, topic 3 of 3
+Grammar: Simple present, topic 3 of 4
 Simple present: questions with how
 Explanation 1. How many or how much (0/10) 2. How old, tall or high (0/10) 3. How far, long, wide or deep (0/10) 4. How often, long, fast or well (0/10) 5. Many hows together (0/10) 6. Write the words (0/10) 7. Put in order (0/10) 8. Choose the question (0/10) 9. Ask about the marked words 1 (0/10) 10. Ask about the marked words 2 (0/10)
 How many or how much?
@@ -9949,7 +10105,7 @@ Print my results or save a PDF
 Next: 2. How old, tall or high
 
 ## present-3-2
-Grammar: Simple present, topic 3 of 3
+Grammar: Simple present, topic 3 of 4
 Simple present: questions with how
 Explanation 1. How many or how much (0/10) 2. How old, tall or high (0/10) 3. How far, long, wide or deep (0/10) 4. How often, long, fast or well (0/10) 5. Many hows together (0/10) 6. Write the words (0/10) 7. Put in order (0/10) 8. Choose the question (0/10) 9. Ask about the marked words 1 (0/10) 10. Ask about the marked words 2 (0/10)
 How old, how tall or how high?
@@ -10010,7 +10166,7 @@ Print my results or save a PDF
 Next: 3. How far, long, wide or deep
 
 ## present-3-3
-Grammar: Simple present, topic 3 of 3
+Grammar: Simple present, topic 3 of 4
 Simple present: questions with how
 Explanation 1. How many or how much (0/10) 2. How old, tall or high (0/10) 3. How far, long, wide or deep (0/10) 4. How often, long, fast or well (0/10) 5. Many hows together (0/10) 6. Write the words (0/10) 7. Put in order (0/10) 8. Choose the question (0/10) 9. Ask about the marked words 1 (0/10) 10. Ask about the marked words 2 (0/10)
 How far, how long, how wide or how deep?
@@ -10081,7 +10237,7 @@ Print my results or save a PDF
 Next: 4. How often, long, fast or well
 
 ## present-3-4
-Grammar: Simple present, topic 3 of 3
+Grammar: Simple present, topic 3 of 4
 Simple present: questions with how
 Explanation 1. How many or how much (0/10) 2. How old, tall or high (0/10) 3. How far, long, wide or deep (0/10) 4. How often, long, fast or well (0/10) 5. Many hows together (0/10) 6. Write the words (0/10) 7. Put in order (0/10) 8. Choose the question (0/10) 9. Ask about the marked words 1 (0/10) 10. Ask about the marked words 2 (0/10)
 How often, how long, how fast or how well?
@@ -10152,7 +10308,7 @@ Print my results or save a PDF
 Next: 5. Many hows together
 
 ## present-3-5
-Grammar: Simple present, topic 3 of 3
+Grammar: Simple present, topic 3 of 4
 Simple present: questions with how
 Explanation 1. How many or how much (0/10) 2. How old, tall or high (0/10) 3. How far, long, wide or deep (0/10) 4. How often, long, fast or well (0/10) 5. Many hows together (0/10) 6. Write the words (0/10) 7. Put in order (0/10) 8. Choose the question (0/10) 9. Ask about the marked words 1 (0/10) 10. Ask about the marked words 2 (0/10)
 Many hows together: choose
@@ -10213,7 +10369,7 @@ Print my results or save a PDF
 Next: 6. Write the words
 
 ## present-3-6
-Grammar: Simple present, topic 3 of 3
+Grammar: Simple present, topic 3 of 4
 Simple present: questions with how
 Explanation 1. How many or how much (0/10) 2. How old, tall or high (0/10) 3. How far, long, wide or deep (0/10) 4. How often, long, fast or well (0/10) 5. Many hows together (0/10) 6. Write the words (0/10) 7. Put in order (0/10) 8. Choose the question (0/10) 9. Ask about the marked words 1 (0/10) 10. Ask about the marked words 2 (0/10)
 Many hows together: write the words
@@ -10244,7 +10400,7 @@ Print my results or save a PDF
 Next: 7. Put in order
 
 ## present-3-7
-Grammar: Simple present, topic 3 of 3
+Grammar: Simple present, topic 3 of 4
 Simple present: questions with how
 Explanation 1. How many or how much (0/10) 2. How old, tall or high (0/10) 3. How far, long, wide or deep (0/10) 4. How often, long, fast or well (0/10) 5. Many hows together (0/10) 6. Write the words (0/10) 7. Put in order (0/10) 8. Choose the question (0/10) 9. Ask about the marked words 1 (0/10) 10. Ask about the marked words 2 (0/10)
 Put the question in order
@@ -10275,7 +10431,7 @@ Print my results or save a PDF
 Next: 8. Choose the question
 
 ## present-3-8
-Grammar: Simple present, topic 3 of 3
+Grammar: Simple present, topic 3 of 4
 Simple present: questions with how
 Explanation 1. How many or how much (0/10) 2. How old, tall or high (0/10) 3. How far, long, wide or deep (0/10) 4. How often, long, fast or well (0/10) 5. Many hows together (0/10) 6. Write the words (0/10) 7. Put in order (0/10) 8. Choose the question (0/10) 9. Ask about the marked words 1 (0/10) 10. Ask about the marked words 2 (0/10)
 Which question is correct?
@@ -10336,7 +10492,7 @@ Print my results or save a PDF
 Next: 9. Ask about the marked words 1
 
 ## present-3-9
-Grammar: Simple present, topic 3 of 3
+Grammar: Simple present, topic 3 of 4
 Simple present: questions with how
 Explanation 1. How many or how much (0/10) 2. How old, tall or high (0/10) 3. How far, long, wide or deep (0/10) 4. How often, long, fast or well (0/10) 5. Many hows together (0/10) 6. Write the words (0/10) 7. Put in order (0/10) 8. Choose the question (0/10) 9. Ask about the marked words 1 (0/10) 10. Ask about the marked words 2 (0/10)
 Ask about the marked words, with help
@@ -10367,7 +10523,7 @@ Print my results or save a PDF
 Next: 10. Ask about the marked words 2
 
 ## present-3-10
-Grammar: Simple present, topic 3 of 3
+Grammar: Simple present, topic 3 of 4
 Simple present: questions with how
 Explanation 1. How many or how much (0/10) 2. How old, tall or high (0/10) 3. How far, long, wide or deep (0/10) 4. How often, long, fast or well (0/10) 5. Many hows together (0/10) 6. Write the words (0/10) 7. Put in order (0/10) 8. Choose the question (0/10) 9. Ask about the marked words 1 (0/10) 10. Ask about the marked words 2 (0/10)
 Ask about the marked words, without help
@@ -10395,9 +10551,319 @@ Answer: How many tickets do you need? / How many tickets do we need? “How many
 This train goes 200 kilometers an hour .
 Answer: How fast does this train go? “How fast” (question word) + “does” (auxiliary) + “this train” (subject) + “go” (main verb).
 Print my results or save a PDF
+Next: 4. Ask about the marked words
+
+## present-4-1
+Grammar: Simple present, topic 4 of 4
+Simple present: ask about the marked words
+Explanation 1. To be, with help (0/10) 2. Do and does, with help (0/10) 3. Question words, with help (0/10) 4. How + one more word, with help (0/10) 5. All together, with help (0/10) 6. To be (0/10) 7. Do and does (0/10) 8. One sentence, many questions (0/10) 9. How + one more word (0/10) 10. All together (0/10)
+Ask about the marked words: to be, with help
+Write the question for the marked words. If the sentence has “I” or “we”, ask with “you”. If it has “my” or “our”, ask with “your”. In the other sentences, use the same subject. The question word is in parentheses.
+0 of 10 correct
+Start again
+The keys are in the drawer . (where)
+Answer: Where are the keys? “Where” (question word) + “are” (to be) + “the keys” (subject).
+My sister is at the dentist . (where)
+Answer: Where is your sister? “Where” (question word) + “is” (to be) + “your sister” (subject).
+The exam is on Thursday . (when)
+Answer: When is the exam? “When” (question word) + “is” (to be) + “the exam” (subject).
+Her birthday is in March . (when)
+Answer: When is her birthday? “When” (question word) + “is” (to be) + “her birthday” (subject).
+That tall man is my neighbor . (who)
+Answer: Who is that tall man? “Who” (question word) + “is” (to be) + “that tall man” (subject).
+His favorite food is lasagna . (what)
+Answer: What is his favorite food? “What” (question word) + “is” (to be) + “his favorite food” (subject).
+I am sad because my team is in last place . (why)
+Answer: Why are you sad? “Why” (question word) + “are” (to be) + “you” (subject) + “sad” (complement).
+The baby is six months old . (how old)
+Answer: How old is the baby? “How old” (question word) + “is” (to be) + “the baby” (subject).
+My parents are fine . (how)
+Answer: How are your parents? “How” (question word) + “are” (to be) + “your parents” (subject).
+They are never on time. (how often)
+Answer: How often are they on time? “How often” (question word) + “are” (to be) + “they” (subject) + “on time” (complement).
+Print my results or save a PDF
+Next: 2. Do and does, with help
+
+## present-4-2
+Grammar: Simple present, topic 4 of 4
+Simple present: ask about the marked words
+Explanation 1. To be, with help (0/10) 2. Do and does, with help (0/10) 3. Question words, with help (0/10) 4. How + one more word, with help (0/10) 5. All together, with help (0/10) 6. To be (0/10) 7. Do and does (0/10) 8. One sentence, many questions (0/10) 9. How + one more word (0/10) 10. All together (0/10)
+Ask about the marked words: do and does, with help
+Write the question for the marked words. If the sentence has “I” or “we”, ask with “you”. If it has “my” or “our”, ask with “your”. In the other sentences, use the same subject. The question word is in parentheses.
+0 of 10 correct
+Start again
+He works at the airport . (where)
+Answer: Where does he work? “Where” (question word) + “does” (auxiliary) + “he” (subject) + “work” (main verb).
+She studies biology . (what)
+Answer: What does she study? “What” (question word) + “does” (auxiliary) + “she” (subject) + “study” (main verb).
+The train leaves at 6:15 . (what time)
+Answer: What time does the train leave? / When does the train leave? “What time” (question word) + “does” (auxiliary) + “the train” (subject) + “leave” (main verb).
+I call my mother every Sunday. (who)
+Answer: Who do you call every Sunday? / Whom do you call every Sunday? “Who” (question word) + “do” (auxiliary) + “you” (subject) + “call” (main verb) + “every Sunday” (complement).
+They travel by boat . (how)
+Answer: How do they travel? “How” (question word) + “do” (auxiliary) + “they” (subject) + “travel” (main verb).
+We stay home because it is cold . (why)
+Answer: Why do you stay home? “Why” (question word) + “do” (auxiliary) + “you” (subject) + “stay” (main verb) + “home” (complement).
+The cat sleeps under my bed . (where)
+Answer: Where does the cat sleep? “Where” (question word) + “does” (auxiliary) + “the cat” (subject) + “sleep” (main verb).
+The children play chess after lunch . (when)
+Answer: When do the children play chess? “When” (question word) + “do” (auxiliary) + “the children” (subject) + “play” (main verb) + “chess” (complement).
+He needs a new passport . (what)
+Answer: What does he need? “What” (question word) + “does” (auxiliary) + “he” (subject) + “need” (main verb).
+She goes to church every Sunday . (how often)
+Answer: How often does she go to church? “How often” (question word) + “does” (auxiliary) + “she” (subject) + “go” (main verb) + “to church” (complement).
+Print my results or save a PDF
+Next: 3. Question words, with help
+
+## present-4-3
+Grammar: Simple present, topic 4 of 4
+Simple present: ask about the marked words
+Explanation 1. To be, with help (0/10) 2. Do and does, with help (0/10) 3. Question words, with help (0/10) 4. How + one more word, with help (0/10) 5. All together, with help (0/10) 6. To be (0/10) 7. Do and does (0/10) 8. One sentence, many questions (0/10) 9. How + one more word (0/10) 10. All together (0/10)
+Ask about the marked words: question words, with help
+Write the question for the marked words. If the sentence has “I” or “we”, ask with “you”. If it has “my” or “our”, ask with “your”. In the other sentences, use the same subject. The question word is in parentheses. If the marked words are the subject, do not use do or does.
+0 of 10 correct
+Start again
+Leo knows the password. (who)
+Answer: Who knows the password? “Who” (question word and subject) + “knows” (main verb) + “the password” (complement).
+I want the small box , not the large one. (which box)
+Answer: Which box do you want? “Which box” (question word) + “do” (auxiliary) + “you” (subject) + “want” (main verb).
+That is Fernanda’s coat. (whose coat)
+Answer: Whose coat is that? “Whose coat” (question word) + “is” (to be) + “that” (subject).
+We practice English with our teacher . (with whom)
+Answer: With whom do you practice English? / Who do you practice English with? / Whom do you practice English with? “With whom” (question word) + “do” (auxiliary) + “you” (subject) + “practice” (main verb) + “English” (complement).
+The museum is behind the station . (where)
+Answer: Where is the museum? “Where” (question word) + “is” (to be) + “the museum” (subject).
+A loud noise wakes the baby every night. (what)
+Answer: What wakes the baby every night? “What” (question word and subject) + “wakes” (main verb) + “the baby every night” (complement).
+Our English class is on Wednesdays . (when)
+Answer: When is your English class? “When” (question word) + “is” (to be) + “your English class” (subject).
+She wears gloves because her hands are cold . (why)
+Answer: Why does she wear gloves? “Why” (question word) + “does” (auxiliary) + “she” (subject) + “wear” (main verb) + “gloves” (complement).
+The soup is delicious . (how)
+Answer: How is the soup? “How” (question word) + “is” (to be) + “the soup” (subject).
+They speak Italian at home. (what language)
+Answer: What language do they speak at home? “What language” (question word) + “do” (auxiliary) + “they” (subject) + “speak” (main verb) + “at home” (complement).
+Print my results or save a PDF
+Next: 4. How + one more word, with help
+
+## present-4-4
+Grammar: Simple present, topic 4 of 4
+Simple present: ask about the marked words
+Explanation 1. To be, with help (0/10) 2. Do and does, with help (0/10) 3. Question words, with help (0/10) 4. How + one more word, with help (0/10) 5. All together, with help (0/10) 6. To be (0/10) 7. Do and does (0/10) 8. One sentence, many questions (0/10) 9. How + one more word (0/10) 10. All together (0/10)
+Ask about the marked words: how + one more word, with help
+Write the question for the marked words. If the sentence has “I” or “we”, ask with “you”. If it has “my” or “our”, ask with “your”. In the other sentences, use the same subject. The question word is in parentheses. After how many and how much, repeat the noun.
+0 of 10 correct
+Start again
+She has two sisters. (how many sisters)
+Answer: How many sisters does she have? “How many sisters” (question word) + “does” (auxiliary) + “she” (subject) + “have” (main verb).
+The ticket costs 12 dollars . (how much)
+Answer: How much does the ticket cost? “How much” (question word) + “does” (auxiliary) + “the ticket” (subject) + “cost” (main verb).
+We need a little flour. (how much flour)
+Answer: How much flour do you need? / How much flour do we need? “How much flour” (question word) + “do” (auxiliary) + “you” (subject) + “need” (main verb).
+His grandmother is 94 . (how old)
+Answer: How old is his grandmother? “How old” (question word) + “is” (to be) + “his grandmother” (subject).
+The beach is three kilometers from the hotel. (how far)
+Answer: How far is the beach from the hotel? “How far” (question word) + “is” (to be) + “the beach” (subject) + “from the hotel” (complement).
+I brush my teeth three times a day . (how often)
+Answer: How often do you brush your teeth? “How often” (question word) + “do” (auxiliary) + “you” (subject) + “brush” (main verb) + “your teeth” (complement).
+The flight takes two hours . (how long)
+Answer: How long does the flight take? “How long” (question word) + “does” (auxiliary) + “the flight” (subject) + “take” (main verb).
+The pool is two meters deep . (how deep)
+Answer: How deep is the pool? “How deep” (question word) + “is” (to be) + “the pool” (subject).
+This car goes 180 kilometers an hour . (how fast)
+Answer: How fast does this car go? “How fast” (question word) + “does” (auxiliary) + “this car” (subject) + “go” (main verb).
+Marta plays the violin very well . (how well)
+Answer: How well does Marta play the violin? “How well” (question word) + “does” (auxiliary) + “Marta” (subject) + “play” (main verb) + “the violin” (complement).
+Print my results or save a PDF
+Next: 5. All together, with help
+
+## present-4-5
+Grammar: Simple present, topic 4 of 4
+Simple present: ask about the marked words
+Explanation 1. To be, with help (0/10) 2. Do and does, with help (0/10) 3. Question words, with help (0/10) 4. How + one more word, with help (0/10) 5. All together, with help (0/10) 6. To be (0/10) 7. Do and does (0/10) 8. One sentence, many questions (0/10) 9. How + one more word (0/10) 10. All together (0/10)
+Ask about the marked words: all together, with help
+Write the question for the marked words. If the sentence has “I” or “we”, ask with “you”. If it has “my” or “our”, ask with “your”. In the other sentences, use the same subject. The question word is in parentheses. If the marked words are the subject, do not use do or does.
+0 of 10 correct
+Start again
+My office is on the third floor . (where)
+Answer: Where is your office? “Where” (question word) + “is” (to be) + “your office” (subject).
+He feeds the fish twice a day . (how often)
+Answer: How often does he feed the fish? “How often” (question word) + “does” (auxiliary) + “he” (subject) + “feed” (main verb) + “the fish” (complement).
+I work at night because the pay is better . (why)
+Answer: Why do you work at night? “Why” (question word) + “do” (auxiliary) + “you” (subject) + “work” (main verb) + “at night” (complement).
+My grandfather tells the best stories. (who)
+Answer: Who tells the best stories? “Who” (question word and subject) + “tells” (main verb) + “the best stories” (complement).
+The bank closes at four . (what time)
+Answer: What time does the bank close? / When does the bank close? “What time” (question word) + “does” (auxiliary) + “the bank” (subject) + “close” (main verb).
+The wall is three meters high . (how high)
+Answer: How high is the wall? “How high” (question word) + “is” (to be) + “the wall” (subject).
+These are my cousin’s toys. (whose toys)
+Answer: Whose toys are these? “Whose toys” (question word) + “are” (to be) + “these” (subject).
+She puts honey in her tea. (what)
+Answer: What does she put in her tea? “What” (question word) + “does” (auxiliary) + “she” (subject) + “put” (main verb) + “in her tea” (complement).
+My first class is at seven . (when)
+Answer: When is your first class? / What time is your first class? “When” (question word) + “is” (to be) + “your first class” (subject).
+They pay the rent in cash . (how)
+Answer: How do they pay the rent? “How” (question word) + “do” (auxiliary) + “they” (subject) + “pay” (main verb) + “the rent” (complement).
+Print my results or save a PDF
+Next: 6. To be
+
+## present-4-6
+Grammar: Simple present, topic 4 of 4
+Simple present: ask about the marked words
+Explanation 1. To be, with help (0/10) 2. Do and does, with help (0/10) 3. Question words, with help (0/10) 4. How + one more word, with help (0/10) 5. All together, with help (0/10) 6. To be (0/10) 7. Do and does (0/10) 8. One sentence, many questions (0/10) 9. How + one more word (0/10) 10. All together (0/10)
+Ask about the marked words: to be, without help
+Write the question for the marked words. If the sentence has “I” or “we”, ask with “you”. If it has “my” or “our”, ask with “your”. In the other sentences, use the same subject. Choose the question word.
+0 of 10 correct
+Start again
+The scissors are on the desk .
+Answer: Where are the scissors? “Where” (question word) + “are” (to be) + “the scissors” (subject).
+Our teacher is Mrs. Duarte .
+Answer: Who is your teacher? “Who” (question word) + “is” (to be) + “your teacher” (subject).
+The next holiday is in April .
+Answer: When is the next holiday? “When” (question word) + “is” (to be) + “the next holiday” (subject).
+The bread is hard because it is old .
+Answer: Why is the bread hard? “Why” (question word) + “is” (to be) + “the bread” (subject) + “hard” (complement).
+Her dress is green .
+Answer: What color is her dress? “What color” (question word) + “is” (to be) + “her dress” (subject).
+My daughters are eight and eleven years old .
+Answer: How old are your daughters? “How old” (question word) + “are” (to be) + “your daughters” (subject).
+The weather is cold and rainy today.
+Answer: How is the weather today? / What is the weather like today? “How” (question word) + “is” (to be) + “the weather” (subject) + “today” (complement).
+He is rarely at home.
+Answer: How often is he at home? “How often” (question word) + “is” (to be) + “he” (subject) + “at home” (complement).
+My favorite sport is volleyball .
+Answer: What is your favorite sport? “What” (question word) + “is” (to be) + “your favorite sport” (subject).
+Those glasses are Renata’s .
+Answer: Whose are those glasses? / Whose glasses are those? “Whose” (question word) + “are” (to be) + “those glasses” (subject).
+Print my results or save a PDF
+Next: 7. Do and does
+
+## present-4-7
+Grammar: Simple present, topic 4 of 4
+Simple present: ask about the marked words
+Explanation 1. To be, with help (0/10) 2. Do and does, with help (0/10) 3. Question words, with help (0/10) 4. How + one more word, with help (0/10) 5. All together, with help (0/10) 6. To be (0/10) 7. Do and does (0/10) 8. One sentence, many questions (0/10) 9. How + one more word (0/10) 10. All together (0/10)
+Ask about the marked words: do and does, without help
+Write the question for the marked words. If the sentence has “I” or “we”, ask with “you”. If it has “my” or “our”, ask with “your”. In the other sentences, use the same subject. Choose the question word.
+0 of 10 correct
+Start again
+They keep the milk in the fridge .
+Answer: Where do they keep the milk? “Where” (question word) + “do” (auxiliary) + “they” (subject) + “keep” (main verb) + “the milk” (complement).
+He reads the newspaper on the bus.
+Answer: What does he read on the bus? “What” (question word) + “does” (auxiliary) + “he” (subject) + “read” (main verb) + “on the bus” (complement).
+She trusts her brother .
+Answer: Who does she trust? / Whom does she trust? “Who” (question word) + “does” (auxiliary) + “she” (subject) + “trust” (main verb).
+The store opens at nine .
+Answer: What time does the store open? / When does the store open? “What time” (question word) + “does” (auxiliary) + “the store” (subject) + “open” (main verb).
+I take a taxi because my bag is heavy .
+Answer: Why do you take a taxi? “Why” (question word) + “do” (auxiliary) + “you” (subject) + “take” (main verb) + “a taxi” (complement).
+We cook on weekends .
+Answer: When do you cook? “When” (question word) + “do” (auxiliary) + “you” (subject) + “cook” (main verb).
+He opens bottles with his teeth .
+Answer: How does he open bottles? “How” (question word) + “does” (auxiliary) + “he” (subject) + “open” (main verb) + “bottles” (complement).
+The birds fly to the south in the fall.
+Answer: Where do the birds fly in the fall? “Where” (question word) + “do” (auxiliary) + “the birds” (subject) + “fly” (main verb) + “in the fall” (complement).
+I check my email every hour .
+Answer: How often do you check your email? “How often” (question word) + “do” (auxiliary) + “you” (subject) + “check” (main verb) + “your email” (complement).
+The boy wants a puppy .
+Answer: What does the boy want? “What” (question word) + “does” (auxiliary) + “the boy” (subject) + “want” (main verb).
+Print my results or save a PDF
+Next: 8. One sentence, many questions
+
+## present-4-8
+Grammar: Simple present, topic 4 of 4
+Simple present: ask about the marked words
+Explanation 1. To be, with help (0/10) 2. Do and does, with help (0/10) 3. Question words, with help (0/10) 4. How + one more word, with help (0/10) 5. All together, with help (0/10) 6. To be (0/10) 7. Do and does (0/10) 8. One sentence, many questions (0/10) 9. How + one more word (0/10) 10. All together (0/10)
+Ask about the marked words: one sentence, many questions, without help
+Write the question for the marked words. If the sentence has “I” or “we”, ask with “you”. If it has “my” or “our”, ask with “your”. In the other sentences, use the same subject. Choose the question word. If the marked words are the subject, do not use do or does.
+0 of 10 correct
+Start again
+Sandra meets her friends at the mall on Fridays.
+Answer: Who meets her friends at the mall on Fridays? “Who” (question word and subject) + “meets” (main verb) + “her friends at the mall on Fridays” (complement).
+Sandra meets her friends at the mall on Fridays.
+Answer: Who does Sandra meet at the mall on Fridays? / Whom does Sandra meet at the mall on Fridays? “Who” (question word) + “does” (auxiliary) + “Sandra” (subject) + “meet” (main verb) + “at the mall on Fridays” (complement).
+Sandra meets her friends at the mall on Fridays.
+Answer: Where does Sandra meet her friends on Fridays? “Where” (question word) + “does” (auxiliary) + “Sandra” (subject) + “meet” (main verb) + “her friends on Fridays” (complement).
+Sandra meets her friends at the mall on Fridays .
+Answer: When does Sandra meet her friends at the mall? “When” (question word) + “does” (auxiliary) + “Sandra” (subject) + “meet” (main verb) + “her friends at the mall” (complement).
+I buy fruit at the market in the morning.
+Answer: What do you buy at the market in the morning? “What” (question word) + “do” (auxiliary) + “you” (subject) + “buy” (main verb) + “at the market in the morning” (complement).
+I buy fruit at the market in the morning.
+Answer: Where do you buy fruit in the morning? “Where” (question word) + “do” (auxiliary) + “you” (subject) + “buy” (main verb) + “fruit in the morning” (complement).
+I buy fruit at the market in the morning .
+Answer: When do you buy fruit at the market? “When” (question word) + “do” (auxiliary) + “you” (subject) + “buy” (main verb) + “fruit at the market” (complement).
+Paulo goes to the gym by bike every day.
+Answer: Where does Paulo go by bike every day? “Where” (question word) + “does” (auxiliary) + “Paulo” (subject) + “go” (main verb) + “by bike every day” (complement).
+Paulo goes to the gym by bike every day.
+Answer: How does Paulo go to the gym every day? / How does Paulo get to the gym every day? “How” (question word) + “does” (auxiliary) + “Paulo” (subject) + “go” (main verb) + “to the gym every day” (complement).
+Paulo goes to the gym by bike every day .
+Answer: How often does Paulo go to the gym by bike? “How often” (question word) + “does” (auxiliary) + “Paulo” (subject) + “go” (main verb) + “to the gym by bike” (complement).
+Print my results or save a PDF
+Next: 9. How + one more word
+
+## present-4-9
+Grammar: Simple present, topic 4 of 4
+Simple present: ask about the marked words
+Explanation 1. To be, with help (0/10) 2. Do and does, with help (0/10) 3. Question words, with help (0/10) 4. How + one more word, with help (0/10) 5. All together, with help (0/10) 6. To be (0/10) 7. Do and does (0/10) 8. One sentence, many questions (0/10) 9. How + one more word (0/10) 10. All together (0/10)
+Ask about the marked words: how + one more word, without help
+Write the question for the marked words. If the sentence has “I” or “we”, ask with “you”. If it has “my” or “our”, ask with “your”. In the other sentences, use the same subject. Choose the question word. After how many and how much, repeat the noun.
+0 of 10 correct
+Start again
+The family has three cars.
+Answer: How many cars does the family have? “How many cars” (question word) + “does” (auxiliary) + “the family” (subject) + “have” (main verb).
+That jacket is 70 dollars .
+Answer: How much is that jacket? “How much” (question word) + “is” (to be) + “that jacket” (subject).
+He drinks a lot of coffee.
+Answer: How much coffee does he drink? “How much coffee” (question word) + “does” (auxiliary) + “he” (subject) + “drink” (main verb).
+The bridge is two kilometers long .
+Answer: How long is the bridge? “How long” (question word) + “is” (to be) + “the bridge” (subject).
+My son is 1.20 meters tall .
+Answer: How tall is your son? “How tall” (question word) + “is” (to be) + “your son” (subject).
+The station is 500 meters from the hotel.
+Answer: How far is the station from the hotel? “How far” (question word) + “is” (to be) + “the station” (subject) + “from the hotel” (complement).
+The baby is four kilos .
+Answer: How heavy is the baby? / How much does the baby weigh? “How heavy” (question word) + “is” (to be) + “the baby” (subject).
+They play cards once a week .
+Answer: How often do they play cards? “How often” (question word) + “do” (auxiliary) + “they” (subject) + “play” (main verb) + “cards” (complement).
+She sings really well .
+Answer: How well does she sing? / How does she sing? “How well” (question word) + “does” (auxiliary) + “she” (subject) + “sing” (main verb).
+The course lasts six months .
+Answer: How long does the course last? “How long” (question word) + “does” (auxiliary) + “the course” (subject) + “last” (main verb).
+Print my results or save a PDF
+Next: 10. All together
+
+## present-4-10
+Grammar: Simple present, topic 4 of 4
+Simple present: ask about the marked words
+Explanation 1. To be, with help (0/10) 2. Do and does, with help (0/10) 3. Question words, with help (0/10) 4. How + one more word, with help (0/10) 5. All together, with help (0/10) 6. To be (0/10) 7. Do and does (0/10) 8. One sentence, many questions (0/10) 9. How + one more word (0/10) 10. All together (0/10)
+Ask about the marked words: all together, without help
+Write the question for the marked words. If the sentence has “I” or “we”, ask with “you”. If it has “my” or “our”, ask with “your”. In the other sentences, use the same subject. Choose the question word. If the marked words are the subject, do not use do or does.
+0 of 10 correct
+Start again
+My wife drives the children to school.
+Answer: Who drives the children to school? “Who” (question word and subject) + “drives” (main verb) + “the children to school” (complement).
+The soccer field is 100 meters long .
+Answer: How long is the soccer field? “How long” (question word) + “is” (to be) + “the soccer field” (subject).
+I hide the chocolate in the closet .
+Answer: Where do you hide the chocolate? “Where” (question word) + “do” (auxiliary) + “you” (subject) + “hide” (main verb) + “the chocolate” (complement).
+He learns languages with an app .
+Answer: How does he learn languages? “How” (question word) + “does” (auxiliary) + “he” (subject) + “learn” (main verb) + “languages” (complement).
+That umbrella is Helena’s .
+Answer: Whose is that umbrella? / Whose umbrella is that? “Whose” (question word) + “is” (to be) + “that umbrella” (subject).
+Our train is at 8:40 .
+Answer: What time is your train? / When is your train? “What time” (question word) + “is” (to be) + “your train” (subject).
+She likes the old teacher , not the new one.
+Answer: Which teacher does she like? / Which one does she like? / Which does she like? “Which teacher” (question word) + “does” (auxiliary) + “she” (subject) + “like” (main verb).
+We are tired because our son wakes up at night .
+Answer: Why are you tired? “Why” (question word) + “are” (to be) + “you” (subject) + “tired” (complement).
+There are 24 students in the class.
+Answer: How many students are there in the class? / How many students are in the class? “How many students” (question word) + “are” (to be) + “there” (subject) + “in the class” (complement).
+He gives flowers to his wife every month.
+Answer: To whom does he give flowers every month? / Who does he give flowers to every month? / Whom does he give flowers to every month? “To whom” (question word) + “does” (auxiliary) + “he” (subject) + “give” (main verb) + “flowers every month” (complement).
+Print my results or save a PDF
 
 ## past-1-1
-Grammar: Simple past, topic 1 of 6
+Grammar: Simple past, topic 1 of 7
 Simple past: the verb to be
 Explanation 1. Was or were (0/10) 2. Negatives and questions (0/10) 3. Write the sentence (0/10)
 Was or were?
@@ -10448,7 +10914,7 @@ Print my results or save a PDF
 Next: 2. Negatives and questions
 
 ## past-1-2
-Grammar: Simple past, topic 1 of 6
+Grammar: Simple past, topic 1 of 7
 Simple past: the verb to be
 Explanation 1. Was or were (0/10) 2. Negatives and questions (0/10) 3. Write the sentence (0/10)
 To be: negatives, questions and short answers
@@ -10509,7 +10975,7 @@ Print my results or save a PDF
 Next: 3. Write the sentence
 
 ## past-1-3
-Grammar: Simple past, topic 1 of 6
+Grammar: Simple past, topic 1 of 7
 Simple past: the verb to be
 Explanation 1. Was or were (0/10) 2. Negatives and questions (0/10) 3. Write the sentence (0/10)
 Write sentences with was and were
@@ -10540,7 +11006,7 @@ Print my results or save a PDF
 Next: 2. Action verbs
 
 ## past-2-1
-Grammar: Simple past, topic 2 of 6
+Grammar: Simple past, topic 2 of 7
 Simple past: action verbs
 Explanation 1. Regular verbs (0/10) 2. Irregular verbs (0/10) 3. Mixed practice (0/10)
 Regular verbs
@@ -10571,7 +11037,7 @@ Print my results or save a PDF
 Next: 2. Irregular verbs
 
 ## past-2-2
-Grammar: Simple past, topic 2 of 6
+Grammar: Simple past, topic 2 of 7
 Simple past: action verbs
 Explanation 1. Regular verbs (0/10) 2. Irregular verbs (0/10) 3. Mixed practice (0/10)
 Irregular verbs
@@ -10602,7 +11068,7 @@ Print my results or save a PDF
 Next: 3. Mixed practice
 
 ## past-2-3
-Grammar: Simple past, topic 2 of 6
+Grammar: Simple past, topic 2 of 7
 Simple past: action verbs
 Explanation 1. Regular verbs (0/10) 2. Irregular verbs (0/10) 3. Mixed practice (0/10)
 Regular and irregular verbs together
@@ -10663,7 +11129,7 @@ Print my results or save a PDF
 Next: 3. To be and action verbs
 
 ## past-3-1
-Grammar: Simple past, topic 3 of 6
+Grammar: Simple past, topic 3 of 7
 Simple past: to be and action verbs together
 Explanation 1. Was, were or did (0/10) 2. Complete the story (0/10) 3. Write the sentence (0/10)
 Was, were or did?
@@ -10724,7 +11190,7 @@ Print my results or save a PDF
 Next: 2. Complete the story
 
 ## past-3-2
-Grammar: Simple past, topic 3 of 6
+Grammar: Simple past, topic 3 of 7
 Simple past: to be and action verbs together
 Explanation 1. Was, were or did (0/10) 2. Complete the story (0/10) 3. Write the sentence (0/10)
 Complete the story: my birthday
@@ -10755,7 +11221,7 @@ Print my results or save a PDF
 Next: 3. Write the sentence
 
 ## past-3-3
-Grammar: Simple past, topic 3 of 6
+Grammar: Simple past, topic 3 of 7
 Simple past: to be and action verbs together
 Explanation 1. Was, were or did (0/10) 2. Complete the story (0/10) 3. Write the sentence (0/10)
 Write sentences with be and action verbs
@@ -10786,7 +11252,7 @@ Print my results or save a PDF
 Next: 4. Basic questions order
 
 ## past-4-1
-Grammar: Simple past, topic 4 of 6
+Grammar: Simple past, topic 4 of 7
 Simple past: basic questions order
 Explanation 1. Name the parts (0/10) 2. Was, were or did (0/10) 3. Yes or no: to be (0/10) 4. Yes or no: did (0/10) 5. Question word + to be (0/10) 6. Question word + did (0/10) 7. Sentence to question (0/10) 8. Choose the question (0/10) 9. Ask about the marked words 1 (0/10) 10. Ask about the marked words 2 (0/10)
 Name the parts of the question
@@ -10877,7 +11343,7 @@ Print my results or save a PDF
 Next: 2. Was, were or did
 
 ## past-4-2
-Grammar: Simple past, topic 4 of 6
+Grammar: Simple past, topic 4 of 7
 Simple past: basic questions order
 Explanation 1. Name the parts (0/10) 2. Was, were or did (0/10) 3. Yes or no: to be (0/10) 4. Yes or no: did (0/10) 5. Question word + to be (0/10) 6. Question word + did (0/10) 7. Sentence to question (0/10) 8. Choose the question (0/10) 9. Ask about the marked words 1 (0/10) 10. Ask about the marked words 2 (0/10)
 Was, were or did?
@@ -10938,7 +11404,7 @@ Print my results or save a PDF
 Next: 3. Yes or no: to be
 
 ## past-4-3
-Grammar: Simple past, topic 4 of 6
+Grammar: Simple past, topic 4 of 7
 Simple past: basic questions order
 Explanation 1. Name the parts (0/10) 2. Was, were or did (0/10) 3. Yes or no: to be (0/10) 4. Yes or no: did (0/10) 5. Question word + to be (0/10) 6. Question word + did (0/10) 7. Sentence to question (0/10) 8. Choose the question (0/10) 9. Ask about the marked words 1 (0/10) 10. Ask about the marked words 2 (0/10)
 Yes or no questions with to be
@@ -10969,7 +11435,7 @@ Print my results or save a PDF
 Next: 4. Yes or no: did
 
 ## past-4-4
-Grammar: Simple past, topic 4 of 6
+Grammar: Simple past, topic 4 of 7
 Simple past: basic questions order
 Explanation 1. Name the parts (0/10) 2. Was, were or did (0/10) 3. Yes or no: to be (0/10) 4. Yes or no: did (0/10) 5. Question word + to be (0/10) 6. Question word + did (0/10) 7. Sentence to question (0/10) 8. Choose the question (0/10) 9. Ask about the marked words 1 (0/10) 10. Ask about the marked words 2 (0/10)
 Yes or no questions with did
@@ -11000,7 +11466,7 @@ Print my results or save a PDF
 Next: 5. Question word + to be
 
 ## past-4-5
-Grammar: Simple past, topic 4 of 6
+Grammar: Simple past, topic 4 of 7
 Simple past: basic questions order
 Explanation 1. Name the parts (0/10) 2. Was, were or did (0/10) 3. Yes or no: to be (0/10) 4. Yes or no: did (0/10) 5. Question word + to be (0/10) 6. Question word + did (0/10) 7. Sentence to question (0/10) 8. Choose the question (0/10) 9. Ask about the marked words 1 (0/10) 10. Ask about the marked words 2 (0/10)
 Question word + to be
@@ -11031,7 +11497,7 @@ Print my results or save a PDF
 Next: 6. Question word + did
 
 ## past-4-6
-Grammar: Simple past, topic 4 of 6
+Grammar: Simple past, topic 4 of 7
 Simple past: basic questions order
 Explanation 1. Name the parts (0/10) 2. Was, were or did (0/10) 3. Yes or no: to be (0/10) 4. Yes or no: did (0/10) 5. Question word + to be (0/10) 6. Question word + did (0/10) 7. Sentence to question (0/10) 8. Choose the question (0/10) 9. Ask about the marked words 1 (0/10) 10. Ask about the marked words 2 (0/10)
 Question word + did
@@ -11062,7 +11528,7 @@ Print my results or save a PDF
 Next: 7. Sentence to question
 
 ## past-4-7
-Grammar: Simple past, topic 4 of 6
+Grammar: Simple past, topic 4 of 7
 Simple past: basic questions order
 Explanation 1. Name the parts (0/10) 2. Was, were or did (0/10) 3. Yes or no: to be (0/10) 4. Yes or no: did (0/10) 5. Question word + to be (0/10) 6. Question word + did (0/10) 7. Sentence to question (0/10) 8. Choose the question (0/10) 9. Ask about the marked words 1 (0/10) 10. Ask about the marked words 2 (0/10)
 Change the sentence into a question
@@ -11093,7 +11559,7 @@ Print my results or save a PDF
 Next: 8. Choose the question
 
 ## past-4-8
-Grammar: Simple past, topic 4 of 6
+Grammar: Simple past, topic 4 of 7
 Simple past: basic questions order
 Explanation 1. Name the parts (0/10) 2. Was, were or did (0/10) 3. Yes or no: to be (0/10) 4. Yes or no: did (0/10) 5. Question word + to be (0/10) 6. Question word + did (0/10) 7. Sentence to question (0/10) 8. Choose the question (0/10) 9. Ask about the marked words 1 (0/10) 10. Ask about the marked words 2 (0/10)
 Which question is correct?
@@ -11154,7 +11620,7 @@ Print my results or save a PDF
 Next: 9. Ask about the marked words 1
 
 ## past-4-9
-Grammar: Simple past, topic 4 of 6
+Grammar: Simple past, topic 4 of 7
 Simple past: basic questions order
 Explanation 1. Name the parts (0/10) 2. Was, were or did (0/10) 3. Yes or no: to be (0/10) 4. Yes or no: did (0/10) 5. Question word + to be (0/10) 6. Question word + did (0/10) 7. Sentence to question (0/10) 8. Choose the question (0/10) 9. Ask about the marked words 1 (0/10) 10. Ask about the marked words 2 (0/10)
 Ask about the marked words, with help
@@ -11185,7 +11651,7 @@ Print my results or save a PDF
 Next: 10. Ask about the marked words 2
 
 ## past-4-10
-Grammar: Simple past, topic 4 of 6
+Grammar: Simple past, topic 4 of 7
 Simple past: basic questions order
 Explanation 1. Name the parts (0/10) 2. Was, were or did (0/10) 3. Yes or no: to be (0/10) 4. Yes or no: did (0/10) 5. Question word + to be (0/10) 6. Question word + did (0/10) 7. Sentence to question (0/10) 8. Choose the question (0/10) 9. Ask about the marked words 1 (0/10) 10. Ask about the marked words 2 (0/10)
 Ask about the marked words, without help
@@ -11216,7 +11682,7 @@ Print my results or save a PDF
 Next: 5. Question words
 
 ## past-5-1
-Grammar: Simple past, topic 5 of 6
+Grammar: Simple past, topic 5 of 7
 Simple past: the nine question words
 Explanation 1. What or which (0/10) 2. Who, whom or whose (0/10) 3. Where, when or why (0/10) 4. All nine words 1 (0/10) 5. All nine words 2 (0/10) 6. Write the word (0/10) 7. Put in order (0/10) 8. Choose the question (0/10) 9. Ask about the marked words 1 (0/10) 10. Ask about the marked words 2 (0/10)
 What or which?
@@ -11267,7 +11733,7 @@ Print my results or save a PDF
 Next: 2. Who, whom or whose
 
 ## past-5-2
-Grammar: Simple past, topic 5 of 6
+Grammar: Simple past, topic 5 of 7
 Simple past: the nine question words
 Explanation 1. What or which (0/10) 2. Who, whom or whose (0/10) 3. Where, when or why (0/10) 4. All nine words 1 (0/10) 5. All nine words 2 (0/10) 6. Write the word (0/10) 7. Put in order (0/10) 8. Choose the question (0/10) 9. Ask about the marked words 1 (0/10) 10. Ask about the marked words 2 (0/10)
 Who, whom or whose?
@@ -11328,7 +11794,7 @@ Print my results or save a PDF
 Next: 3. Where, when or why
 
 ## past-5-3
-Grammar: Simple past, topic 5 of 6
+Grammar: Simple past, topic 5 of 7
 Simple past: the nine question words
 Explanation 1. What or which (0/10) 2. Who, whom or whose (0/10) 3. Where, when or why (0/10) 4. All nine words 1 (0/10) 5. All nine words 2 (0/10) 6. Write the word (0/10) 7. Put in order (0/10) 8. Choose the question (0/10) 9. Ask about the marked words 1 (0/10) 10. Ask about the marked words 2 (0/10)
 Where, when or why?
@@ -11389,7 +11855,7 @@ Print my results or save a PDF
 Next: 4. All nine words 1
 
 ## past-5-4
-Grammar: Simple past, topic 5 of 6
+Grammar: Simple past, topic 5 of 7
 Simple past: the nine question words
 Explanation 1. What or which (0/10) 2. Who, whom or whose (0/10) 3. Where, when or why (0/10) 4. All nine words 1 (0/10) 5. All nine words 2 (0/10) 6. Write the word (0/10) 7. Put in order (0/10) 8. Choose the question (0/10) 9. Ask about the marked words 1 (0/10) 10. Ask about the marked words 2 (0/10)
 All nine question words: choose, part 1
@@ -11450,7 +11916,7 @@ Print my results or save a PDF
 Next: 5. All nine words 2
 
 ## past-5-5
-Grammar: Simple past, topic 5 of 6
+Grammar: Simple past, topic 5 of 7
 Simple past: the nine question words
 Explanation 1. What or which (0/10) 2. Who, whom or whose (0/10) 3. Where, when or why (0/10) 4. All nine words 1 (0/10) 5. All nine words 2 (0/10) 6. Write the word (0/10) 7. Put in order (0/10) 8. Choose the question (0/10) 9. Ask about the marked words 1 (0/10) 10. Ask about the marked words 2 (0/10)
 All nine question words: choose, part 2
@@ -11511,7 +11977,7 @@ Print my results or save a PDF
 Next: 6. Write the word
 
 ## past-5-6
-Grammar: Simple past, topic 5 of 6
+Grammar: Simple past, topic 5 of 7
 Simple past: the nine question words
 Explanation 1. What or which (0/10) 2. Who, whom or whose (0/10) 3. Where, when or why (0/10) 4. All nine words 1 (0/10) 5. All nine words 2 (0/10) 6. Write the word (0/10) 7. Put in order (0/10) 8. Choose the question (0/10) 9. Ask about the marked words 1 (0/10) 10. Ask about the marked words 2 (0/10)
 All nine question words: write the word
@@ -11542,7 +12008,7 @@ Print my results or save a PDF
 Next: 7. Put in order
 
 ## past-5-7
-Grammar: Simple past, topic 5 of 6
+Grammar: Simple past, topic 5 of 7
 Simple past: the nine question words
 Explanation 1. What or which (0/10) 2. Who, whom or whose (0/10) 3. Where, when or why (0/10) 4. All nine words 1 (0/10) 5. All nine words 2 (0/10) 6. Write the word (0/10) 7. Put in order (0/10) 8. Choose the question (0/10) 9. Ask about the marked words 1 (0/10) 10. Ask about the marked words 2 (0/10)
 Put the question in order
@@ -11573,7 +12039,7 @@ Print my results or save a PDF
 Next: 8. Choose the question
 
 ## past-5-8
-Grammar: Simple past, topic 5 of 6
+Grammar: Simple past, topic 5 of 7
 Simple past: the nine question words
 Explanation 1. What or which (0/10) 2. Who, whom or whose (0/10) 3. Where, when or why (0/10) 4. All nine words 1 (0/10) 5. All nine words 2 (0/10) 6. Write the word (0/10) 7. Put in order (0/10) 8. Choose the question (0/10) 9. Ask about the marked words 1 (0/10) 10. Ask about the marked words 2 (0/10)
 Which question is correct?
@@ -11634,7 +12100,7 @@ Print my results or save a PDF
 Next: 9. Ask about the marked words 1
 
 ## past-5-9
-Grammar: Simple past, topic 5 of 6
+Grammar: Simple past, topic 5 of 7
 Simple past: the nine question words
 Explanation 1. What or which (0/10) 2. Who, whom or whose (0/10) 3. Where, when or why (0/10) 4. All nine words 1 (0/10) 5. All nine words 2 (0/10) 6. Write the word (0/10) 7. Put in order (0/10) 8. Choose the question (0/10) 9. Ask about the marked words 1 (0/10) 10. Ask about the marked words 2 (0/10)
 Ask about the marked words, with help
@@ -11665,7 +12131,7 @@ Print my results or save a PDF
 Next: 10. Ask about the marked words 2
 
 ## past-5-10
-Grammar: Simple past, topic 5 of 6
+Grammar: Simple past, topic 5 of 7
 Simple past: the nine question words
 Explanation 1. What or which (0/10) 2. Who, whom or whose (0/10) 3. Where, when or why (0/10) 4. All nine words 1 (0/10) 5. All nine words 2 (0/10) 6. Write the word (0/10) 7. Put in order (0/10) 8. Choose the question (0/10) 9. Ask about the marked words 1 (0/10) 10. Ask about the marked words 2 (0/10)
 Ask about the marked words, without help
@@ -11696,7 +12162,7 @@ Print my results or save a PDF
 Next: 6. Questions with how
 
 ## past-6-1
-Grammar: Simple past, topic 6 of 6
+Grammar: Simple past, topic 6 of 7
 Simple past: questions with how
 Explanation 1. How many or how much (0/10) 2. How old, tall or high (0/10) 3. How far, long, wide or deep (0/10) 4. How often, long, fast or well (0/10) 5. Many hows together (0/10) 6. Write the words (0/10) 7. Put in order (0/10) 8. Choose the question (0/10) 9. Ask about the marked words 1 (0/10) 10. Ask about the marked words 2 (0/10)
 How many or how much?
@@ -11747,7 +12213,7 @@ Print my results or save a PDF
 Next: 2. How old, tall or high
 
 ## past-6-2
-Grammar: Simple past, topic 6 of 6
+Grammar: Simple past, topic 6 of 7
 Simple past: questions with how
 Explanation 1. How many or how much (0/10) 2. How old, tall or high (0/10) 3. How far, long, wide or deep (0/10) 4. How often, long, fast or well (0/10) 5. Many hows together (0/10) 6. Write the words (0/10) 7. Put in order (0/10) 8. Choose the question (0/10) 9. Ask about the marked words 1 (0/10) 10. Ask about the marked words 2 (0/10)
 How old, how tall or how high?
@@ -11808,7 +12274,7 @@ Print my results or save a PDF
 Next: 3. How far, long, wide or deep
 
 ## past-6-3
-Grammar: Simple past, topic 6 of 6
+Grammar: Simple past, topic 6 of 7
 Simple past: questions with how
 Explanation 1. How many or how much (0/10) 2. How old, tall or high (0/10) 3. How far, long, wide or deep (0/10) 4. How often, long, fast or well (0/10) 5. Many hows together (0/10) 6. Write the words (0/10) 7. Put in order (0/10) 8. Choose the question (0/10) 9. Ask about the marked words 1 (0/10) 10. Ask about the marked words 2 (0/10)
 How far, how long, how wide or how deep?
@@ -11879,7 +12345,7 @@ Print my results or save a PDF
 Next: 4. How often, long, fast or well
 
 ## past-6-4
-Grammar: Simple past, topic 6 of 6
+Grammar: Simple past, topic 6 of 7
 Simple past: questions with how
 Explanation 1. How many or how much (0/10) 2. How old, tall or high (0/10) 3. How far, long, wide or deep (0/10) 4. How often, long, fast or well (0/10) 5. Many hows together (0/10) 6. Write the words (0/10) 7. Put in order (0/10) 8. Choose the question (0/10) 9. Ask about the marked words 1 (0/10) 10. Ask about the marked words 2 (0/10)
 How often, how long, how fast or how well?
@@ -11950,7 +12416,7 @@ Print my results or save a PDF
 Next: 5. Many hows together
 
 ## past-6-5
-Grammar: Simple past, topic 6 of 6
+Grammar: Simple past, topic 6 of 7
 Simple past: questions with how
 Explanation 1. How many or how much (0/10) 2. How old, tall or high (0/10) 3. How far, long, wide or deep (0/10) 4. How often, long, fast or well (0/10) 5. Many hows together (0/10) 6. Write the words (0/10) 7. Put in order (0/10) 8. Choose the question (0/10) 9. Ask about the marked words 1 (0/10) 10. Ask about the marked words 2 (0/10)
 Many hows together: choose
@@ -12011,7 +12477,7 @@ Print my results or save a PDF
 Next: 6. Write the words
 
 ## past-6-6
-Grammar: Simple past, topic 6 of 6
+Grammar: Simple past, topic 6 of 7
 Simple past: questions with how
 Explanation 1. How many or how much (0/10) 2. How old, tall or high (0/10) 3. How far, long, wide or deep (0/10) 4. How often, long, fast or well (0/10) 5. Many hows together (0/10) 6. Write the words (0/10) 7. Put in order (0/10) 8. Choose the question (0/10) 9. Ask about the marked words 1 (0/10) 10. Ask about the marked words 2 (0/10)
 Many hows together: write the words
@@ -12042,7 +12508,7 @@ Print my results or save a PDF
 Next: 7. Put in order
 
 ## past-6-7
-Grammar: Simple past, topic 6 of 6
+Grammar: Simple past, topic 6 of 7
 Simple past: questions with how
 Explanation 1. How many or how much (0/10) 2. How old, tall or high (0/10) 3. How far, long, wide or deep (0/10) 4. How often, long, fast or well (0/10) 5. Many hows together (0/10) 6. Write the words (0/10) 7. Put in order (0/10) 8. Choose the question (0/10) 9. Ask about the marked words 1 (0/10) 10. Ask about the marked words 2 (0/10)
 Put the question in order
@@ -12073,7 +12539,7 @@ Print my results or save a PDF
 Next: 8. Choose the question
 
 ## past-6-8
-Grammar: Simple past, topic 6 of 6
+Grammar: Simple past, topic 6 of 7
 Simple past: questions with how
 Explanation 1. How many or how much (0/10) 2. How old, tall or high (0/10) 3. How far, long, wide or deep (0/10) 4. How often, long, fast or well (0/10) 5. Many hows together (0/10) 6. Write the words (0/10) 7. Put in order (0/10) 8. Choose the question (0/10) 9. Ask about the marked words 1 (0/10) 10. Ask about the marked words 2 (0/10)
 Which question is correct?
@@ -12134,7 +12600,7 @@ Print my results or save a PDF
 Next: 9. Ask about the marked words 1
 
 ## past-6-9
-Grammar: Simple past, topic 6 of 6
+Grammar: Simple past, topic 6 of 7
 Simple past: questions with how
 Explanation 1. How many or how much (0/10) 2. How old, tall or high (0/10) 3. How far, long, wide or deep (0/10) 4. How often, long, fast or well (0/10) 5. Many hows together (0/10) 6. Write the words (0/10) 7. Put in order (0/10) 8. Choose the question (0/10) 9. Ask about the marked words 1 (0/10) 10. Ask about the marked words 2 (0/10)
 Ask about the marked words, with help
@@ -12165,7 +12631,7 @@ Print my results or save a PDF
 Next: 10. Ask about the marked words 2
 
 ## past-6-10
-Grammar: Simple past, topic 6 of 6
+Grammar: Simple past, topic 6 of 7
 Simple past: questions with how
 Explanation 1. How many or how much (0/10) 2. How old, tall or high (0/10) 3. How far, long, wide or deep (0/10) 4. How often, long, fast or well (0/10) 5. Many hows together (0/10) 6. Write the words (0/10) 7. Put in order (0/10) 8. Choose the question (0/10) 9. Ask about the marked words 1 (0/10) 10. Ask about the marked words 2 (0/10)
 Ask about the marked words, without help
@@ -12192,6 +12658,316 @@ We bought ten chairs.
 Answer: How many chairs did you buy? / How many chairs did we buy? “How many chairs” (question word) + “did” (auxiliary) + “you” (subject) + “buy” (main verb).
 The train went 250 kilometers an hour .
 Answer: How fast did the train go? “How fast” (question word) + “did” (auxiliary) + “the train” (subject) + “go” (main verb).
+Print my results or save a PDF
+Next: 7. Ask about the marked words
+
+## past-7-1
+Grammar: Simple past, topic 7 of 7
+Simple past: ask about the marked words
+Explanation 1. To be, with help (0/10) 2. Did, with help (0/10) 3. Question words, with help (0/10) 4. How + one more word, with help (0/10) 5. All together, with help (0/10) 6. To be (0/10) 7. Did (0/10) 8. One sentence, many questions (0/10) 9. How + one more word (0/10) 10. All together (0/10)
+Ask about the marked words: to be, with help
+Write the question for the marked words. If the sentence has “I” or “we”, ask with “you”. If it has “my” or “our”, ask with “your”. In the other sentences, use the same subject. The question word is in parentheses.
+0 of 10 correct
+Start again
+The passports were in the safe . (where)
+Answer: Where were the passports? “Where” (question word) + “were” (to be) + “the passports” (subject).
+The doctor was at lunch . (where)
+Answer: Where was the doctor? “Where” (question word) + “was” (to be) + “the doctor” (subject).
+The first class was on Monday . (when)
+Answer: When was the first class? “When” (question word) + “was” (to be) + “the first class” (subject).
+Their anniversary was in June . (when)
+Answer: When was their anniversary? “When” (question word) + “was” (to be) + “their anniversary” (subject).
+The woman in the photo was my great-grandmother . (who)
+Answer: Who was the woman in the photo? “Who” (question word) + “was” (to be) + “the woman in the photo” (subject).
+The answer was 42 . (what)
+Answer: What was the answer? “What” (question word) + “was” (to be) + “the answer” (subject).
+I was nervous because it was my first day . (why)
+Answer: Why were you nervous? “Why” (question word) + “were” (to be) + “you” (subject) + “nervous” (complement).
+The castle was 500 years old . (how old)
+Answer: How old was the castle? “How old” (question word) + “was” (to be) + “the castle” (subject).
+The food was terrible . (how)
+Answer: How was the food? “How” (question word) + “was” (to be) + “the food” (subject).
+They were sometimes late. (how often)
+Answer: How often were they late? “How often” (question word) + “were” (to be) + “they” (subject) + “late” (complement).
+Print my results or save a PDF
+Next: 2. Did, with help
+
+## past-7-2
+Grammar: Simple past, topic 7 of 7
+Simple past: ask about the marked words
+Explanation 1. To be, with help (0/10) 2. Did, with help (0/10) 3. Question words, with help (0/10) 4. How + one more word, with help (0/10) 5. All together, with help (0/10) 6. To be (0/10) 7. Did (0/10) 8. One sentence, many questions (0/10) 9. How + one more word (0/10) 10. All together (0/10)
+Ask about the marked words: did, with help
+Write the question for the marked words. If the sentence has “I” or “we”, ask with “you”. If it has “my” or “our”, ask with “your”. In the other sentences, use the same subject. The question word is in parentheses.
+0 of 10 correct
+Start again
+She left her phone in the taxi . (where)
+Answer: Where did she leave her phone? “Where” (question word) + “did” (auxiliary) + “she” (subject) + “leave” (main verb) + “her phone” (complement).
+He broke his arm . (what)
+Answer: What did he break? “What” (question word) + “did” (auxiliary) + “he” (subject) + “break” (main verb).
+The bus left at 5:30 . (what time)
+Answer: What time did the bus leave? / When did the bus leave? “What time” (question word) + “did” (auxiliary) + “the bus” (subject) + “leave” (main verb).
+I met a famous actor in Rio. (who)
+Answer: Who did you meet in Rio? / Whom did you meet in Rio? “Who” (question word) + “did” (auxiliary) + “you” (subject) + “meet” (main verb) + “in Rio” (complement).
+They crossed the river in a small boat . (how)
+Answer: How did they cross the river? “How” (question word) + “did” (auxiliary) + “they” (subject) + “cross” (main verb) + “the river” (complement).
+We went home because the restaurant was full . (why)
+Answer: Why did you go home? “Why” (question word) + “did” (auxiliary) + “you” (subject) + “go” (main verb) + “home” (complement).
+The dog slept on the sofa . (where)
+Answer: Where did the dog sleep? “Where” (question word) + “did” (auxiliary) + “the dog” (subject) + “sleep” (main verb).
+The boys built the treehouse last summer . (when)
+Answer: When did the boys build the treehouse? “When” (question word) + “did” (auxiliary) + “the boys” (subject) + “build” (main verb) + “the treehouse” (complement).
+He forgot his umbrella . (what)
+Answer: What did he forget? “What” (question word) + “did” (auxiliary) + “he” (subject) + “forget” (main verb).
+She wrote to him every month . (how often)
+Answer: How often did she write to him? “How often” (question word) + “did” (auxiliary) + “she” (subject) + “write” (main verb) + “to him” (complement).
+Print my results or save a PDF
+Next: 3. Question words, with help
+
+## past-7-3
+Grammar: Simple past, topic 7 of 7
+Simple past: ask about the marked words
+Explanation 1. To be, with help (0/10) 2. Did, with help (0/10) 3. Question words, with help (0/10) 4. How + one more word, with help (0/10) 5. All together, with help (0/10) 6. To be (0/10) 7. Did (0/10) 8. One sentence, many questions (0/10) 9. How + one more word (0/10) 10. All together (0/10)
+Ask about the marked words: question words, with help
+Write the question for the marked words. If the sentence has “I” or “we”, ask with “you”. If it has “my” or “our”, ask with “your”. In the other sentences, use the same subject. The question word is in parentheses. If the marked words are the subject, do not use did.
+0 of 10 correct
+Start again
+Vitor found the keys. (who)
+Answer: Who found the keys? “Who” (question word and subject) + “found” (main verb) + “the keys” (complement).
+We visited the old museum , not the modern one. (which museum)
+Answer: Which museum did you visit? “Which museum” (question word) + “did” (auxiliary) + “you” (subject) + “visit” (main verb).
+That was Camila’s idea. (whose idea)
+Answer: Whose idea was that? “Whose idea” (question word) + “was” (to be) + “that” (subject).
+She went to the concert with her sister . (with whom)
+Answer: With whom did she go to the concert? / Who did she go to the concert with? / Whom did she go to the concert with? “With whom” (question word) + “did” (auxiliary) + “she” (subject) + “go” (main verb) + “to the concert” (complement).
+The accident was near the bridge . (where)
+Answer: Where was the accident? “Where” (question word) + “was” (to be) + “the accident” (subject).
+The wind opened the door. (what)
+Answer: What opened the door? “What” (question word and subject) + “opened” (main verb) + “the door” (complement).
+The job interview was yesterday morning . (when)
+Answer: When was the job interview? “When” (question word) + “was” (to be) + “the job interview” (subject).
+He sold the piano because he never played it . (why)
+Answer: Why did he sell the piano? “Why” (question word) + “did” (auxiliary) + “he” (subject) + “sell” (main verb) + “the piano” (complement).
+The trip was tiring . (how)
+Answer: How was the trip? “How” (question word) + “was” (to be) + “the trip” (subject).
+They spoke French in the meeting. (what language)
+Answer: What language did they speak in the meeting? “What language” (question word) + “did” (auxiliary) + “they” (subject) + “speak” (main verb) + “in the meeting” (complement).
+Print my results or save a PDF
+Next: 4. How + one more word, with help
+
+## past-7-4
+Grammar: Simple past, topic 7 of 7
+Simple past: ask about the marked words
+Explanation 1. To be, with help (0/10) 2. Did, with help (0/10) 3. Question words, with help (0/10) 4. How + one more word, with help (0/10) 5. All together, with help (0/10) 6. To be (0/10) 7. Did (0/10) 8. One sentence, many questions (0/10) 9. How + one more word (0/10) 10. All together (0/10)
+Ask about the marked words: how + one more word, with help
+Write the question for the marked words. If the sentence has “I” or “we”, ask with “you”. If it has “my” or “our”, ask with “your”. In the other sentences, use the same subject. The question word is in parentheses. After how many and how much, repeat the noun.
+0 of 10 correct
+Start again
+She made six mistakes. (how many mistakes)
+Answer: How many mistakes did she make? “How many mistakes” (question word) + “did” (auxiliary) + “she” (subject) + “make” (main verb).
+The repairs cost 900 dollars . (how much)
+Answer: How much did the repairs cost? “How much” (question word) + “did” (auxiliary) + “the repairs” (subject) + “cost” (main verb).
+We used very little salt. (how much salt)
+Answer: How much salt did you use? / How much salt did we use? “How much salt” (question word) + “did” (auxiliary) + “you” (subject) + “use” (main verb).
+The tree was 300 years old . (how old)
+Answer: How old was the tree? “How old” (question word) + “was” (to be) + “the tree” (subject).
+The hospital was ten kilometers from the village. (how far)
+Answer: How far was the hospital from the village? “How far” (question word) + “was” (to be) + “the hospital” (subject) + “from the village” (complement).
+I called the bank four times a day . (how often)
+Answer: How often did you call the bank? “How often” (question word) + “did” (auxiliary) + “you” (subject) + “call” (main verb) + “the bank” (complement).
+The movie lasted three hours . (how long)
+Answer: How long did the movie last? “How long” (question word) + “did” (auxiliary) + “the movie” (subject) + “last” (main verb).
+The snow was one meter deep . (how deep)
+Answer: How deep was the snow? “How deep” (question word) + “was” (to be) + “the snow” (subject).
+The winner ran 30 kilometers an hour . (how fast)
+Answer: How fast did the winner run? “How fast” (question word) + “did” (auxiliary) + “the winner” (subject) + “run” (main verb).
+The students did very well on the test. (how well)
+Answer: How well did the students do on the test? “How well” (question word) + “did” (auxiliary) + “the students” (subject) + “do” (main verb) + “on the test” (complement).
+Print my results or save a PDF
+Next: 5. All together, with help
+
+## past-7-5
+Grammar: Simple past, topic 7 of 7
+Simple past: ask about the marked words
+Explanation 1. To be, with help (0/10) 2. Did, with help (0/10) 3. Question words, with help (0/10) 4. How + one more word, with help (0/10) 5. All together, with help (0/10) 6. To be (0/10) 7. Did (0/10) 8. One sentence, many questions (0/10) 9. How + one more word (0/10) 10. All together (0/10)
+Ask about the marked words: all together, with help
+Write the question for the marked words. If the sentence has “I” or “we”, ask with “you”. If it has “my” or “our”, ask with “your”. In the other sentences, use the same subject. The question word is in parentheses. If the marked words are the subject, do not use did.
+0 of 10 correct
+Start again
+My wallet was under the car seat . (where)
+Answer: Where was your wallet? “Where” (question word) + “was” (to be) + “your wallet” (subject).
+He watered the plants once a week . (how often)
+Answer: How often did he water the plants? “How often” (question word) + “did” (auxiliary) + “he” (subject) + “water” (main verb) + “the plants” (complement).
+I learned English because I wanted a better job . (why)
+Answer: Why did you learn English? “Why” (question word) + “did” (auxiliary) + “you” (subject) + “learn” (main verb) + “English” (complement).
+My father taught me to swim. (who)
+Answer: Who taught you to swim? / Who taught me to swim? “Who” (question word and subject) + “taught” (main verb) + “you to swim” (complement).
+The show began at nine . (what time)
+Answer: What time did the show begin? / When did the show begin? “What time” (question word) + “did” (auxiliary) + “the show” (subject) + “begin” (main verb).
+The waves were four meters high . (how high)
+Answer: How high were the waves? “How high” (question word) + “were” (to be) + “the waves” (subject).
+Those were my brother’s records. (whose records)
+Answer: Whose records were those? “Whose records” (question word) + “were” (to be) + “those” (subject).
+She found a ring in the garden. (what)
+Answer: What did she find in the garden? “What” (question word) + “did” (auxiliary) + “she” (subject) + “find” (main verb) + “in the garden” (complement).
+My last vacation was in December . (when)
+Answer: When was your last vacation? “When” (question word) + “was” (to be) + “your last vacation” (subject).
+They paid the bill by card . (how)
+Answer: How did they pay the bill? “How” (question word) + “did” (auxiliary) + “they” (subject) + “pay” (main verb) + “the bill” (complement).
+Print my results or save a PDF
+Next: 6. To be
+
+## past-7-6
+Grammar: Simple past, topic 7 of 7
+Simple past: ask about the marked words
+Explanation 1. To be, with help (0/10) 2. Did, with help (0/10) 3. Question words, with help (0/10) 4. How + one more word, with help (0/10) 5. All together, with help (0/10) 6. To be (0/10) 7. Did (0/10) 8. One sentence, many questions (0/10) 9. How + one more word (0/10) 10. All together (0/10)
+Ask about the marked words: to be, without help
+Write the question for the marked words. If the sentence has “I” or “we”, ask with “you”. If it has “my” or “our”, ask with “your”. In the other sentences, use the same subject. Choose the question word.
+0 of 10 correct
+Start again
+The tickets were in my pocket .
+Answer: Where were the tickets? “Where” (question word) + “were” (to be) + “the tickets” (subject).
+My roommate was a boy from Chile .
+Answer: Who was your roommate? “Who” (question word) + “was” (to be) + “your roommate” (subject).
+The earthquake was in 1985 .
+Answer: When was the earthquake? “When” (question word) + “was” (to be) + “the earthquake” (subject).
+The street was dark because the lights were broken .
+Answer: Why was the street dark? “Why” (question word) + “was” (to be) + “the street” (subject) + “dark” (complement).
+His first car was yellow .
+Answer: What color was his first car? “What color” (question word) + “was” (to be) + “his first car” (subject).
+My children were three and five years old at that time.
+Answer: How old were your children at that time? “How old” (question word) + “were” (to be) + “your children” (subject) + “at that time” (complement).
+The party was fantastic .
+Answer: How was the party? “How” (question word) + “was” (to be) + “the party” (subject).
+She was often sick.
+Answer: How often was she sick? “How often” (question word) + “was” (to be) + “she” (subject) + “sick” (complement).
+The prize was a trip to Paris .
+Answer: What was the prize? “What” (question word) + “was” (to be) + “the prize” (subject).
+That guitar was Gustavo’s .
+Answer: Whose was that guitar? / Whose guitar was that? “Whose” (question word) + “was” (to be) + “that guitar” (subject).
+Print my results or save a PDF
+Next: 7. Did
+
+## past-7-7
+Grammar: Simple past, topic 7 of 7
+Simple past: ask about the marked words
+Explanation 1. To be, with help (0/10) 2. Did, with help (0/10) 3. Question words, with help (0/10) 4. How + one more word, with help (0/10) 5. All together, with help (0/10) 6. To be (0/10) 7. Did (0/10) 8. One sentence, many questions (0/10) 9. How + one more word (0/10) 10. All together (0/10)
+Ask about the marked words: did, without help
+Write the question for the marked words. If the sentence has “I” or “we”, ask with “you”. If it has “my” or “our”, ask with “your”. In the other sentences, use the same subject. Choose the question word.
+0 of 10 correct
+Start again
+They hid the money under the floor .
+Answer: Where did they hide the money? “Where” (question word) + “did” (auxiliary) + “they” (subject) + “hide” (main verb) + “the money” (complement).
+He told a joke at dinner.
+Answer: What did he tell at dinner? “What” (question word) + “did” (auxiliary) + “he” (subject) + “tell” (main verb) + “at dinner” (complement).
+She married her best friend .
+Answer: Who did she marry? / Whom did she marry? “Who” (question word) + “did” (auxiliary) + “she” (subject) + “marry” (main verb).
+The plane landed at midnight .
+Answer: What time did the plane land? / When did the plane land? “What time” (question word) + “did” (auxiliary) + “the plane” (subject) + “land” (main verb).
+I took a nap because I had a headache .
+Answer: Why did you take a nap? “Why” (question word) + “did” (auxiliary) + “you” (subject) + “take” (main verb) + “a nap” (complement).
+We moved here in 2019 .
+Answer: When did you move here? “When” (question word) + “did” (auxiliary) + “you” (subject) + “move” (main verb) + “here” (complement).
+He opened the can with a knife .
+Answer: How did he open the can? “How” (question word) + “did” (auxiliary) + “he” (subject) + “open” (main verb) + “the can” (complement).
+The family went to Portugal in July.
+Answer: Where did the family go in July? “Where” (question word) + “did” (auxiliary) + “the family” (subject) + “go” (main verb) + “in July” (complement).
+I washed my hands every ten minutes .
+Answer: How often did you wash your hands? “How often” (question word) + “did” (auxiliary) + “you” (subject) + “wash” (main verb) + “your hands” (complement).
+The thief stole two paintings .
+Answer: What did the thief steal? “What” (question word) + “did” (auxiliary) + “the thief” (subject) + “steal” (main verb).
+Print my results or save a PDF
+Next: 8. One sentence, many questions
+
+## past-7-8
+Grammar: Simple past, topic 7 of 7
+Simple past: ask about the marked words
+Explanation 1. To be, with help (0/10) 2. Did, with help (0/10) 3. Question words, with help (0/10) 4. How + one more word, with help (0/10) 5. All together, with help (0/10) 6. To be (0/10) 7. Did (0/10) 8. One sentence, many questions (0/10) 9. How + one more word (0/10) 10. All together (0/10)
+Ask about the marked words: one sentence, many questions, without help
+Write the question for the marked words. If the sentence has “I” or “we”, ask with “you”. If it has “my” or “our”, ask with “your”. In the other sentences, use the same subject. Choose the question word. If the marked words are the subject, do not use did.
+0 of 10 correct
+Start again
+Bruno met his wife in Lisbon in 2012.
+Answer: Who met his wife in Lisbon in 2012? “Who” (question word and subject) + “met” (main verb) + “his wife in Lisbon in 2012” (complement).
+Bruno met his wife in Lisbon in 2012.
+Answer: Who did Bruno meet in Lisbon in 2012? / Whom did Bruno meet in Lisbon in 2012? “Who” (question word) + “did” (auxiliary) + “Bruno” (subject) + “meet” (main verb) + “in Lisbon in 2012” (complement).
+Bruno met his wife in Lisbon in 2012.
+Answer: Where did Bruno meet his wife in 2012? “Where” (question word) + “did” (auxiliary) + “Bruno” (subject) + “meet” (main verb) + “his wife in 2012” (complement).
+Bruno met his wife in Lisbon in 2012 .
+Answer: When did Bruno meet his wife in Lisbon? “When” (question word) + “did” (auxiliary) + “Bruno” (subject) + “meet” (main verb) + “his wife in Lisbon” (complement).
+I saw a snake in the garden yesterday.
+Answer: What did you see in the garden yesterday? “What” (question word) + “did” (auxiliary) + “you” (subject) + “see” (main verb) + “in the garden yesterday” (complement).
+I saw a snake in the garden yesterday.
+Answer: Where did you see a snake yesterday? / Where did you see the snake yesterday? “Where” (question word) + “did” (auxiliary) + “you” (subject) + “see” (main verb) + “a snake yesterday” (complement).
+I saw a snake in the garden yesterday .
+Answer: When did you see a snake in the garden? / When did you see the snake in the garden? “When” (question word) + “did” (auxiliary) + “you” (subject) + “see” (main verb) + “a snake in the garden” (complement).
+Nina went to the lake by car every weekend.
+Answer: Where did Nina go by car every weekend? “Where” (question word) + “did” (auxiliary) + “Nina” (subject) + “go” (main verb) + “by car every weekend” (complement).
+Nina went to the lake by car every weekend.
+Answer: How did Nina go to the lake every weekend? / How did Nina get to the lake every weekend? “How” (question word) + “did” (auxiliary) + “Nina” (subject) + “go” (main verb) + “to the lake every weekend” (complement).
+Nina went to the lake by car every weekend .
+Answer: How often did Nina go to the lake by car? “How often” (question word) + “did” (auxiliary) + “Nina” (subject) + “go” (main verb) + “to the lake by car” (complement).
+Print my results or save a PDF
+Next: 9. How + one more word
+
+## past-7-9
+Grammar: Simple past, topic 7 of 7
+Simple past: ask about the marked words
+Explanation 1. To be, with help (0/10) 2. Did, with help (0/10) 3. Question words, with help (0/10) 4. How + one more word, with help (0/10) 5. All together, with help (0/10) 6. To be (0/10) 7. Did (0/10) 8. One sentence, many questions (0/10) 9. How + one more word (0/10) 10. All together (0/10)
+Ask about the marked words: how + one more word, without help
+Write the question for the marked words. If the sentence has “I” or “we”, ask with “you”. If it has “my” or “our”, ask with “your”. In the other sentences, use the same subject. Choose the question word. After how many and how much, repeat the noun.
+0 of 10 correct
+Start again
+The team scored five goals.
+Answer: How many goals did the team score? “How many goals” (question word) + “did” (auxiliary) + “the team” (subject) + “score” (main verb).
+Those sunglasses were 15 dollars .
+Answer: How much were those sunglasses? “How much” (question word) + “were” (to be) + “those sunglasses” (subject).
+He lost a lot of money.
+Answer: How much money did he lose? “How much money” (question word) + “did” (auxiliary) + “he” (subject) + “lose” (main verb).
+The line was 50 meters long .
+Answer: How long was the line? “How long” (question word) + “was” (to be) + “the line” (subject).
+The king was two meters tall .
+Answer: How tall was the king? “How tall” (question word) + “was” (to be) + “the king” (subject).
+The school was one block from our house.
+Answer: How far was the school from your house? “How far” (question word) + “was” (to be) + “the school” (subject) + “from your house” (complement).
+The suitcase was 25 kilos .
+Answer: How heavy was the suitcase? / How much did the suitcase weigh? “How heavy” (question word) + “was” (to be) + “the suitcase” (subject).
+They cleaned the pool once a month .
+Answer: How often did they clean the pool? “How often” (question word) + “did” (auxiliary) + “they” (subject) + “clean” (main verb) + “the pool” (complement).
+She drove really well .
+Answer: How well did she drive? / How did she drive? “How well” (question word) + “did” (auxiliary) + “she” (subject) + “drive” (main verb).
+The war lasted six years .
+Answer: How long did the war last? “How long” (question word) + “did” (auxiliary) + “the war” (subject) + “last” (main verb).
+Print my results or save a PDF
+Next: 10. All together
+
+## past-7-10
+Grammar: Simple past, topic 7 of 7
+Simple past: ask about the marked words
+Explanation 1. To be, with help (0/10) 2. Did, with help (0/10) 3. Question words, with help (0/10) 4. How + one more word, with help (0/10) 5. All together, with help (0/10) 6. To be (0/10) 7. Did (0/10) 8. One sentence, many questions (0/10) 9. How + one more word (0/10) 10. All together (0/10)
+Ask about the marked words: all together, without help
+Write the question for the marked words. If the sentence has “I” or “we”, ask with “you”. If it has “my” or “our”, ask with “your”. In the other sentences, use the same subject. Choose the question word. If the marked words are the subject, do not use did.
+0 of 10 correct
+Start again
+The police closed the road.
+Answer: Who closed the road? “Who” (question word and subject) + “closed” (main verb) + “the road” (complement).
+The tunnel was eight meters wide .
+Answer: How wide was the tunnel? “How wide” (question word) + “was” (to be) + “the tunnel” (subject).
+I left the car in front of the bank .
+Answer: Where did you leave the car? “Where” (question word) + “did” (auxiliary) + “you” (subject) + “leave” (main verb) + “the car” (complement).
+He fixed the chair with glue .
+Answer: How did he fix the chair? “How” (question word) + “did” (auxiliary) + “he” (subject) + “fix” (main verb) + “the chair” (complement).
+That phone was Priscila’s .
+Answer: Whose was that phone? / Whose phone was that? “Whose” (question word) + “was” (to be) + “that phone” (subject).
+Our flight was at 11:20 .
+Answer: What time was your flight? / When was your flight? “What time” (question word) + “was” (to be) + “your flight” (subject).
+She bought the leather bag , not the plastic one.
+Answer: Which bag did she buy? / Which one did she buy? / Which did she buy? “Which bag” (question word) + “did” (auxiliary) + “she” (subject) + “buy” (main verb).
+We were happy because we won the game .
+Answer: Why were you happy? “Why” (question word) + “were” (to be) + “you” (subject) + “happy” (complement).
+There were 200 people at the wedding.
+Answer: How many people were there at the wedding? / How many people were at the wedding? “How many people” (question word) + “were” (to be) + “there” (subject) + “at the wedding” (complement).
+He sent the letter to his lawyer last week.
+Answer: To whom did he send the letter last week? / Who did he send the letter to last week? / Whom did he send the letter to last week? “To whom” (question word) + “did” (auxiliary) + “he” (subject) + “send” (main verb) + “the letter last week” (complement).
 Print my results or save a PDF
 
 ## time-1-1
@@ -14537,7 +15313,7 @@ Rules for sounds 1. Minimal pairs 2. From IPA to words 3. Voice, place and manne
 Phonology
 Syllabification Rules for syllabification How to find the stress 1. Closed syllables 2. Open syllables 3. Silent final e 4. Vowel teams 5. Vowels with r 6. Double consonants 7. Word endings 8. The weak vowel (schwa) 9. Consonant + le 10. Vowel changes 11. Consonant changes 12. Stress changes 13. Prefixes 14. Suffixes Syllable weight Rules for syllable weight 1. Open or closed? 2. Light, heavy, super-heavy 3. Sonority and weight 4. Weight practice 1 5. Weight practice 2 6. Weight practice 3 7. Weight practice 4 8. Weight practice 5 9. Weight practice 6 10. Weight practice 7 11. Weight practice 8 12. Weight practice 9 13. Weight practice 10 Connected speech Rules for connected speech 1. Which sound joins them? 2. Disappear, link or lengthen? 3. Find the words
 Grammar
-Prepositions 1. Time: at, in, on 2. Place: at, in, on 3. since, for, from 4. until, by 5. Movement, between, among Simple present 1. Basic questions order 2. Question words 3. Questions with how Simple past 1. The verb to be 2. Action verbs 3. To be and action verbs 4. Basic questions order 5. Question words 6. Questions with how
+Prepositions 1. Time: at, in, on 2. Place: at, in, on 3. since, for, from 4. until, by 5. Movement, between, among Simple present 1. Basic questions order 2. Question words 3. Questions with how 4. Ask about the marked words Simple past 1. The verb to be 2. Action verbs 3. To be and action verbs 4. Basic questions order 5. Question words 6. Questions with how 7. Ask about the marked words
 Vocabulary
 1. Clock times and parts of the day 2. Days, months, seasons and dates 3. The future 4. Appointments and schedules 5. Holidays and vacations
 Numbers and math

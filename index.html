@@ -1814,6 +1814,40 @@ how deep | from top to bottom | two meters
 how wide | from side to side | six meters
 how well | quality of an action | very well`)]],
 sources:QUESTION_SOURCES('present')},
+'present-4':{nav:'4. Ask about the marked words',title:'Simple present: ask about the marked words',sub:true,intro:'The marked words are the answer. Take them out of the sentence and ask for them with a question word. Exercises 1 to 5 give you the question word. In exercises 6 to 10, you choose it.',
+steps:['Read the marked words. Are they a place, a time, a person, a reason or a quantity? Choose the question word.','Take the marked words out: He works at the airport becomes He works.','Find the verb. With am, is or are, put it before the subject. With another verb, put do or does before the subject and use the base form.','Change I and we to you, and my and our to your.','Put the question word first: Where does he work?'],
+rules:[`
+Sentences with to be: move am, is or are
+In the drawer → The keys are in the drawer. Where are the keys?
+Because I miss you → I am sad because I miss you. Why are you sad?
+^ 1`,`
+Sentences with other verbs: add do or does and use the base form
+Biology → She studies biology. What does she study?
+After lunch → They play after lunch. When do they play?
+^ 1 2`,`
+The marked words are the subject: do not use do or does
+A person → Leo knows the password. Who knows the password?
+A thing → A noise wakes the baby. What wakes the baby?
+^ 1 2`,`
+Numbers and quantities: how + one more word
+Two sisters → She has two sisters. How many sisters does she have?
+12 dollars → It costs 12 dollars. How much does it cost?
+Two hours → It takes two hours. How long does it take?
+^ -`],
+watch:['Do not repeat the answer in the question: Where does she live? Not “Where does she live in Rome?”','The -s goes to does, so the verb has no -s: What does he need? Not “What does he needs?”','After how many and how much, repeat the noun: How many cars do they have?','Keep the other parts of the sentence: I call Ana every Sunday. Who do you call every Sunday?'],
+tables:[['From the marked words to the question word',['Marked words','Question word'],rows(`
+in the drawer | where
+on Thursday, in March | when
+at 6:15 | what time, when
+because it is cold | why
+my mother | who
+my mother’s | whose
+by boat, with an app | how
+twice a day, never | how often
+two sisters | how many sisters
+12 dollars | how much
+the small one, not the large one | which one`)]],
+sources:QUESTION_SOURCES('present')},
 'past-1':{nav:'1. The verb to be',title:'Simple past: the verb to be',sub:true,intro:'Use was and were to talk about people, places and situations in the past. They are the past forms of am, is and are.',
 rules:[`
 Affirmative: was or were
@@ -2234,6 +2268,40 @@ how fast | How fast did the car go?
 how deep | How deep was the hole?
 how wide | How wide was the road?
 how well | How well did you sleep?`)]],
+sources:QUESTION_SOURCES('past')},
+'past-7':{nav:'7. Ask about the marked words',title:'Simple past: ask about the marked words',sub:true,intro:'The marked words are the answer. Take them out of the sentence and ask for them with a question word. Exercises 1 to 5 give you the question word. In exercises 6 to 10, you choose it.',
+steps:['Read the marked words. Are they a place, a time, a person, a reason or a quantity? Choose the question word.','Take the marked words out: She left her phone in the taxi becomes She left her phone.','Find the verb. With was or were, put it before the subject. With another verb, put did before the subject and use the base form.','Change I and we to you, and my and our to your.','Put the question word first: Where did she leave her phone?'],
+rules:[`
+Sentences with to be: move was or were
+In the safe → The passports were in the safe. Where were the passports?
+Because it was my first day → I was nervous because it was my first day. Why were you nervous?
+^ 1`,`
+Sentences with other verbs: add did and use the base form
+His arm → He broke his arm. What did he break?
+Last summer → They built it last summer. When did they build it?
+^ 1 2`,`
+The marked words are the subject: do not use did
+A person → Vitor found the keys. Who found the keys?
+A thing → The wind opened the door. What opened the door?
+^ 1 2`,`
+Numbers and quantities: how + one more word
+Six mistakes → She made six mistakes. How many mistakes did she make?
+900 dollars → It cost 900 dollars. How much did it cost?
+Three hours → It lasted three hours. How long did it last?
+^ -`],
+watch:['Do not repeat the answer in the question: Where did she go? Not “Where did she go to Rome?”','The past goes to did, so the verb goes back to the base form: What did he break? Not “What did he broke?”','After how many and how much, repeat the noun: How many goals did they score?','Keep the other parts of the sentence: I met Ana in Rio. Who did you meet in Rio?'],
+tables:[['From the marked words to the question word',['Marked words','Question word'],rows(`
+in the safe | where
+last summer, in 2019 | when
+at 5:30 | what time, when
+because it was late | why
+my brother | who
+my brother’s | whose
+by card, with a knife | how
+every month, sometimes | how often
+six mistakes | how many mistakes
+900 dollars | how much
+the old one, not the new one | which one`)]],
 sources:QUESTION_SOURCES('past')},
 'time-1':{nav:'1. Clock times and parts of the day',title:'Clock times and parts of the day',sub:true,intro:'How to ask for the time, how to say it, and the names of the parts of the day. American English comes first; British differences are marked UK.',
 rules:[`
@@ -3256,7 +3324,7 @@ const QUESTION_KINDS={
       :[join([...before,...after]),join([...before,t({do:'are',does:'is'}[aux]||(you?'were':'was')),...after])];
     return `${reply} → ${question(p)} # ${wrong.join(' | ')} # ${named(p)}`;
   },
-  ask:l=>{const [given,s]=l.split(' → '),all=s.split(' | ').flatMap(x=>/^Who \+ d/.test(x)?[x,x.replace('Who','Whom')]:x).map(partsOf);return `${given} → ${all.map(question).join(' | ')} # - # ${named(all[0])}`},
+  ask:l=>{const [given,s]=l.split(' → '),all=s.split(' | ').flatMap(x=>/^Who \+ (do|does|did) \+/.test(x)?[x,x.replace('Who','Whom')]:x).map(partsOf);return `${given} → ${all.map(question).join(' | ')} # - # ${named(all[0])}`},
   word:l=>l.includes(' → ')&&l.split(' # ').length<3?`${l}${l.includes(' # ')?'':' # -'} # ${WORD_USES[upper(l.split(' → ')[1].split(' # ')[0])]}`:l
 };
 const MARKED='Write the question for the marked words. If the sentence has “I” or “we”, ask with “you”. If it has “my” or “our”, ask with “your”. In the other sentences, use the same subject.';
@@ -3295,7 +3363,16 @@ const QUESTION_PAGES={
     {nav:'Put in order',title:'Put the question in order',text:'Put the words in the correct order.',...orderSet},
     {nav:'Choose the question',title:'Which question is correct?',text:'Read the answer and choose the question with the correct words in the correct order.',kind:'pick'},
     {nav:'Ask about the marked words 1',title:'Ask about the marked words, with help',text:MARKED+' The question words are in parentheses.',...askSet},
-    {nav:'Ask about the marked words 2',title:'Ask about the marked words, without help',text:MARKED+' Every question starts with “how” and one more word, for example how many or how far. After how many and how much, repeat the noun.',...askSet}]
+    {nav:'Ask about the marked words 2',title:'Ask about the marked words, without help',text:MARKED+' Every question starts with “how” and one more word, for example how many or how far. After how many and how much, repeat the noun.',...askSet}],
+  // Five exercises with the question word in parentheses, and then five without it.
+  marked:tense=>{
+    const helper=tense==='past'?'did':'do and does',about=['To be',upper(helper),'Question words','How + one more word','All together'];
+    const extra=['','',` If the marked words are the subject, do not use ${helper.replace('and','or')}.`,' After how many and how much, repeat the noun.',` If the marked words are the subject, do not use ${helper.replace('and','or')}.`];
+    return [1,0].flatMap(help=>about.map((name,i)=>{
+      const x=!help&&i===2?'One sentence, many questions':name;
+      return {nav:`${x}${help?', with help':''}`,title:`Ask about the marked words: ${lower(x)}${help?', with help':', without help'}`,text:MARKED+(help?' The question word is in parentheses.':' Choose the question word.')+extra[i],...askSet};
+    }));
+  }
 };
 const QUESTIONS={
 'present-1':`
@@ -3628,6 +3705,116 @@ The park is *one kilometer* from my house. → How far + is + the park + from yo
 The movie is *two hours long*. → How long + is + the movie
 We need *five* tickets. → How many tickets + do + you + need | How many tickets + do + we + need
 This train goes *200 kilometers an hour*. → How fast + does + this train + go`,
+'present-4':`
+The keys are *in the drawer*. (where) → Where + are + the keys
+My sister is *at the dentist*. (where) → Where + is + your sister
+The exam is *on Thursday*. (when) → When + is + the exam
+Her birthday is *in March*. (when) → When + is + her birthday
+That tall man is *my neighbor*. (who) → Who + is + that tall man
+His favorite food is *lasagna*. (what) → What + is + his favorite food
+I am sad *because my team is in last place*. (why) → Why + are + you + sad
+The baby is *six months old*. (how old) → How old + is + the baby
+My parents are *fine*. (how) → How + are + your parents
+They are *never* on time. (how often) → How often + are + they + on time
+
+He works *at the airport*. (where) → Where + does + he + work
+She studies *biology*. (what) → What + does + she + study
+The train leaves *at 6:15*. (what time) → What time + does + the train + leave | When + does + the train + leave
+I call *my mother* every Sunday. (who) → Who + do + you + call + every Sunday
+They travel *by boat*. (how) → How + do + they + travel
+We stay home *because it is cold*. (why) → Why + do + you + stay + home
+The cat sleeps *under my bed*. (where) → Where + does + the cat + sleep
+The children play chess *after lunch*. (when) → When + do + the children + play + chess
+He needs *a new passport*. (what) → What + does + he + need
+She goes to church *every Sunday*. (how often) → How often + does + she + go + to church
+
+*Leo* knows the password. (who) → Who + knows + the password
+I want *the small box*, not the large one. (which box) → Which box + do + you + want
+That is *Fernanda’s* coat. (whose coat) → Whose coat + is + that
+We practice English *with our teacher*. (with whom) → With whom + do + you + practice + English | Who + do + you + practice + English with
+The museum is *behind the station*. (where) → Where + is + the museum
+*A loud noise* wakes the baby every night. (what) → What + wakes + the baby every night
+Our English class is *on Wednesdays*. (when) → When + is + your English class
+She wears gloves *because her hands are cold*. (why) → Why + does + she + wear + gloves
+The soup is *delicious*. (how) → How + is + the soup
+They speak *Italian* at home. (what language) → What language + do + they + speak + at home
+
+She has *two* sisters. (how many sisters) → How many sisters + does + she + have
+The ticket costs *12 dollars*. (how much) → How much + does + the ticket + cost
+We need *a little* flour. (how much flour) → How much flour + do + you + need | How much flour + do + we + need
+His grandmother is *94*. (how old) → How old + is + his grandmother
+The beach is *three kilometers* from the hotel. (how far) → How far + is + the beach + from the hotel
+I brush my teeth *three times a day*. (how often) → How often + do + you + brush + your teeth
+The flight takes *two hours*. (how long) → How long + does + the flight + take
+The pool is *two meters deep*. (how deep) → How deep + is + the pool
+This car goes *180 kilometers an hour*. (how fast) → How fast + does + this car + go
+Marta plays the violin *very well*. (how well) → How well + does + Marta + play + the violin
+
+My office is *on the third floor*. (where) → Where + is + your office
+He feeds the fish *twice a day*. (how often) → How often + does + he + feed + the fish
+I work at night *because the pay is better*. (why) → Why + do + you + work + at night
+*My grandfather* tells the best stories. (who) → Who + tells + the best stories
+The bank closes *at four*. (what time) → What time + does + the bank + close | When + does + the bank + close
+The wall is *three meters high*. (how high) → How high + is + the wall
+These are *my cousin’s* toys. (whose toys) → Whose toys + are + these
+She puts *honey* in her tea. (what) → What + does + she + put + in her tea
+My first class is *at seven*. (when) → When + is + your first class | What time + is + your first class
+They pay the rent *in cash*. (how) → How + do + they + pay + the rent
+
+The scissors are *on the desk*. → Where + are + the scissors
+Our teacher is *Mrs. Duarte*. → Who + is + your teacher
+The next holiday is *in April*. → When + is + the next holiday
+The bread is hard *because it is old*. → Why + is + the bread + hard
+Her dress is *green*. → What color + is + her dress
+My daughters are *eight and eleven years old*. → How old + are + your daughters
+The weather is *cold and rainy* today. → How + is + the weather + today | What + is + the weather + like today
+He is *rarely* at home. → How often + is + he + at home
+My favorite sport is *volleyball*. → What + is + your favorite sport
+Those glasses are *Renata’s*. → Whose + are + those glasses | Whose glasses + are + those
+
+They keep the milk *in the fridge*. → Where + do + they + keep + the milk
+He reads *the newspaper* on the bus. → What + does + he + read + on the bus
+She trusts *her brother*. → Who + does + she + trust
+The store opens *at nine*. → What time + does + the store + open | When + does + the store + open
+I take a taxi *because my bag is heavy*. → Why + do + you + take + a taxi
+We cook *on weekends*. → When + do + you + cook
+He opens bottles *with his teeth*. → How + does + he + open + bottles
+The birds fly *to the south* in the fall. → Where + do + the birds + fly + in the fall
+I check my email *every hour*. → How often + do + you + check + your email
+The boy wants *a puppy*. → What + does + the boy + want
+
+*Sandra* meets her friends at the mall on Fridays. → Who + meets + her friends at the mall on Fridays
+Sandra meets *her friends* at the mall on Fridays. → Who + does + Sandra + meet + at the mall on Fridays
+Sandra meets her friends *at the mall* on Fridays. → Where + does + Sandra + meet + her friends on Fridays
+Sandra meets her friends at the mall *on Fridays*. → When + does + Sandra + meet + her friends at the mall
+I buy *fruit* at the market in the morning. → What + do + you + buy + at the market in the morning
+I buy fruit *at the market* in the morning. → Where + do + you + buy + fruit in the morning
+I buy fruit at the market *in the morning*. → When + do + you + buy + fruit at the market
+Paulo goes *to the gym* by bike every day. → Where + does + Paulo + go + by bike every day
+Paulo goes to the gym *by bike* every day. → How + does + Paulo + go + to the gym every day | How + does + Paulo + get + to the gym every day
+Paulo goes to the gym by bike *every day*. → How often + does + Paulo + go + to the gym by bike
+
+The family has *three* cars. → How many cars + does + the family + have
+That jacket is *70 dollars*. → How much + is + that jacket
+He drinks *a lot of* coffee. → How much coffee + does + he + drink
+The bridge is *two kilometers long*. → How long + is + the bridge
+My son is *1.20 meters tall*. → How tall + is + your son
+The station is *500 meters* from the hotel. → How far + is + the station + from the hotel
+The baby is *four kilos*. → How heavy + is + the baby | How much + does + the baby + weigh
+They play cards *once a week*. → How often + do + they + play + cards
+She sings *really well*. → How well + does + she + sing | How + does + she + sing
+The course lasts *six months*. → How long + does + the course + last
+
+*My wife* drives the children to school. → Who + drives + the children to school
+The soccer field is *100 meters long*. → How long + is + the soccer field
+I hide the chocolate *in the closet*. → Where + do + you + hide + the chocolate
+He learns languages *with an app*. → How + does + he + learn + languages
+That umbrella is *Helena’s*. → Whose + is + that umbrella | Whose umbrella + is + that
+Our train is *at 8:40*. → What time + is + your train | When + is + your train
+She likes *the old teacher*, not the new one. → Which teacher + does + she + like | Which one + does + she + like | Which + does + she + like
+We are tired *because our son wakes up at night*. → Why + are + you + tired
+There are *24* students in the class. → How many students + are + there + in the class | How many students + are + in the class
+He gives flowers *to his wife* every month. → To whom + does + he + give + flowers every month | Who + does + he + give + flowers to every month`,
 'past-4':`
 *Where* + did + you + go + last night
 What + *did* + she + buy + at the store
@@ -3957,9 +4144,119 @@ He cleaned the house *every Friday*. → How often + did + he + clean + the hous
 The restaurant was *two blocks* from our hotel. → How far + was + the restaurant + from your hotel
 The speech was *40 minutes long*. → How long + was + the speech
 We bought *ten* chairs. → How many chairs + did + you + buy | How many chairs + did + we + buy
-The train went *250 kilometers an hour*. → How fast + did + the train + go`};
+The train went *250 kilometers an hour*. → How fast + did + the train + go`,
+'past-7':`
+The passports were *in the safe*. (where) → Where + were + the passports
+The doctor was *at lunch*. (where) → Where + was + the doctor
+The first class was *on Monday*. (when) → When + was + the first class
+Their anniversary was *in June*. (when) → When + was + their anniversary
+The woman in the photo was *my great-grandmother*. (who) → Who + was + the woman in the photo
+The answer was *42*. (what) → What + was + the answer
+I was nervous *because it was my first day*. (why) → Why + were + you + nervous
+The castle was *500 years old*. (how old) → How old + was + the castle
+The food was *terrible*. (how) → How + was + the food
+They were *sometimes* late. (how often) → How often + were + they + late
+
+She left her phone *in the taxi*. (where) → Where + did + she + leave + her phone
+He broke *his arm*. (what) → What + did + he + break
+The bus left *at 5:30*. (what time) → What time + did + the bus + leave | When + did + the bus + leave
+I met *a famous actor* in Rio. (who) → Who + did + you + meet + in Rio
+They crossed the river *in a small boat*. (how) → How + did + they + cross + the river
+We went home *because the restaurant was full*. (why) → Why + did + you + go + home
+The dog slept *on the sofa*. (where) → Where + did + the dog + sleep
+The boys built the treehouse *last summer*. (when) → When + did + the boys + build + the treehouse
+He forgot *his umbrella*. (what) → What + did + he + forget
+She wrote to him *every month*. (how often) → How often + did + she + write + to him
+
+*Vitor* found the keys. (who) → Who + found + the keys
+We visited *the old museum*, not the modern one. (which museum) → Which museum + did + you + visit
+That was *Camila’s* idea. (whose idea) → Whose idea + was + that
+She went to the concert *with her sister*. (with whom) → With whom + did + she + go + to the concert | Who + did + she + go + to the concert with
+The accident was *near the bridge*. (where) → Where + was + the accident
+*The wind* opened the door. (what) → What + opened + the door
+The job interview was *yesterday morning*. (when) → When + was + the job interview
+He sold the piano *because he never played it*. (why) → Why + did + he + sell + the piano
+The trip was *tiring*. (how) → How + was + the trip
+They spoke *French* in the meeting. (what language) → What language + did + they + speak + in the meeting
+
+She made *six* mistakes. (how many mistakes) → How many mistakes + did + she + make
+The repairs cost *900 dollars*. (how much) → How much + did + the repairs + cost
+We used *very little* salt. (how much salt) → How much salt + did + you + use | How much salt + did + we + use
+The tree was *300 years old*. (how old) → How old + was + the tree
+The hospital was *ten kilometers* from the village. (how far) → How far + was + the hospital + from the village
+I called the bank *four times a day*. (how often) → How often + did + you + call + the bank
+The movie lasted *three hours*. (how long) → How long + did + the movie + last
+The snow was *one meter deep*. (how deep) → How deep + was + the snow
+The winner ran *30 kilometers an hour*. (how fast) → How fast + did + the winner + run
+The students did *very well* on the test. (how well) → How well + did + the students + do + on the test
+
+My wallet was *under the car seat*. (where) → Where + was + your wallet
+He watered the plants *once a week*. (how often) → How often + did + he + water + the plants
+I learned English *because I wanted a better job*. (why) → Why + did + you + learn + English
+*My father* taught me to swim. (who) → Who + taught + you to swim | Who + taught + me to swim
+The show began *at nine*. (what time) → What time + did + the show + begin | When + did + the show + begin
+The waves were *four meters high*. (how high) → How high + were + the waves
+Those were *my brother’s* records. (whose records) → Whose records + were + those
+She found *a ring* in the garden. (what) → What + did + she + find + in the garden
+My last vacation was *in December*. (when) → When + was + your last vacation
+They paid the bill *by card*. (how) → How + did + they + pay + the bill
+
+The tickets were *in my pocket*. → Where + were + the tickets
+My roommate was *a boy from Chile*. → Who + was + your roommate
+The earthquake was *in 1985*. → When + was + the earthquake
+The street was dark *because the lights were broken*. → Why + was + the street + dark
+His first car was *yellow*. → What color + was + his first car
+My children were *three and five years old* at that time. → How old + were + your children + at that time
+The party was *fantastic*. → How + was + the party
+She was *often* sick. → How often + was + she + sick
+The prize was *a trip to Paris*. → What + was + the prize
+That guitar was *Gustavo’s*. → Whose + was + that guitar | Whose guitar + was + that
+
+They hid the money *under the floor*. → Where + did + they + hide + the money
+He told *a joke* at dinner. → What + did + he + tell + at dinner
+She married *her best friend*. → Who + did + she + marry
+The plane landed *at midnight*. → What time + did + the plane + land | When + did + the plane + land
+I took a nap *because I had a headache*. → Why + did + you + take + a nap
+We moved here *in 2019*. → When + did + you + move + here
+He opened the can *with a knife*. → How + did + he + open + the can
+The family went *to Portugal* in July. → Where + did + the family + go + in July
+I washed my hands *every ten minutes*. → How often + did + you + wash + your hands
+The thief stole *two paintings*. → What + did + the thief + steal
+
+*Bruno* met his wife in Lisbon in 2012. → Who + met + his wife in Lisbon in 2012
+Bruno met *his wife* in Lisbon in 2012. → Who + did + Bruno + meet + in Lisbon in 2012
+Bruno met his wife *in Lisbon* in 2012. → Where + did + Bruno + meet + his wife in 2012
+Bruno met his wife in Lisbon *in 2012*. → When + did + Bruno + meet + his wife in Lisbon
+I saw *a snake* in the garden yesterday. → What + did + you + see + in the garden yesterday
+I saw a snake *in the garden* yesterday. → Where + did + you + see + a snake yesterday | Where + did + you + see + the snake yesterday
+I saw a snake in the garden *yesterday*. → When + did + you + see + a snake in the garden | When + did + you + see + the snake in the garden
+Nina went *to the lake* by car every weekend. → Where + did + Nina + go + by car every weekend
+Nina went to the lake *by car* every weekend. → How + did + Nina + go + to the lake every weekend | How + did + Nina + get + to the lake every weekend
+Nina went to the lake by car *every weekend*. → How often + did + Nina + go + to the lake by car
+
+The team scored *five* goals. → How many goals + did + the team + score
+Those sunglasses were *15 dollars*. → How much + were + those sunglasses
+He lost *a lot of* money. → How much money + did + he + lose
+The line was *50 meters long*. → How long + was + the line
+The king was *two meters tall*. → How tall + was + the king
+The school was *one block* from our house. → How far + was + the school + from your house
+The suitcase was *25 kilos*. → How heavy + was + the suitcase | How much + did + the suitcase + weigh
+They cleaned the pool *once a month*. → How often + did + they + clean + the pool
+She drove *really well*. → How well + did + she + drive | How + did + she + drive
+The war lasted *six years*. → How long + did + the war + last
+
+*The police* closed the road. → Who + closed + the road
+The tunnel was *eight meters wide*. → How wide + was + the tunnel
+I left the car *in front of the bank*. → Where + did + you + leave + the car
+He fixed the chair *with glue*. → How + did + he + fix + the chair
+That phone was *Priscila’s*. → Whose + was + that phone | Whose phone + was + that
+Our flight was *at 11:20*. → What time + was + your flight | When + was + your flight
+She bought *the leather bag*, not the plastic one. → Which bag + did + she + buy | Which one + did + she + buy | Which + did + she + buy
+We were happy *because we won the game*. → Why + were + you + happy
+There were *200* people at the wedding. → How many people + were + there + at the wedding | How many people + were + at the wedding
+He sent the letter *to his lawyer* last week. → To whom + did + he + send + the letter last week | Who + did + he + send + the letter to last week`};
 for(const [k,s] of Object.entries(QUESTIONS)){
-  const [tense,n]=k.split('-'),pages=Object.values(QUESTION_PAGES)[(n-1)%3](tense);
+  const [tense,n]=k.split('-'),pages=Object.values(QUESTION_PAGES)[n-(tense==='past'?4:1)](tense);
   s.split('\n\n').forEach((x,i)=>SETS[`${k}-${i+1}`]={...pages[i],nav:`${i+1}. ${pages[i].nav}`,items:lines(x).map(QUESTION_KINDS[pages[i].kind]).join('\n')});
 }
 // Small differences that are also correct: "one hundred (and) five", "is" or "is equal to", "ten minutes past", "9 a.m.".
