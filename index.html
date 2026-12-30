@@ -84,6 +84,7 @@ button:disabled,input:disabled,textarea:disabled{cursor:default;opacity:.75}
 .fb{margin:0;min-height:1.55em;font-weight:600}
 .ok .fb,mark{color:var(--ok)}.no .fb{color:var(--hot)}
 mark{background:none;font-weight:800;font-size:1.3em;line-height:1}
+.ask-this{font-weight:800;text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:4px}
 .gap{display:inline-block;width:2.2em;border-bottom:3px solid var(--hot);height:1em}
 .text{font-size:19px;line-height:2.7}
 .text p{max-width:75ch}
@@ -1265,6 +1266,8 @@ const ORDINALS='first second third fourth fifth sixth seventh eighth ninth tenth
 const COUNT=[...Array.from({length:31},(_,i)=>i+1),40,50,60,70,80,90,100,1000,1e6];
 const short=n=>n.toLocaleString('en-US')+(n%100>10&&n%100<14?'th':['th','st','nd','rd'][n%10]||'th');
 const rows=s=>lines(s).map(l=>l.split(' | '));
+// The question pages of the simple present and the simple past have the same sources.
+const QUESTION_SOURCES=t=>[['Question forms, British Council LearnEnglish','https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/question-forms'],t==='past'?['Past simple, British Council LearnEnglish','https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/past-simple']:['Present simple, British Council LearnEnglish','https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/present-simple'],['English interrogative words, Wikipedia','https://en.wikipedia.org/wiki/English_interrogative_words'],['Questions: word order and question words, Test-English (the model for the exercises about marked words; the sentences here are new)','https://test-english.com/grammar-points/a1/questions/3/']];
 const GUIDES={
 'numbers-rules':{nav:'Rules for numbers',title:'Rules for numbers',intro:'How to say and write numbers, dates, years, prices and times. American English comes first; British differences are marked UK.',
 rules:[`
@@ -1689,6 +1692,128 @@ tables:[['Consonants',['Sound','Examples','Voice'],rows(`
 /eɪ/ | say, hate, able
 /oʊ/ | no, boat, know`)]],
 sources:[COURSE,['English phonology, Wikipedia','https://en.wikipedia.org/wiki/English_phonology'],['International Phonetic Alphabet, Wikipedia','https://en.wikipedia.org/wiki/International_Phonetic_Alphabet'],['Tenseness, Wikipedia','https://en.wikipedia.org/wiki/Tenseness'],['Minimal pair, Wikipedia','https://en.wikipedia.org/wiki/Minimal_pair']]},
+'present-1':{nav:'1. Basic questions order',title:'Simple present: basic questions order',sub:true,intro:'English questions have a fixed order: question word (if there is one) + do, does or be + subject + main verb (if the first verb is not be) + complement.',
+steps:['Find the main verb. Is it be (am, is, are) or another verb, such as live or work?','With be, put am, is or are before the subject: Are you tired?','With another verb, put do or does before the subject, and the main verb in the base form after it: Do you work here?','If you need more than yes or no, put the question word first: Where do you work?'],
+rules:[`
+Questions with to be: be comes before the subject
+Yes or no → Is she at home? Are they from Peru?
+With a question word → Where is she? Who are they?
+Short answers → Yes, she is. No, they aren’t.
+^ 1`,`
+Questions with other verbs: do or does comes before the subject
+I, you, we, they → do: Do you like tea? Do they work here?
+He, she, it → does: Does he like tea? Does it rain a lot?
+Short answers → Yes, I do. No, he doesn’t.
+^ 1 2`,`
+The main verb: use the base form after do and does
+No -s → Does she live here? Not “Does she lives here?”
+Have, go, do → Does he have a car? Does it go downtown? What does she do?
+^ 1 2`,`
+The question word: it always comes first
+With be → Why are you late? How old is he?
+With do or does → When do they arrive? What time does it start?
+^ 1 2`,`
+Ask about a part of a sentence: the answer goes away and the question word comes first
+She lives in Lima. → Where does she live?
+He is late because of the rain. → Why is he late?
+I like jazz. → What do you like? (I becomes you.)
+^ 1`],
+watch:['Do not ask only with your voice, as in Portuguese. “You like coffee?” needs do: Do you like coffee?','Do not use do or does with be: Are you tired? Not “Do you be tired?”','Do not use be with another main verb: Do you work here? Not “Are you work here?”','The subject stays before the main verb: Where does Ana live? Not “Where lives Ana?”','A long subject stays together: Where do your brother and sister study?'],
+tables:[['The order of the parts',['Question word','Do or be','Subject','Main verb','Complement'],rows(`
+Where | do | you | work | on Fridays?
+What | does | she | eat | for lunch?
+- | Do | they | speak | English?
+Why | are | you | - | late?
+- | Is | the bank | - | open?`)]],
+sources:QUESTION_SOURCES('present')},
+'present-2':{nav:'2. Question words',title:'Simple present: the nine question words',sub:true,intro:'The nine main question words are what, which, who, whom, whose, where, when, why and how. The question word comes first, and then the question has the usual order.',
+rules:[`
+What and which: things and choices
+What: many possible answers → What do you want? What is your name?
+Which: a small group to choose from → Which do you want, tea or coffee?
+With a noun → What color is it? Which bus do you take?
+^ 1 3`,`
+Who and whom: people
+Who: in everyday English → Who is he? Who do you live with?
+Whom: formal, for a person who is not the subject → With whom do you live?
+After a preposition at the start → only whom: To whom do you write? Not “To who”.
+^ 3`,`
+Whose: the owner of a thing
+With a noun → Whose bag is this?
+Without a noun → Whose is this bag?
+Answer with ’s or a possessive → It’s Ana’s. It’s mine.
+^ 3`,`
+Where, when and why: place, time and reason
+Where → Where do you live? In Santos.
+When → When is your class? On Monday.
+Why → Why are you late? Because the bus was late.
+^ 1 2 3`,`
+How: the way or the condition
+The way → How do you go to work? By bus.
+The condition → How is your mother? She’s fine.
+^ 1 3`,`
+Questions about the subject: do not use do or does
+Who or what is the subject → Who lives here? What makes you happy?
+Which or whose + noun is the subject → Which bus goes downtown?
+The verb takes -s → Who wants coffee? Not “Who want coffee?”
+^ 1 2`],
+watch:['Whose and who’s sound the same. Whose asks about the owner, and who’s is the short form of who is.','In everyday English, the preposition usually goes to the end: Who do you live with? Where are you from?','What is he like? asks for a description. How is he? asks about his health or his life now.','Why is for questions, and because is for answers.'],
+tables:[['The nine question words',['Word','Asks about','Example'],rows(`
+what | a thing or information | What do you do?
+which | a choice | Which one do you like?
+who | a person | Who is your boss?
+whom | a person, formal | To whom do you write?
+whose | the owner | Whose phone is this?
+where | a place | Where do you work?
+when | a time | When do you study?
+why | a reason | Why are you sad?
+how | the way or the condition | How are you?`)]],
+sources:QUESTION_SOURCES('present')},
+'present-3':{nav:'3. Questions with how',title:'Simple present: questions with how',sub:true,intro:'Put an adjective or an adverb after how to ask about a quantity, an age, a size, a distance and much more. The two words stay together at the start of the question.',
+rules:[`
+How many and how much: quantity
+How many + plural noun, for things that you can count → How many brothers do you have?
+How much + noun that you cannot count → How much water do you drink?
+How much, for prices → How much is it? How much does it cost?
+^ -`,`
+How old, how tall and how high: age and height
+Age → How old are you? I’m twenty.
+People, trees, buildings → How tall is your father?
+Mountains, walls, distance from the ground → How high is the shelf?
+^ -`,`
+How far, how long, how wide and how deep: distance and size
+Distance → How far is the beach from here?
+Time or length → How long is the movie? How long is the table?
+From side to side → How wide is the river?
+From the top to the bottom → How deep is the pool?
+^ -`,`
+How often, how fast and how well: actions
+Frequency → How often do you exercise? Twice a week.
+Speed → How fast does it go?
+Quality → How well does she sing?
+^ -`,`
+The order: how + word + do or be + subject
+With be → How old is your son? How heavy is the bag?
+With do or does → How often does he call? How far do you walk?
+How many or how much + noun → How many books do you have?
+^ 1 2`],
+watch:['Do not separate the words: How old are you? Not “How are you old?”','For age, English uses be, not have: How old are you? Not “How many years do you have?”','Money, time, homework, bread and information go with how much. For coins, hours and pages, use how many.','How long asks about the amount of time, and when asks about the moment: How long is the class? One hour. When is the class? At nine.','When how many + noun is the subject, do not use do: How many people work here?'],
+tables:[['How + one more word',['Words','Asks about','Example answer'],rows(`
+how many | a number | three
+how much | an amount or a price | a little; ten dollars
+how old | age | thirty years old
+how tall | height | 1.70 meters
+how high | height from the ground | 2,000 meters
+how far | distance | five kilometers
+how long | time or length | two hours; three meters
+how often | frequency | once a week
+how big | size | very big; 60 square meters
+how heavy | weight | ten kilos
+how fast | speed | 100 kilometers an hour
+how deep | from top to bottom | two meters
+how wide | from side to side | six meters
+how well | quality of an action | very well`)]],
+sources:QUESTION_SOURCES('present')},
 'past-1':{nav:'1. The verb to be',title:'Simple past: the verb to be',sub:true,intro:'Use was and were to talk about people, places and situations in the past. They are the past forms of am, is and are.',
 rules:[`
 Affirmative: was or were
@@ -1989,6 +2114,127 @@ Question | Was she late? | Did she arrive late?
 Question word | Why was she late? | Why did she arrive late?
 Short answer | Yes, she was. | Yes, she did.`)]],
 sources:[['The verb be, British Council LearnEnglish','https://learnenglish.britishcouncil.org/english-grammar/verb-be'],['Past simple, British Council LearnEnglish','https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/past-simple'],['Sidney Greenbaum, The Oxford English Grammar (Oxford University Press, 1996), sections 5.14, 5.18 and 5.21','https://openlibrary.org/books/OL835936M']]},
+'past-4':{nav:'4. Basic questions order',title:'Simple past: basic questions order',sub:true,intro:'The order is the same as in the simple present: question word (if there is one) + did, was or were + subject + main verb (if the first verb is not be) + complement.',
+steps:['Find the main verb. Is it be (was, were) or another verb, such as went or worked?','With be, put was or were before the subject: Were you tired?','With another verb, put did before the subject, and the main verb in the base form after it: Did you work yesterday?','If you need more than yes or no, put the question word first: Where did you work?'],
+rules:[`
+Questions with to be: was or were comes before the subject
+Yes or no → Was she at home? Were they late?
+With a question word → Where was she? Who were they?
+Short answers → Yes, she was. No, they weren’t.
+^ 1`,`
+Questions with other verbs: did comes before the subject
+The same for all persons → Did you like it? Did he like it?
+Short answers → Yes, I did. No, he didn’t.
+^ 1 2`,`
+The main verb: use the base form after did
+Regular → Did she work? Not “Did she worked?”
+Irregular → Did they go? Not “Did they went?”
+^ 1 2`,`
+The question word: it always comes first
+With be → Why were you late? How old was he?
+With did → When did they arrive? What time did it start?
+^ 1 2`,`
+Ask about a part of a sentence: the answer goes away and the question word comes first
+She went to Lima. → Where did she go?
+He was late because of the rain. → Why was he late?
+I bought a hat. → What did you buy? (I becomes you.)
+^ 1`],
+watch:['Did already shows the past, so the main verb goes back to the base form: went becomes Did ... go?','Do not use did with be: Were you tired? Not “Did you be tired?”','Do not use was or were with another main verb: Did you work? Not “Were you work?”','The subject stays before the main verb: Where did Ana go? Not “Where went Ana?”','Born goes with be: When were you born? Not “When did you born?”'],
+tables:[['The order of the parts',['Question word','Did or be','Subject','Main verb','Complement'],rows(`
+Where | did | you | go | last night?
+What | did | she | eat | for lunch?
+- | Did | they | speak | English?
+Why | were | you | - | late?
+- | Was | the bank | - | open?`)]],
+sources:QUESTION_SOURCES('past')},
+'past-5':{nav:'5. Question words',title:'Simple past: the nine question words',sub:true,intro:'The nine main question words have the same meanings in all tenses. In the simple past, put did, was or were after the question word.',
+rules:[`
+What and which: things and choices
+What: many possible answers → What did you want? What was his name?
+Which: a small group to choose from → Which did you buy, the red one or the blue one?
+With a noun → What color was it? Which bus did you take?
+^ 1 3`,`
+Who and whom: people
+Who: in everyday English → Who was he? Who did you go with?
+Whom: formal, for a person who is not the subject → With whom did you go?
+After a preposition at the start → only whom: To whom did you write? Not “To who”.
+^ 3`,`
+Whose: the owner of a thing
+With a noun → Whose idea was it? Whose car did you use?
+Without a noun → Whose was that bag?
+Answer with ’s or a possessive → It was Ana’s. It was mine.
+^ 3`,`
+Where, when and why: place, time and reason
+Where → Where did you grow up? In Santos.
+When → When was your class? On Monday.
+Why → Why were you late? Because the bus was late.
+^ 1 2 3`,`
+How: the way or the condition
+The way → How did you get there? By bus.
+The condition → How was your trip? It was great.
+^ 1 3`,`
+Questions about the subject: do not use did
+Who or what is the subject → Who called you? What happened?
+Which or whose + noun is the subject → Which team won?
+The verb is in the past form → Who broke it? Not “Who did break it?”
+^ 1 2`],
+watch:['Who called you? asks about the person who made the call. Who did you call? asks about the person who received it.','In everyday English, the preposition usually goes to the end: Who did you travel with? What did you talk about?','What was it like? and How was it? both ask for an opinion about an experience.','Say What happened? Not “What did happen?”'],
+tables:[['The nine question words',['Word','Asks about','Example'],rows(`
+what | a thing or information | What did you do?
+which | a choice | Which one did you like?
+who | a person | Who was your boss?
+whom | a person, formal | To whom did you write?
+whose | the owner | Whose phone was that?
+where | a place | Where did you work?
+when | a time | When did you arrive?
+why | a reason | Why were you sad?
+how | the way or the condition | How was the party?`)]],
+sources:QUESTION_SOURCES('past')},
+'past-6':{nav:'6. Questions with how',title:'Simple past: questions with how',sub:true,intro:'Put an adjective or an adverb after how to ask about a quantity, an age, a size, a distance and much more. After these words, use did, was or were.',
+rules:[`
+How many and how much: quantity
+How many + plural noun, for things that you can count → How many photos did you take?
+How much + noun that you cannot count → How much time did you have?
+How much, for prices → How much was it? How much did it cost?
+^ -`,`
+How old, how tall and how high: age and height
+Age → How old were you in 2015? I was ten.
+People, trees, buildings → How tall was your grandfather?
+Mountains, walls, distance from the ground → How high did the balloon go?
+^ -`,`
+How far, how long, how wide and how deep: distance and size
+Distance → How far did you walk?
+Time or length → How long was the movie? How long did you wait?
+From side to side → How wide was the bridge?
+From the top to the bottom → How deep was the snow?
+^ -`,`
+How often, how fast and how well: actions
+Frequency → How often did you see her? Every week.
+Speed → How fast did he drive?
+Quality → How well did they play?
+^ -`,`
+The order: how + word + did or be + subject
+With be → How old was your son? How heavy was the bag?
+With did → How often did he call? How far did you run?
+How many or how much + noun → How many books did you read?
+^ 1 2`],
+watch:['Do not separate the words: How old were you? Not “How were you old?”','For age, English uses be, not have: How old were you? Not “How many years did you have?”','How long did you wait? asks about the amount of time. When did you wait? asks about the moment.','The verb stays in the base form after did: How much did it cost? How far did you go?','When how many + noun is the subject, do not use did: How many people came?'],
+tables:[['How + one more word',['Words','Example in the simple past'],rows(`
+how many | How many goals did they score?
+how much | How much was the dinner?
+how old | How old were you in that photo?
+how tall | How tall was the tree?
+how high | How high was the wall?
+how far | How far did you drive?
+how long | How long did the storm last?
+how often | How often did you practice?
+how big | How big was the fish?
+how heavy | How heavy was your suitcase?
+how fast | How fast did the car go?
+how deep | How deep was the hole?
+how wide | How wide was the road?
+how well | How well did you sleep?`)]],
+sources:QUESTION_SOURCES('past')},
 'time-1':{nav:'1. Clock times and parts of the day',title:'Clock times and parts of the day',sub:true,intro:'How to ask for the time, how to say it, and the names of the parts of the day. American English comes first; British differences are marked UK.',
 rules:[`
 Ask for the time: three useful questions
@@ -2970,12 +3216,759 @@ wife in mid-wife /waɪf/ → super-heavy # - # Diphthong + coda: 2 + 1 = 3 µ. T
 cap /kæp/ → heavy # - # Short vowel + coda: 1 + 1 = 2 µ.
 ca in ap-pli-ca-ble /kə/ → light # - # Short vowel, no coda: 1 µ.
 jump /dʒʌmp/ → super-heavy # - # Short vowel + two consonants: 1 + 2 = 3 µ. The coda is /mp/.`].forEach((items,i)=>SETS['weight-'+(i+4)]={...SETS['weight-2'],pack:true,nav:`${i+4}. Weight practice ${i+1}`,title:`Light, heavy or super-heavy? Practice ${i+1}`,items});
+// Questions in the simple present and the simple past. A line has the parts of the question, in order: question word + do or be + subject + main verb + complement.
+// From these parts, each kind of exercise makes its cards, and the explanation of every card names the parts.
+const ASKS=/^((with|to|for|from|about|in|at) )?(what|which|who|whom|whose|where|when|why|how)\b/i,BE=['am','is','are','was','were'],DO=['do','does','did'];
+const upper=s=>s[0].toUpperCase()+s.slice(1),lower=s=>s[0].toLowerCase()+s.slice(1);
+const partsOf=s=>{
+  const x=s.split(' + '),out=[],add=(text,part)=>text&&out.push({text,part});
+  if(ASKS.test(x[0])){
+    const word=x.shift();
+    if(![...BE,...DO].includes(x[0])){add(word,'question word and subject');add(x.shift(),'main verb');add(x.join(' '),'complement');return out}
+    add(word,'question word');
+  }
+  const aux=x.shift(),be=BE.includes(aux.toLowerCase());
+  add(aux,be?'to be':'auxiliary');add(x.shift(),'subject');
+  if(!be)add(x.shift(),'main verb');
+  add(x.join(' '),'complement');
+  return out;
+};
+const question=p=>p.map(x=>x.text).join(' ')+'?',named=p=>p.map(x=>`“${x.text}” (${x.part})`).join(' + ')+'.';
+const PART_NAMES=['question word','auxiliary','to be','subject','main verb','complement'];
+const WORD_USES={What:'“What” asks about a thing, an activity or information.',Which:'“Which” asks you to choose from a small group.',Who:'“Who” asks about a person.',Whom:'“Whom” asks about a person who is not the subject. Use it after a preposition.',Whose:'“Whose” asks who the owner is.',Where:'“Where” asks about a place.',When:'“When” asks about a time.',Why:'“Why” asks about a reason. The answer often has “because”.',How:'“How” asks about the way or the condition.',
+  'How many':'Use “how many” with things that you can count, in the plural.','How much':'Use “how much” for a price or with things that you cannot count.','How old':'“How old” asks about age. English uses be, not have.','How tall':'“How tall” asks about the height of people, trees and buildings.','How high':'“How high” asks about the distance from the ground, or the height of mountains and walls.','How far':'“How far” asks about distance.','How long':'“How long” asks about an amount of time, or the length of a thing.','How often':'“How often” asks about frequency.','How big':'“How big” asks about size.','How fast':'“How fast” asks about speed.','How heavy':'“How heavy” asks about weight.','How deep':'“How deep” asks about the distance from the top to the bottom.','How wide':'“How wide” asks about the distance from side to side.','How well':'“How well” asks about the quality of an action.','How hot':'“How hot” asks about a high temperature.','How cold':'“How cold” asks about a low temperature.','How early':'“How early” asks about a time that is before the usual time.','How late':'“How late” asks about a time that is after the usual time.','How good':'“How good” asks about the quality of a thing or a person.','How difficult':'“How difficult” asks about the level of difficulty.','How expensive':'“How expensive” asks if the price is high or low.'};
+const QUESTION_KINDS={
+  part:s=>{const p=partsOf(s.replaceAll('*','')),i=s.split(' + ').findIndex(x=>x[0]==='*');return `${p.map((x,n)=>n===i?`*${x.text}*`:x.text).join(' ')}? → ${p[i].part} # - # ${named(p)}`},
+  aux:s=>{
+    const p=partsOf(s),i=p.findIndex(x=>['auxiliary','to be'].includes(x.part)),{text,part}=p[i],verb=p.find(x=>x.part==='main verb');
+    return `${p.map((x,n)=>n===i?'_':x.text).join(' ')}? → ${lower(text)} # - # ${verb?`The main verb is “${verb.text}”, so the question needs an auxiliary`:'There is no other main verb, so the question needs be'}. With “${p[i+1].text}”, use “${lower(text)}”.`;
+  },
+  order:s=>{
+    const x=s.split(' + '),mixed=[lower(x[0]),...x.slice(1)].sort((a,b)=>a.toLowerCase()<b.toLowerCase()?-1:1);
+    if(mixed.every((w,i)=>w===(i?x[i]:lower(x[0]))))mixed.reverse();
+    return `${mixed.join(' / ')} → ${question(partsOf(s))} # - # ${named(partsOf(s))}`;
+  },
+  // The two wrong questions have the typical mistakes: no inversion or no auxiliary, and be in the place of do or do in the place of be.
+  pick:l=>{
+    const [reply,s]=l.split(' → '),p=partsOf(s),i=p[0].part==='question word'?1:0,{text,part}=p[i],aux=lower(text),before=p.slice(0,i),after=p.slice(i+1),you=/^(you|we|they)$/.test(after[0].text);
+    const join=x=>upper(question(x)),t=text=>({text}),be=part==='to be';
+    const wrong=be?[join([...before,after[0],t(aux),...after.slice(1)]),join([...before,t({is:'does',are:'do'}[aux]||'did'),after[0],t('be'),...after.slice(1)])]
+      :[join([...before,...after]),join([...before,t({do:'are',does:'is'}[aux]||(you?'were':'was')),...after])];
+    return `${reply} → ${question(p)} # ${wrong.join(' | ')} # ${named(p)}`;
+  },
+  ask:l=>{const [given,s]=l.split(' → '),all=s.split(' | ').flatMap(x=>/^Who \+ d/.test(x)?[x,x.replace('Who','Whom')]:x).map(partsOf);return `${given} → ${all.map(question).join(' | ')} # - # ${named(all[0])}`},
+  word:l=>l.includes(' → ')&&l.split(' # ').length<3?`${l}${l.includes(' # ')?'':' # -'} # ${WORD_USES[upper(l.split(' → ')[1].split(' # ')[0])]}`:l
+};
+const MARKED='Write the question for the marked words. If the sentence has “I” or “we”, ask with “you”. If it has “my” or “our”, ask with “your”. In the other sentences, use the same subject.';
+const writeSet={hint:'Write the question',exact:true},orderSet={...writeSet,kind:'order'},askSet={...writeSet,kind:'ask'};
+const QUESTION_PAGES={
+  order:tense=>[
+    {nav:'Name the parts',title:'Name the parts of the question',text:'Which part of the question are the marked words? The auxiliary is do, does or did. It helps the main verb.',kind:'part',choices:PART_NAMES},
+    tense==='past'?{nav:'Was, were or did',title:'Was, were or did?',text:'Find the main verb and the subject. Then choose the correct word.',kind:'aux',choices:['was','were','did']}
+      :{nav:'Am, is, are, do or does',title:'Am, is, are, do or does?',text:'Find the main verb and the subject. Then choose the correct word.',kind:'aux',choices:['am','is','are','do','does']},
+    {nav:'Yes or no: to be',title:'Yes or no questions with to be',text:'Put the words in the correct order: to be + subject + complement.',...orderSet},
+    {nav:'Yes or no: '+(tense==='past'?'did':'do and does'),title:'Yes or no questions with '+(tense==='past'?'did':'do and does'),text:'Put the words in the correct order: auxiliary + subject + main verb + complement.',...orderSet},
+    {nav:'Question word + to be',title:'Question word + to be',text:'Put the words in the correct order: question word + to be + subject + complement.',...orderSet},
+    {nav:'Question word + '+(tense==='past'?'did':'do or does'),title:'Question word + '+(tense==='past'?'did':'do or does'),text:'Put the words in the correct order: question word + auxiliary + subject + main verb + complement.',...orderSet},
+    {nav:'Sentence to question',title:'Change the sentence into a question',text:'Write the yes or no question for each sentence. Keep the same subject.',...askSet},
+    {nav:'Choose the question',title:'Which question is correct?',text:'Read the answer and choose the question with the correct words in the correct order.',kind:'pick'},
+    {nav:'Ask about the marked words 1',title:'Ask about the marked words, with help',text:MARKED+' The question word is in parentheses.',...askSet},
+    {nav:'Ask about the marked words 2',title:'Ask about the marked words, without help',text:MARKED+' Choose the question word: what, who, where, when, why, how, how old or how often.',...askSet}],
+  words:()=>[
+    {nav:'What or which',title:'What or which?',text:'Choose the correct question word. Use “which” when there is a small group to choose from.',kind:'word',choices:['what','which']},
+    {nav:'Who, whom or whose',title:'Who, whom or whose?',text:'Choose the correct question word. In these exercises, use “whom” only after a preposition: with whom, to whom, for whom.',kind:'word',choices:['who','whom','whose']},
+    {nav:'Where, when or why',title:'Where, when or why?',text:'Read the question and the answer. Then choose the correct question word.',kind:'word',choices:['where','when','why']},
+    {nav:'All nine words 1',title:'All nine question words: choose, part 1',text:'Read the question and the answer. Then choose the correct question word.',kind:'word'},
+    {nav:'All nine words 2',title:'All nine question words: choose, part 2',text:'Read the question and the answer. Then choose the correct question word.',kind:'word'},
+    {nav:'Write the word',title:'All nine question words: write the word',text:'Read the question and the answer. Then write one question word: what, which, who, whom, whose, where, when, why or how.',kind:'word',hint:'Write one word',exact:true},
+    {nav:'Put in order',title:'Put the question in order',text:'Put the words in the correct order.',...orderSet},
+    {nav:'Choose the question',title:'Which question is correct?',text:'Read the answer and choose the question with the correct words in the correct order.',kind:'pick'},
+    {nav:'Ask about the marked words 1',title:'Ask about the marked words, with help',text:MARKED+' The question word is in parentheses.',...askSet},
+    {nav:'Ask about the marked words 2',title:'Ask about the marked words, without help',text:MARKED+' Choose one of the nine question words. Each word is used at least once.',...askSet}],
+  how:()=>[
+    {nav:'How many or how much',title:'How many or how much?',text:'Can you count it? Choose the correct words.',kind:'word',choices:['how many','how much']},
+    {nav:'How old, tall or high',title:'How old, how tall or how high?',text:'Read the question and the answer. Then choose the correct words.',kind:'word',choices:['how old','how tall','how high']},
+    {nav:'How far, long, wide or deep',title:'How far, how long, how wide or how deep?',text:'Read the question and the answer. Then choose the correct words.',kind:'word',choices:['how far','how long','how wide','how deep']},
+    {nav:'How often, long, fast or well',title:'How often, how long, how fast or how well?',text:'Read the question and the answer. Then choose the correct words.',kind:'word',choices:['how often','how long','how fast','how well']},
+    {nav:'Many hows together',title:'Many hows together: choose',text:'Read the question and the answer. Then choose the correct words.',kind:'word'},
+    {nav:'Write the words',title:'Many hows together: write the words',text:'Read the question and the answer. Then write two words: “how” and one more word.',kind:'word',hint:'Write two words',exact:true},
+    {nav:'Put in order',title:'Put the question in order',text:'Put the words in the correct order.',...orderSet},
+    {nav:'Choose the question',title:'Which question is correct?',text:'Read the answer and choose the question with the correct words in the correct order.',kind:'pick'},
+    {nav:'Ask about the marked words 1',title:'Ask about the marked words, with help',text:MARKED+' The question words are in parentheses.',...askSet},
+    {nav:'Ask about the marked words 2',title:'Ask about the marked words, without help',text:MARKED+' Every question starts with “how” and one more word, for example how many or how far. After how many and how much, repeat the noun.',...askSet}]
+};
+const QUESTIONS={
+'present-1':`
+*Where* + do + you + live
+What + *does* + she + do + on weekends
+Who + *is* + your teacher
+When + does + *the train* + leave
+How + do + you + *go* + to school
+Are + they + *at home*
+*Do* + your parents + speak + English
+Why + are + *you* + sad
+*What time* + do + you + get up
+*Is* + the bank + open
+
+Where + do + you + work
+What + is + your phone number
+Does + your brother + play + soccer
+Are + these seats + free
+Why + does + Ana + study + at night
+Who + are + those people
+When + do + the stores + open
+Am + I + late
+Is + this bus + full
+How + does + this machine + work
+
+Are + you + tired
+Is + your sister + a doctor
+Are + the keys + on the table
+Is + it + cold outside
+Are + they + from Japan
+Is + the supermarket + open today
+Am + I + in the right room
+Are + your parents + at work
+Is + this seat + free
+Is + Leo + good at math
+
+Do + you + like + coffee
+Does + she + live + near here
+Do + your neighbors + have + a dog
+Does + the bus + stop + here
+Do + they + work + on Saturdays
+Does + your father + cook + dinner
+Do + we + need + a ticket
+Does + it + rain + a lot in April
+Do + the children + walk + to school
+Does + Marcos + speak + French
+
+Where + are + my glasses
+What + is + your favorite color
+Who + is + that man
+When + is + your birthday
+Why + are + you + angry
+How + are + your parents
+How old + is + your son
+What time + is + the meeting
+Where + is + the nearest pharmacy
+Why + is + the baby + awake
+
+Where + do + you + study
+What + does + he + eat + for breakfast
+When + do + they + travel + to Bahia
+Why + do + you + need + a new phone
+How + does + she + go + to work
+What time + does + the movie + start
+Who + do + you + call + on Sundays
+How often + does + Carla + visit + her aunt
+What + do + your children + want + for dinner
+Where + does + this train + go
+
+She works in a hospital. → Does + she + work + in a hospital
+They are from Canada. → Are + they + from Canada
+Your brother plays the guitar. → Does + your brother + play + the guitar
+The museum is free on Mondays. → Is + the museum + free on Mondays
+The students have a test today. → Do + the students + have + a test today
+It is your first class. → Is + it + your first class
+He goes to bed late. → Does + he + go + to bed late
+The shoes are expensive. → Are + the shoes + expensive
+Your friends live near the beach. → Do + your friends + live + near the beach
+The store closes at nine. → Does + the store + close + at nine
+
+“In a small town.” → Where + does + she + live
+“At half past seven.” → What time + do + you + wake up
+“They are in my bag.” → Where + are + your books
+“Because he is sick.” → Why + is + Paulo + at home
+“By bus.” → How + do + they + get + to school
+“She is twelve.” → How old + is + your daughter
+“Twice a week.” → How often + does + he + swim
+“A sandwich and some juice.” → What + do + you + have + for lunch
+“My cousin Rita.” → Who + is + that woman
+“In December.” → When + does + your vacation + start
+
+He drinks *tea* in the morning. (what) → What + does + he + drink + in the morning
+The party is *on Friday*. (when) → When + is + the party
+They live *in an old apartment*. (where) → Where + do + they + live
+I walk *because I like the exercise*. (why) → Why + do + you + walk
+She is *always* early. (how often) → How often + is + she + early
+We love *our grandmother*. (who) → Who + do + you + love
+He parks his car *in the street*. (where) → Where + does + he + park + his car
+I am happy *because it is Friday*. (why) → Why + are + you + happy
+My dentist is *Dr. Reis*. (who) → Who + is + your dentist
+She makes the soup *with fresh vegetables*. (how) → How + does + she + make + the soup
+
+The dog is *in the yard*. → Where + is + the dog
+She plays tennis *in the evening*. → When + does + she + play + tennis
+She plays *tennis* in the evening. → What + does + she + play + in the evening
+My uncle is *63 years old*. → How old + is + your uncle
+I go to work *by bike*. → How + do + you + go + to work | How + do + you + get + to work
+He washes his car *once a month*. → How often + does + he + wash + his car
+They are nervous *because they have a test*. → Why + are + they + nervous
+The concert is *on July 5*. → When + is + the concert
+We visit *our cousins* in summer. → Who + do + you + visit + in summer
+Her favorite singer is *Elis Regina*. → Who + is + her favorite singer`,
+'present-2':`
+_ is your last name? “Moreira.” → what
+_ do you prefer, tea or coffee? → which
+_ do you do on Sundays? “I stay home and read.” → what
+_ of these two bags is yours? “The black one.” → which
+_ is in that box? “Old photos.” → what
+_ sister is taller, Ana or Julia? → which
+_ does this word mean? “It means very big.” → what
+_ shoes do you like more, the red ones or the white ones? → which
+_ is your job? “I’m a nurse.” → what
+_ one of you speaks Spanish? “I do.” → which
+
+_ is your English teacher? “Mr. Lima.” → who
+_ phone is this? “It’s Carla’s.” → whose
+With _ do you live? “With my parents.” → whom
+_ lives in that house? “A young family.” → who
+_ turn is it? “It’s my turn.” → whose
+To _ do you send these reports? “To my manager.” → whom
+_ knows the answer? “I do!” → who
+_ children are they? “They’re my neighbor’s children.” → whose
+For _ is this present? “For my wife.” → whom
+_ are those girls? “They’re my cousins.” → who
+
+_ do you live? “In Santos.” → where
+_ is your birthday? “In May.” → when
+_ are you so happy? “Because I have a new job.” → why
+_ do the banks open? “At ten.” → when
+_ are my keys? “On the sofa.” → where
+_ do you get up so early? “Because I work far from home.” → why
+_ does she go on vacation? “To the mountains.” → where
+_ do they have English classes? “On Tuesdays and Thursdays.” → when
+_ is the store closed today? “Because it’s a holiday.” → why
+_ do you buy your vegetables? “At the market.” → where
+
+_ do you spell your name? “L-U-I-Z-A.” → how # what | who
+_ does he work? “In a bank.” → where # who | when
+_ is that boy? “He’s my brother.” → who # whose | why
+_ car is in front of the house? “It’s my aunt’s car.” → whose # who | how
+_ do you want for your birthday? “A new phone.” → what # why | where
+_ does the class finish? “At noon.” → when # where | what
+_ do you like him? “Because he’s funny.” → why # who | where
+_ size do you need, small or medium? → which # whose | why
+With _ do you play tennis? “With my sister.” → whom # which | whose
+_ are you today? “I’m fine, thanks.” → how # what | which
+
+_ is the bathroom? “It’s on the left.” → where # when | whose
+_ do you take the bus? “Because I don’t have a car.” → why # what | who
+_ glasses are these? “They’re my father’s.” → whose # who | where
+_ cooks in your house? “My husband.” → who # whom | whose
+_ is the weather in July? “It’s cold and dry.” → how # when | which
+_ do you do after work? “I go to the gym.” → what # who | whose
+_ bus goes downtown, the 10 or the 12? → which # whose | when
+_ do the leaves fall? “In October.” → when # who | what
+About _ do you worry the most? “About my son.” → whom # why | whose
+_ is she at home today? “Because she is sick.” → why # who | what
+
+_ do you have lunch? “At one o’clock.” → when
+_ do you have lunch? “In the cafeteria.” → where
+_ do you have for lunch? “Rice, beans and salad.” → what
+With _ do you have lunch? “With two friends.” → whom
+_ do you go to school? “By bus.” → how
+_ do you go to school by bus? “Because it’s cheap.” → why
+_ backpack is this? “It’s Rafael’s.” → whose
+_ is your favorite actor? “Wagner Moura.” → who
+_ season do you like more, summer or winter? → which
+_ sits next to you in class? “Bianca.” → who
+
+What + do + you + do + in your free time
+Which bus + goes + to the airport
+Who + is + your favorite singer
+With whom + do + you + practice + English
+Whose keys + are + these
+Where + does + your family + live
+When + is + the next class
+Why + is + she + so tired
+How + do + you + say + this word
+Who + wants + some water
+
+“It’s Daniel’s.” → Whose jacket + is + this
+“The blue one.” → Which shirt + do + you + want
+“In the kitchen.” → Where + is + your mother
+“Because the bus is always late.” → Why + do + you + walk + to work
+“Next Monday.” → When + is + the exam
+“With my roommate.” → With whom + do + you + study
+“He’s my boss.” → Who + is + that man
+“Very well, thank you.” → How + is + your grandfather
+“She teaches music.” → What + does + your sister + do
+“A glass of water.” → What + does + he + want
+
+I eat *fruit* for breakfast. (what) → What + do + you + eat + for breakfast
+I take *the number 8 bus*. (which bus) → Which bus + do + you + take
+*My brother* lives here. (who) → Who + lives + here
+She works *with Mr. Costa*. (with whom) → With whom + does + she + work | Who + does + she + work + with
+This is *Ana’s* bag. (whose bag) → Whose bag + is + this
+They study *at the library*. (where) → Where + do + they + study
+The game starts *at four*. (when) → When + does + the game + start | What time + does + the game + start
+He is late *because of the rain*. (why) → Why + is + he + late
+My mother is *very well*. (how) → How + is + your mother
+These are *Pedro’s* shoes. (whose shoes) → Whose shoes + are + these
+
+Her name is *Patrícia*. → What + is + her name
+I like *the green bike*, not the red one. → Which bike + do + you + like | Which one + do + you + like | Which + do + you + like
+That woman is *my aunt*. → Who + is + that woman
+He talks *to his lawyer* every day. → To whom + does + he + talk + every day | Who + does + he + talk + to every day
+That is *Marina’s* house. → Whose house + is + that | Whose + is + that house
+The pharmacy is *on Main Street*. → Where + is + the pharmacy
+Our vacation is *in January*. → When + is + your vacation
+I drink coffee *because I need energy*. → Why + do + you + drink + coffee
+She goes to work *by subway*. → How + does + she + go + to work | How + does + she + get + to work
+They want *a bigger apartment*. → What + do + they + want`,
+'present-3':`
+_ brothers do you have? “Two.” → how many
+_ water do you drink every day? “About two liters.” → how much
+_ does this shirt cost? “Twenty dollars.” → how much
+_ people work here? “Fifteen.” → how many
+_ sugar do you want in your coffee? “One spoon.” → how much
+_ eggs do we need for the cake? “Three.” → how many
+_ are the tickets? “Ten dollars each.” → how much
+_ time do we have? “Only five minutes.” → how much
+_ languages does she speak? “Four.” → how many
+_ homework do you have today? “A lot!” → how much
+
+_ is your grandmother? “She’s 81.” → how old
+_ is your brother? “He’s 1.80 meters.” → how tall
+_ is that mountain? “It’s 2,900 meters.” → how high
+_ are you? “I’m 25 years old.” → how old
+_ do these planes fly? “About 10,000 meters above the ground.” → how high
+_ is this church? “It’s 200 years old.” → how old
+_ are the basketball players? “Almost two meters.” → how tall
+_ is the shelf? “It’s two meters above the floor.” → how high
+_ are your children? “Six and nine.” → how old
+_ is the tree in your yard? “It’s taller than the house.” → how tall
+
+_ is the airport from here? “Twenty kilometers.” → how far
+_ is the movie? “Two hours.” → how long
+_ is the water here? “Three meters, so be careful if you can’t swim.” → how deep
+_ is this street? “Eight meters, from one side to the other.” → how wide
+_ do you walk every morning? “Five kilometers.” → how far
+_ does the trip take? “About three hours.” → how long
+_ is the lake? “Forty meters, from the surface to the bottom.” → how deep
+_ is the door? “Ninety centimeters, from side to side.” → how wide
+_ is your summer vacation? “Six weeks.” → how long
+_ is your house from the school? “Only two blocks.” → how far
+
+_ do you go to the dentist? “Twice a year.” → how often
+_ does your sister swim? “Very well. She wins a lot of races.” → how well
+_ is this train? “It goes 300 kilometers an hour.” → how fast
+_ do you stay at work? “Eight hours a day.” → how long
+_ does he call his mother? “Every night.” → how often
+_ do you speak Spanish? “Not very well.” → how well
+_ does your dog run? “Faster than my bike!” → how fast
+_ are your classes? “Fifty minutes.” → how long
+_ is the bus late? “Almost every day!” → how often
+_ does the battery last? “Ten hours.” → how long
+
+_ is the soup? “Be careful, it’s 90 degrees!” → how hot # how old | how far
+_ students are in your class? “Twenty.” → how many # how much | how big
+_ is your apartment? “It has two bedrooms.” → how big # how far | how often
+_ is the beach from here? “A ten-minute walk.” → how far # how deep | how many
+_ is this suitcase? “Twenty-three kilos.” → how heavy # how many | how deep
+_ do you see your cousins? “Once a month.” → how often # how tall | how many
+_ is your son? “He’s ten.” → how old # how many | how long
+_ is a cup of coffee here? “Three dollars.” → how much # how many | how big
+_ is your brother? “He’s taller than me.” → how tall # how often | how much
+_ does the class last? “One hour.” → how long # how far | how old
+
+_ is your teacher? “She’s 40 years old.” → how old
+_ is the bank from your office? “Two kilometers.” → how far
+_ cups of coffee do you drink a day? “Three.” → how many
+_ money do you need? “Fifty dollars.” → how much
+_ do you wash your hair? “Every two days.” → how often
+_ is the flight to Lisbon? “Nine hours.” → how long
+_ are you? “I’m 1.70 meters.” → how tall
+_ is your bag? “Only five kilos.” → how heavy
+_ is that car? “It goes 250 kilometers an hour.” → how fast
+_ is the river here? “Two meters, from the top to the bottom.” → how deep
+
+How many books + do + you + read + in a year
+How much + does + it + cost
+How old + is + your car
+How tall + are + your sons
+How far + is + the hotel + from the airport
+How often + do + they + eat + pizza
+How long + does + the trip + take
+How well + does + he + play + the piano
+How big + is + your city
+How much milk + is + there + in the fridge
+
+“Three times a day.” → How often + does + the baby + eat
+“Seven.” → How many classes + do + you + have + today
+“He’s 1.75 meters.” → How tall + is + your father
+“About six kilometers.” → How far + do + they + run
+“Ninety dollars.” → How much + are + these shoes
+“She’s 30.” → How old + is + your cousin
+“It’s 60 square meters.” → How big + is + your apartment
+“Eight hours.” → How long + does + she + sleep
+“Very well.” → How well + does + Nina + cook
+“Two kilos.” → How heavy + is + your laptop
+
+I have *three* cats. (how many cats) → How many cats + do + you + have
+The jacket costs *80 dollars*. (how much) → How much + does + the jacket + cost
+My grandfather is *77*. (how old) → How old + is + your grandfather
+She is *1.65 meters tall*. (how tall) → How tall + is + she
+The school is *two kilometers* from here. (how far) → How far + is + the school + from here
+We go to the movies *once a month*. (how often) → How often + do + you + go + to the movies
+The class lasts *50 minutes*. (how long) → How long + does + the class + last
+He speaks English *very well*. (how well) → How well + does + he + speak + English
+The box is *12 kilos*. (how heavy) → How heavy + is + the box
+They drink *a lot of* milk. (how much milk) → How much milk + do + they + drink
+
+There are *twelve* chairs in the room. → How many chairs + are + there + in the room | How many chairs + are + in the room
+My car is *ten years old*. → How old + is + your car
+The tower is *90 meters tall*. → How tall + is + the tower | How high + is + the tower
+The lake is *30 meters deep*. → How deep + is + the lake
+The road is *six meters wide*. → How wide + is + the road
+She visits her parents *every weekend*. → How often + does + she + visit + her parents
+The park is *one kilometer* from my house. → How far + is + the park + from your house
+The movie is *two hours long*. → How long + is + the movie
+We need *five* tickets. → How many tickets + do + you + need | How many tickets + do + we + need
+This train goes *200 kilometers an hour*. → How fast + does + this train + go`,
+'past-4':`
+*Where* + did + you + go + last night
+What + *did* + she + buy + at the store
+Who + *was* + your first teacher
+When + did + *the game* + end
+How + did + they + *travel* + to Chile
+Were + you + *at the party*
+*Did* + your friends + like + the food
+Why + was + *Julia* + upset
+*How many people* + did + you + invite
+*Was* + the water + cold
+
+Where + were + you + yesterday
+What + did + you + eat + last night
+Was + the test + difficult
+Did + your parents + call + you
+Who + were + those men
+Why + did + he + leave + early
+When + was + the last meeting
+How + did + she + learn + German
+Were + the stores + open on Sunday
+How + was + your trip
+
+Were + you + at home last night
+Was + the movie + good
+Were + your friends + at the beach
+Was + it + hot yesterday
+Were + the tickets + expensive
+Was + your grandfather + a farmer
+Were + they + late for work
+Was + the hotel + near the station
+Was + I + right about the price
+Were + the children + quiet
+
+Did + you + sleep + well
+Did + she + call + the doctor
+Did + they + win + the game
+Did + your brother + find + his wallet
+Did + it + snow + last winter
+Did + the bus + arrive + on time
+Did + Clara + send + the email
+Did + you + see + the news yesterday
+Did + the students + finish + the project
+Did + we + lock + the door
+
+Where + were + your parents + last night
+What + was + his first job
+Who + was + your first boss
+When + were + you + born
+Why + were + they + so quiet
+How + was + the concert
+How old + were + you + in 2015
+What time + was + your flight
+Where + was + the key
+Why + was + the office + closed yesterday
+
+Where + did + they + meet
+What + did + he + say + to the teacher
+When + did + you + start + this course
+Why + did + Paula + sell + her car
+How + did + you + fix + the computer
+What time + did + the party + end
+Who + did + she + invite + to dinner
+How often + did + they + visit + you in the hospital
+What + did + your boss + think + about the plan
+Where + did + the accident + happen
+
+She lived in Rome. → Did + she + live + in Rome
+They were at the airport. → Were + they + at the airport
+Your sister bought a new computer. → Did + your sister + buy + a new computer
+The exam was easy. → Was + the exam + easy
+The guests ate all the cake. → Did + the guests + eat + all the cake
+It was a good idea. → Was + it + a good idea
+He took the wrong bus. → Did + he + take + the wrong bus
+The windows were open. → Were + the windows + open
+Your friends went to the museum. → Did + your friends + go + to the museum
+The plane left at midnight. → Did + the plane + leave + at midnight
+
+“To the dentist.” → Where + did + she + go + this morning
+“At eleven.” → What time + did + you + go + to bed
+“They were on the bus.” → Where + were + your gloves
+“Because she was sick.” → Why + was + Lia + at home
+“By train.” → How + did + they + get + to Rio
+“I was nine.” → How old + were + you + in this photo
+“Every day.” → How often + did + he + practice
+“Soup and bread.” → What + did + you + eat + for dinner
+“My uncle Davi.” → Who + was + that man
+“In 2018.” → When + did + they + move + to Canada
+
+He ordered *fish* at the restaurant. (what) → What + did + he + order + at the restaurant
+The wedding was *on Saturday*. (when) → When + was + the wedding
+They stayed *in a small hotel*. (where) → Where + did + they + stay
+I left early *because I was tired*. (why) → Why + did + you + leave + early
+We saw *the mayor* at the party. (who) → Who + did + you + see + at the party
+She was *usually* late. (how often) → How often + was + she + late
+He put the money *in a box*. (where) → Where + did + he + put + the money
+I was angry *because they were rude*. (why) → Why + were + you + angry
+My first teacher was *Ms. Prado*. (who) → Who + was + your first teacher
+She opened the door *with an old key*. (how) → How + did + she + open + the door
+
+The children were *in the garden*. → Where + were + the children
+She painted the kitchen *last week*. → When + did + she + paint + the kitchen
+She painted *the kitchen* last week. → What + did + she + paint + last week
+My grandmother was *92 years old*. → How old + was + your grandmother
+I went to the airport *by taxi*. → How + did + you + go + to the airport | How + did + you + get + to the airport
+He called his lawyer *twice a week*. → How often + did + he + call + his lawyer
+They were sad *because the dog was sick*. → Why + were + they + sad
+The meeting was *on Tuesday*. → When + was + the meeting
+We helped *our neighbors* after the storm. → Who + did + you + help + after the storm
+The winner was *Teresa*. → Who + was + the winner`,
+'past-5':`
+_ was the name of your first school? “Santa Clara.” → what
+_ did you buy, the black jacket or the brown one? → which
+_ did you do last weekend? “I visited my aunt.” → what
+_ of these two books did you read? “The short one.” → which
+_ was that noise? “It was the cat.” → what
+_ team won, Brazil or Italy? → which
+_ happened to your arm? “I fell off my bike.” → what
+_ road did they take, the old one or the new one? → which
+_ did she say? “She said yes.” → what
+_ one of you broke the glass? “It was me.” → which
+
+_ called you last night? “My sister.” → who
+_ idea was it? “It was Bruno’s.” → whose
+With _ did you travel? “With an old friend.” → whom
+_ was your first boss? “Mr. Dias.” → who
+_ car did you use? “My father’s.” → whose
+To _ did you give the key? “To the neighbor.” → whom
+_ ate my sandwich? “Sorry, I did!” → who
+_ birthday was it yesterday? “It was Lara’s.” → whose
+From _ did you get this letter? “From my grandmother.” → whom
+_ were those people at the door? “They were tourists.” → who
+
+_ did you grow up? “In a small town.” → where
+_ were you born? “In 2004.” → when
+_ did you sell your bike? “Because I needed the money.” → why
+_ did the rain stop? “At about three.” → when
+_ was your phone? “Under the bed.” → where
+_ were you late? “Because there was a lot of traffic.” → why
+_ did you spend your vacation? “At the beach.” → where
+_ did they get married? “Two years ago.” → when
+_ was she so happy? “Because she got the job.” → why
+_ did he leave his umbrella? “On the bus.” → where
+
+_ did you learn to cook? “I watched videos.” → how # who | which
+_ was your hotel? “Near the beach.” → where # when | who
+_ was that girl at the party? “She was my cousin.” → who # whose | why
+_ dog ran into the street? “It was the neighbor’s dog.” → whose # who | why
+_ did you have for lunch? “A salad.” → what # why | where
+_ did the movie start? “At eight.” → when # where | what
+_ did you close the window? “Because it was cold.” → why # who | which
+_ jacket did you wear, the blue one or the gray one? → which # whose | when
+With _ did you dance? “With my husband.” → whom # which | whose
+_ was your day? “It was great, thanks.” → how # who | which
+
+_ did they live before? “In an old farmhouse.” → where # who | whose
+_ did you take a taxi? “Because I missed the bus.” → why # what | who
+_ shoes were on the stairs? “They were my son’s.” → whose # who | how
+_ wrote this song? “Caetano Veloso.” → who # whom | whose
+_ was the weather on your trip? “It was hot and sunny.” → how # when | which
+_ did he give you? “A box of chocolates.” → what # whose | where
+_ exam was harder, math or history? → which # whose | who
+_ did the war end? “In 1945.” → when # who | what
+About _ did they talk? “About the new teacher.” → whom # why | whose
+_ did she cry? “Because the movie was sad.” → why # which | who
+
+_ did you see the doctor? “Yesterday morning.” → when
+_ did you see the doctor? “At the clinic downtown.” → where
+_ did the doctor say? “She told me to rest.” → what
+With _ did you go to the clinic? “With my mother.” → whom
+_ did you get there? “By car.” → how
+_ did you go to the doctor? “Because I had a fever.” → why
+_ coat was this? “It was my grandfather’s.” → whose
+_ was the doctor? “Dr. Nunes.” → who
+_ arm did you hurt, the left or the right? → which
+_ drove you home? “My brother.” → who
+
+What + did + you + do + last weekend
+Which team + won + the game
+Who + was + the first president
+With whom + did + she + work + last year
+Whose idea + was + it
+Where + did + you + buy + that hat
+When + was + the last storm
+Why + were + the streets + empty
+How + did + he + break + his leg
+Who + told + you the truth
+
+“It was Renato’s.” → Whose bike + was + that
+“The first one.” → Which answer + did + you + choose
+“In the garage.” → Where + were + the tools
+“Because it was too small.” → Why + did + they + sell + their house
+“Last Friday.” → When + was + the interview
+“With her team.” → With whom + did + she + celebrate
+“She was our nurse.” → Who + was + that woman
+“It was wonderful.” → How + was + your vacation
+“He fixed the roof.” → What + did + your father + do + yesterday
+“Two tickets.” → What + did + he + buy
+
+I drank *hot chocolate* last night. (what) → What + did + you + drink + last night
+We took *the early train*. (which train) → Which train + did + you + take
+*My aunt* made this cake. (who) → Who + made + this cake
+He traveled *with his cousins*. (with whom) → With whom + did + he + travel | Who + did + he + travel + with
+That was *Sofia’s* seat. (whose seat) → Whose seat + was + that
+They had lunch *at home*. (where) → Where + did + they + have + lunch
+The class ended *at five*. (when) → When + did + the class + end | What time + did + the class + end
+She was absent *because of a cold*. (why) → Why + was + she + absent
+The flight was *long but comfortable*. (how) → How + was + the flight
+Those were *Miguel’s* boots. (whose boots) → Whose boots + were + those
+
+The problem was *the old battery*. → What + was + the problem
+I chose *the small table*, not the big one. → Which table + did + you + choose | Which one + did + you + choose | Which + did + you + choose
+That man was *the new director*. → Who + was + that man
+She wrote *to her best friend* every week. → To whom + did + she + write + every week | Who + did + she + write + to every week
+That was *Tiago’s* house. → Whose house + was + that | Whose + was + that house
+The glasses were *in the car*. → Where + were + the glasses
+The storm was *in March*. → When + was + the storm
+I studied at night *because I worked during the day*. → Why + did + you + study + at night
+He went to the stadium *by subway*. → How + did + he + go + to the stadium | How + did + he + get + to the stadium
+They found *an old coin*. → What + did + they + find`,
+'past-6':`
+_ photos did you take? “More than a hundred.” → how many
+_ money did you spend? “About fifty dollars.” → how much
+_ did your bike cost? “Two hundred dollars.” → how much
+_ people came to the party? “Thirty.” → how many
+_ bread did you buy? “Just a little.” → how much
+_ goals did they score? “Three.” → how many
+_ was the taxi? “Fifteen dollars.” → how much
+_ snow was there on the road? “A lot.” → how much
+_ countries did she visit? “Five.” → how many
+_ sleep did you get last night? “Only four hours.” → how much
+
+_ were you in 2010? “I was six.” → how old
+_ was your grandfather? “He was almost two meters.” → how tall
+_ was the wall around the castle? “Ten meters, from the ground to the top.” → how high
+_ was your dog when it died? “It was fourteen.” → how old
+_ did the balloon go? “About 500 meters above the ground.” → how high
+_ was the house before they sold it? “A hundred years old.” → how old
+_ were you at the age of ten? “I was 1.40 meters.” → how tall
+_ was the plane at that moment? “Nine thousand meters above the sea.” → how high
+_ were your parents when they met? “They were both twenty.” → how old
+_ was the Christmas tree? “It was taller than my father.” → how tall
+
+_ did you run yesterday? “Ten kilometers.” → how far
+_ was the meeting? “Almost three hours.” → how long
+_ was the snow? “Fifty centimeters, from the top to the ground.” → how deep
+_ was the old bridge? “Four meters, from side to side.” → how wide
+_ was the hotel from the beach? “Only 200 meters.” → how far
+_ did you wait? “Twenty minutes.” → how long
+_ was the hole? “Two meters, from the top to the bottom.” → how deep
+_ was the river at that point? “Thirty meters, from one side to the other.” → how wide
+_ did they live in Chile? “Six years.” → how long
+_ did you drive on the first day? “Four hundred kilometers.” → how far
+
+_ did you see your grandparents? “Every Sunday.” → how often
+_ did the team play? “Very well. They won 4 to 0.” → how well
+_ was the car? “It went 180 kilometers an hour.” → how fast
+_ did the storm last? “Two days.” → how long
+_ did she write to you? “Once a week.” → how often
+_ did you sleep? “Not very well. The bed was too hard.” → how well
+_ did the thief run? “Faster than the police!” → how fast
+_ did you stay at the party? “About five hours.” → how long
+_ did the bus come? “Every ten minutes.” → how often
+_ did he answer the questions? “Very well. He got an A.” → how well
+
+_ was the water? “It was 35 degrees, perfect for me.” → how hot # how far | how many
+_ guests were there? “About eighty.” → how many # how much | how big
+_ was the fish? “Bigger than my arm!” → how big # how often | how many
+_ did you walk? “Six kilometers.” → how far # how old | how tall
+_ was the box? “Thirty kilos.” → how heavy # how many | how deep
+_ did he call you? “Twice a day.” → how often # how far | how old
+_ was your son in that video? “He was three.” → how old # how many | how long
+_ did the repair cost? “Ninety dollars.” → how much # how many | how far
+_ did the lesson last? “Forty minutes.” → how long # how far | how old
+_ was it in Canada? “It was 20 degrees below zero.” → how cold # how tall | how often
+
+_ was your mother when you were born? “She was 28.” → how old
+_ was the gas station from there? “Five kilometers.” → how far
+_ questions did you miss? “Only two.” → how many
+_ rice did you cook? “Two cups.” → how much
+_ did you practice? “Every day after school.” → how often
+_ was the flight? “Eleven hours.” → how long
+_ was your brother at fifteen? “He was 1.80 meters.” → how tall
+_ was your suitcase? “Twenty kilos.” → how heavy
+_ was the winner’s car? “It went 300 kilometers an hour.” → how fast
+_ was the pool? “Three meters, from the top to the bottom.” → how deep
+
+How many emails + did + you + send + yesterday
+How much + was + the dinner
+How old + were + your children + in 2020
+How tall + was + the old tower
+How far + did + they + walk
+How often + did + she + travel + for work
+How long + did + the exam + take
+How well + did + your team + play
+How big + was + your first house
+How much food + was + there + at the party
+
+“Once a month.” → How often + did + they + meet
+“Six.” → How many cookies + did + you + eat
+“He was 1.90 meters.” → How tall + was + your grandfather
+“About two kilometers.” → How far + did + she + swim
+“Forty dollars.” → How much + were + the tickets
+“I was eighteen.” → How old + were + you + at that time
+“It was ten square meters.” → How big + was + your old bedroom
+“Three weeks.” → How long + did + he + stay + in Peru
+“Very well.” → How well + did + Igor + sing
+“Fifteen kilos.” → How heavy + was + the package
+
+I read *four* books last month. (how many books) → How many books + did + you + read + last month
+The sofa cost *500 dollars*. (how much) → How much + did + the sofa + cost
+My teacher was *35*. (how old) → How old + was + your teacher
+The statue was *12 meters tall*. (how tall) → How tall + was + the statue
+The store was *one kilometer* from the station. (how far) → How far + was + the store + from the station
+We went to the beach *twice a week*. (how often) → How often + did + you + go + to the beach
+The trip lasted *nine hours*. (how long) → How long + did + the trip + last
+She danced *very well*. (how well) → How well + did + she + dance
+The bag was *18 kilos*. (how heavy) → How heavy + was + the bag
+They used *a lot of* paper. (how much paper) → How much paper + did + they + use
+
+There were *six* eggs in the box. → How many eggs + were + there + in the box | How many eggs + were + in the box
+My computer was *five years old*. → How old + was + your computer
+The building was *60 meters tall*. → How tall + was + the building | How high + was + the building
+The hole was *one meter deep*. → How deep + was + the hole
+The old road was *three meters wide*. → How wide + was + the old road
+He cleaned the house *every Friday*. → How often + did + he + clean + the house
+The restaurant was *two blocks* from our hotel. → How far + was + the restaurant + from your hotel
+The speech was *40 minutes long*. → How long + was + the speech
+We bought *ten* chairs. → How many chairs + did + you + buy | How many chairs + did + we + buy
+The train went *250 kilometers an hour*. → How fast + did + the train + go`};
+for(const [k,s] of Object.entries(QUESTIONS)){
+  const [tense,n]=k.split('-'),pages=Object.values(QUESTION_PAGES)[(n-1)%3](tense);
+  s.split('\n\n').forEach((x,i)=>SETS[`${k}-${i+1}`]={...pages[i],nav:`${i+1}. ${pages[i].nav}`,items:lines(x).map(QUESTION_KINDS[pages[i].kind]).join('\n')});
+}
 // Small differences that are also correct: "one hundred (and) five", "is" or "is equal to", "ten minutes past", "9 a.m.".
 const said=s=>[[/\b(hundred|thousand) and\b/g,'$1'],[/\b(the|minutes?) /g,''],[/\bo clock\b/,'oclock'],[/\bper cent\b/,'percent'],[/\b([ap]) m\b/,'$1m'],[/\b(until|till?)\b/,'to'],
   [/\bmultiplied by\b/,'times'],[/\bisnt\b/,'is not'],[/\bdoesnt\b/,'does not'],[/\bis(?! (not|equal|greater|more|less|bigger|smaller|it)\b)/,'equals'],[/\b(is )?equals?( to)?\b/,'equals'],[/^one quarter\b/,'quarter']]
   .reduce((x,[a,b])=>x.replace(a,b),clean(s.replace(/['’?!]/g,'')));
 // For grammar and dictation every word and apostrophe counts (were is not we’re, and “the” is necessary).
-const exact=s=>clean(s.replace(/[‘’`´]/g,"'").replace(/[?!“”"]/g,''));
+// “What’s” is the same as “what is”.
+const exact=s=>clean(s.replace(/[‘’`´]/g,"'").replace(/\b(what|who|where|when|why|how)'s\b/gi,'$1 is').replace(/[?!“”"]/g,''));
 for(const s of Object.values(SETS))s.items=lines(s.items).map(l=>{
   const [qa,wrong='-',note='']=l.split(' # '),[ask,right]=qa.split(' → '),names=right.split(' | ');
   const same=s.exact?exact:said;
@@ -3034,7 +4027,7 @@ const groupOf=k=>k.split('-')[0];
 const PARTS={rules:'How to use them',quiz:'Multiple choice',text:'Complete the text',drill:'Quick drill'};
 const guidesOf=g=>Object.fromEntries(Object.entries(GUIDES).filter(([k])=>k.startsWith(g)).map(([k,guide])=>[k,{...guide,guide}]));
 // The home page: one card for each topic, with a sample and a short description.
-const HOME={numbers:['42','Write numbers from 0 to 2,999 in words.'],punctuation:['?!','Name the marks and put them in sentences.'],listening:['Aa','Listen to words and a fable in an American or a British accent.'],syllables:['syl·la·ble','Divide words and find the stressed syllable.'],prepositions:['in on at','Time, place and movement.'],phonetics:['/θ/','The sounds of English, the IPA and minimal pairs.'],time:['10:15','Clock times, dates, the future, plans and holidays.'],math:['2½','Say operations, fractions and percentages.'],weight:['µ','Open and closed, light and heavy syllables, and sonority.'],connected:['do‿it','How words join in natural speech.'],past:['go → went','Was and were, regular and irregular verbs, negatives and questions.'],listenpast:['did?','Listen to sentences in the simple past, in an American or a British accent.']};
+const HOME={numbers:['42','Write numbers from 0 to 2,999 in words.'],punctuation:['?!','Name the marks and put them in sentences.'],listening:['Aa','Listen to words and a fable in an American or a British accent.'],syllables:['syl·la·ble','Divide words and find the stressed syllable.'],prepositions:['in on at','Time, place and movement.'],phonetics:['/θ/','The sounds of English, the IPA and minimal pairs.'],time:['10:15','Clock times, dates, the future, plans and holidays.'],math:['2½','Say operations, fractions and percentages.'],weight:['µ','Open and closed, light and heavy syllables, and sonority.'],connected:['do‿it','How words join in natural speech.'],present:['do you?','Basic questions order, question words and questions with how.'],past:['go → went','Was and were, regular and irregular verbs, negatives, and all types of questions.'],listenpast:['did?','Listen to sentences in the simple past, in an American or a British accent.']};
 const PAGES={
  home:{nav:'Home',title:'English practice'},
  ...guidesOf('numbers'),
@@ -3050,9 +4043,9 @@ const PAGES={
  ...guidesOf('syllables'),
  ...Object.fromEntries(SHEETS.map((s,i)=>['syllables-'+(i+1),{nav:`${i+1}. ${s.title}`,title:'Syllabification: '+s.title.toLowerCase(),sheet:s}])),
  ...Object.fromEntries(TOPICS.flatMap((t,i)=>Object.keys(PARTS).map(k=>[`prepositions-${i+1}${k==='rules'?'':'-'+k}`,{nav:t.nav,title:t.title,topic:t,part:k}]))),
- ...Object.fromEntries(['phonetics','time','math','weight','connected','past','listenpast'].flatMap(g=>[...Object.entries(guidesOf(g)),...Object.entries(SETS).filter(([k])=>groupOf(k)===g).map(([k,quiz])=>[k,{...quiz,quiz,part:k.split('-')[2]}])].sort((a,b)=>g==='time'||g==='past'?a[0].localeCompare(b[0]):0)))};
+ ...Object.fromEntries(['phonetics','time','math','weight','connected','present','past','listenpast'].flatMap(g=>[...Object.entries(guidesOf(g)),...Object.entries(SETS).filter(([k])=>groupOf(k)===g).map(([k,quiz])=>[k,{...quiz,quiz,part:k.split('-')[2]}])].sort((a,b)=>['time','present','past'].includes(g)?a[0].localeCompare(b[0],'en',{numeric:true}):0)))};
 // The modules, in menu order, and the topics of each one. A topic's key is the first part of its page addresses, so it never changes.
-const MODULES={Phonetics:{phonetics:'Sounds and the IPA'},Phonology:{syllables:'Syllabification',weight:'Syllable weight',connected:'Connected speech'},Grammar:{prepositions:'Prepositions',past:'Simple past'},Vocabulary:{time:'Time and scheduling'},'Numbers and math':{numbers:'Numbers',math:'Math'},Writing:{punctuation:'Punctuation marks'},Listening:{listening:'Words and a fable',listenpast:'Simple past'}};
+const MODULES={Phonetics:{phonetics:'Sounds and the IPA'},Phonology:{syllables:'Syllabification',weight:'Syllable weight',connected:'Connected speech'},Grammar:{prepositions:'Prepositions',present:'Simple present',past:'Simple past'},Vocabulary:{time:'Time and scheduling'},'Numbers and math':{numbers:'Numbers',math:'Math'},Writing:{punctuation:'Punctuation marks'},Listening:{listening:'Words and a fable',listenpast:'Simple past'}};
 const GROUPS=Object.assign({},...Object.values(MODULES)),moduleOf=k=>Object.keys(MODULES).find(m=>MODULES[m][groupOf(k)]);
 const IDS=Object.keys(PAGES),topicOf=k=>k.split('-').slice(0,2).join('-'),KEY='english-practice-1';
 let store={};
@@ -3097,8 +4090,8 @@ const build=()=>{
   }
   if(p.guide||id==='home')return {};
   if(p.quiz)return {[id]:p.items.map((e,i)=>{
-    const q=esc(e.ask).replace(/(^|[ “])_(?=\W)/g,'$1<span class="gap"></span>'),ask=`<p class="${!p.audio&&p.items.every(x=>x.ask.length<34)?'word':'sent'}">${q}</p>`;
-    return {...e,q:p.audio==='pairs'?'Listen to the word.':q,why:esc(e.note),top:p.audio?`<strong>${p.audio==='pairs'?'Word':'Sentence'} ${i+1}</strong>${player(p.audio+'-'+i)}${p.audio==='pairs'?'':ask}`:p.listen?`<div class="ask">${ask}${listen(heard(e),i)}</div>`:ask,label:esc(e.ask),answer:esc(e.answer),note:esc(e.note)};
+    const q=esc(e.ask).replace(/(^|[ “])_(?=\W)/g,'$1<span class="gap"></span>').replace(/\*(.+?)\*/g,'<span class="ask-this">$1</span>'),ask=`<p class="${!p.audio&&p.items.every(x=>x.ask.length<34)?'word':'sent'}">${q}</p>`;
+    return {...e,q:p.audio==='pairs'?'Listen to the word.':q,why:esc(e.note),top:p.audio?`<strong>${p.audio==='pairs'?'Word':'Sentence'} ${i+1}</strong>${player(p.audio+'-'+i)}${p.audio==='pairs'?'':ask}`:p.listen?`<div class="ask">${ask}${listen(heard(e),i)}</div>`:ask,label:esc(e.ask.replace(/\*(.+?)\*(.*)/,'$1$2 The marked words are: $1')),answer:esc(e.answer),note:esc(e.note)};
   })};
   if(p.mixed)return {[id]:p.mixed.map(l=>{const c={...mixedCard(l),rule:nameRule};c.why=markRule(c.key);return c.big?{...c,q:`<b>${esc(c.big)}</b> in: ${esc(c.example)}`,top:`<div class="big">${esc(c.big)}</div><small>${esc(c.example)}</small>`,label:'Name of this mark'}:{...c,sentence:esc(c.sentence)}})};
   if(p.sheet)return {[id]:p.sheet.words.map((alts,i)=>{const word=alts[0].p.join('');return {top:`<div class="ask named"><strong class="word">${i+1}. ${word}</strong><button type="button" class="alt info" data-info="${word}" aria-label="Information about ${word}" title="Meaning and similar words">i</button></div>`,label:`Divide ${word}`,alts,word,q:word,why:`${alts[0].p.length} syllable${alts[0].p.length>1?'s':''}. The stress is on the ${ORDINALS[alts[0].k]} one.`,answer:showSyllables(alts)}})};
