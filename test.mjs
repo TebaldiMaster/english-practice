@@ -6,7 +6,7 @@ import {readFileSync,writeFileSync,existsSync,readdirSync} from 'node:fs';
 import {createHash} from 'node:crypto';
 const html=readFileSync(new URL('index.html',import.meta.url),'utf8');
 const src=html.match(/\/\/ --- logic[^\n]*\n([\s\S]*?)\/\/ --- end logic/)[1];
-const {words,isWords,isName,CLIPS,STORY,hasIdeas,isCopy,SHEETS,judgeSyllables,TOPICS,NONE,parseGaps,prepName,isPrep,quizCard,drillCard,SIGNS,MIXED,mixedCard,GUIDES,ORDINALS,COUNT,SETS,said,judgeSounds,WORD_INFO,wordInfo}=new Function(src+'return {words,isWords,isName,CLIPS,STORY,hasIdeas,isCopy,SHEETS,judgeSyllables,TOPICS,NONE,parseGaps,prepName,isPrep,quizCard,drillCard,SIGNS,MIXED,mixedCard,GUIDES,ORDINALS,COUNT,SETS,said,judgeSounds,WORD_INFO,wordInfo}')();
+const {words,isWords,isName,CLIPS,STORY,hasIdeas,isCopy,SHEETS,judgeSyllables,TOPICS,NONE,parseGaps,prepName,isPrep,quizCard,drillCard,SIGNS,MIXED,mixedCard,GUIDES,ORDINALS,COUNT,SETS,heard,said,judgeSounds,WORD_INFO,wordInfo}=new Function(src+'return {words,isWords,isName,CLIPS,STORY,hasIdeas,isCopy,SHEETS,judgeSyllables,TOPICS,NONE,parseGaps,prepName,isPrep,quizCard,drillCard,SIGNS,MIXED,mixedCard,GUIDES,ORDINALS,COUNT,SETS,heard,said,judgeSounds,WORD_INFO,wordInfo}')();
 assert.equal(words(0),'zero');
 assert.equal(words(40),'forty');
 assert.equal(words(1005),'one thousand and five');
@@ -85,7 +85,7 @@ for(const [k,g] of Object.entries(GUIDES)){
 // Semi-vowels can be in the nucleus, but only in a diphthong.
 for(const k of ['syllables-rules','weight-rules'])assert(/^yes, but only together with a vowel/.test(GUIDES[k].tables[0][2][1][2]),k);
 // The topics with three exercise pages for each subject.
-assert.equal(Object.keys(SETS).length,41);
+assert.equal(Object.keys(SETS).length,51);
 for(const [k,s] of Object.entries(SETS)){
   assert.equal(s.items.length,10,k);assert(GUIDES[k.split('-')[0]+'-rules']||GUIDES[k.slice(0,-2)]?.sub||k.startsWith('listenpast-'),k);
   assert.equal(new Set(s.items.map(e=>e.ask)).size,10,k);
@@ -94,6 +94,14 @@ for(const [k,s] of Object.entries(SETS)){
     else if(e.choices)assert(e.choices.filter(e.check).length===1&&new Set(e.choices).size===e.choices.length&&e.note,e.ask);
     else assert(s.hint&&e.answer.split(' / ').every(a=>e.check(a)&&e.check(a.toUpperCase()+'.'))&&!e.check('')&&!e.check(e.ask),e.ask);
   }
+}
+// Weight practice: the answer agrees with the sounds, every page has the three answers, and no word comes back.
+const weights=Array.from({length:10},(_,i)=>SETS['weight-'+(i+4)]),weighed=[...SETS['weight-2'].items,...weights.flatMap(s=>s.items)];
+assert.equal(new Set(weighed.map(heard)).size,110);
+for(const s of weights)assert(s.choices.every(c=>s.items.filter(e=>e.answer===c).length>2),s.nav);
+for(const {ask,answer} of weighed){
+  const [,vowel,coda]=ask.match(/\/[^æɛɪʊʌəaeoɔiu]*(aɪ|aʊ|ɔɪ|eɪ|oʊ|[ɔiu]ː|[æɛɪʊʌə])(.*)\/$/);
+  assert.equal(answer,['light','heavy','super-heavy'][vowel.length-1+(coda?1:0)],ask);
 }
 // The word-to-IPA pages do not repeat words of the IPA-to-word page or of each other.
 const used=['phonetics-2','phonetics-4','phonetics-5'].flatMap(k=>SETS[k].items.flatMap(e=>k==='phonetics-2'?e.answer.split(' / '):e.ask));
@@ -141,7 +149,7 @@ for(const k of pages){
   for(const w of list(main,/data-word="([^"]*)"/g))assert(existsSync(new URL(`audio/us/${w}.wav`,import.meta.url))&&existsSync(new URL(`audio/gb/${w}.wav`,import.meta.url)),`${k}: no recording of ${w}`);
 }
 // Every word on these pages has a US and a UK button.
-for(const k of ['phonetics-2','phonetics-4','phonetics-5','weight-1','weight-2'])for(const d of ['us','gb'])assert.equal(list(blank(k).main,new RegExp(`data-word="([^"]*)" data-dir="${d}"`,'g')).length,10,k);
+for(const k of ['phonetics-2','phonetics-4','phonetics-5','weight-1','weight-2',...weights.map((_,i)=>'weight-'+(i+4))])for(const d of ['us','gb'])assert.equal(list(blank(k).main,new RegExp(`data-word="([^"]*)" data-dir="${d}"`,'g')).length,10,k);
 // The text of every page, with all the answers shown. Some pages have three sets of exercises.
 for(const n of [0,1,2]){
   const saved={fable:n};
