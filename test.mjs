@@ -110,9 +110,11 @@ for(const [k,n,v] of [['present-1-9',3,'Where they live?'],['present-1-9',10,'Ho
 const weights=Array.from({length:10},(_,i)=>SETS['weight-'+(i+4)]),weighed=[...SETS['weight-2'].items,...weights.flatMap(s=>s.items)];
 assert.equal(new Set(weighed.map(heard)).size,110);
 for(const s of weights)assert(s.choices.every(c=>s.items.filter(e=>e.answer===c).length>2),s.nav);
-for(const {ask,answer} of weighed){
+for(const {ask,answer,note} of weighed){
   const [,vowel,coda]=ask.match(/\/[^æɛɪʊʌəaeoɔiu]*(aɪ|aʊ|ɔɪ|eɪ|oʊ|[ɔiu]ː|[æɛɪʊʌə])(.*)\/$/);
   assert.equal(answer,['light','heavy','super-heavy'][vowel.length-1+(coda.match(/tʃ|dʒ|./g)||[]).length],ask);
+  // A nasal after the vowel is in the nucleus, not in the coda.
+  if(/^[mnŋ]/.test(coda))assert(note.includes(`The nucleus is /${vowel+coda[0]}/.`)&&!/The coda is \/[mnŋ]/.test(note),ask);
 }
 // The word-to-IPA pages do not repeat words of the IPA-to-word page or of each other.
 const used=['phonetics-2','phonetics-4','phonetics-5'].flatMap(k=>SETS[k].items.flatMap(e=>k==='phonetics-2'?e.answer.split(' / '):e.ask));

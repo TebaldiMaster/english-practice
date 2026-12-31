@@ -754,10 +754,12 @@ Parts of a syllable
 Onset + nucleus + coda.
 Nucleus: a vowel or a diphthong (vowel + semi-vowel ). It is always necessary
 I, eye
+A nasal after the vowel is part of the nucleus
+stand: /æn/, time: /aɪm/
 Onset: up to three consonant sounds before the vowel
 tea, stand, street
-Coda: consonant sounds after the vowel
-it, stand
+Coda: consonant sounds after the nucleus
+it: /t/, stand: /d/
 Nucleus and coda together make the rhyme
 cat and hat have the same rhyme
 Sources: 1
@@ -865,7 +867,7 @@ liquids: /l/, /r/
 yes: bottle
 4
 nasals: /m/, /n/, /ŋ/
-yes: button
+yes: after a vowel, as in stand /æn/, or without a vowel, as in button
 3
 fricatives: /f/, /s/, /z/
 no
@@ -884,6 +886,8 @@ short vowel
 1 µ
 long vowel or diphthong
 2 µ
+nasal after the vowel, in the nucleus
+1 µ
 each consonant in the coda
 1 µ
 Light and heavy syllables
@@ -2363,10 +2367,10 @@ Syllable weight and sonority
 Syllables can be light or heavy. We measure the weight in morae (one mora, two morae). The sign is µ. Always look at the sounds, not the letters.
 Step by step
 Write the sounds of the syllable: paid is /peɪd/.
-Find the nucleus, the sound with the highest sonority. It is usually the vowel: /eɪ/.
+Find the nucleus, the sound with the highest sonority. It is usually the vowel: /eɪ/. A nasal after the vowel is in the nucleus too: in jump /dʒʌmp/, the nucleus is /ʌm/.
 Do not count the onset, the consonants before the nucleus: /p/ is 0 µ.
-Count the nucleus: a short vowel is 1 µ, and a long vowel or a diphthong is 2 µ. /eɪ/ is 2 µ.
-Add 1 µ for each consonant after the nucleus (the coda): /d/ is 1 µ. In jump /dʒʌmp/, /mp/ is 2 µ.
+Count the nucleus: a short vowel is 1 µ, and a long vowel or a diphthong is 2 µ. /eɪ/ is 2 µ. A nasal in the nucleus adds 1 µ: /ʌm/ is 2 µ.
+Add 1 µ for each consonant after the nucleus (the coda): /d/ is 1 µ. In jump, /p/ is 1 µ.
 Add the numbers: 2 + 1 = 3 µ. Paid is super-heavy .
 Open and closed syllables
 Look at the last sound.
@@ -2379,24 +2383,28 @@ late /leɪt/ is closed
 Sources: 1 , 2
 Light syllable
 1 µ.
-Short vowel, no coda
+Short vowel, no consonant after it
 a in a-bout /ə/, di in di-plo-ma /dɪ/
 Sources: 1 , 2 , 3
 Heavy syllable
 2 µ.
-Short vowel + one consonant
+Short vowel + one consonant in the coda
 cat /kæt/, bed /bɛd/
-Long vowel or diphthong, no coda
+Short vowel + nasal, both in the nucleus
+sing /sɪŋ/, them /ðɛm/
+Long vowel or diphthong, no consonant after it
 tea /tiː/, say /seɪ/
 Sources: 1 , 2 , 3
 Super-heavy syllable
 3 µ or more.
-Short vowel + two consonants
-jump /dʒʌmp/, help /hɛlp/
-Long vowel + coda
-seat /siːt/, green /ɡɹiːn/
-Diphthong + coda
-paid /peɪd/, time /taɪm/
+Short vowel + two consonants in the coda
+help /hɛlp/
+Short vowel + nasal in the nucleus, and a coda
+jump /dʒʌmp/, stand /stænd/
+Long vowel or diphthong + coda
+seat /siːt/, paid /peɪd/
+Long vowel or diphthong + nasal, all in the nucleus
+green /ɡɹiːn/, time /taɪm/
 Sources: 1 , 2 , 3
 Sonority
 How open and strong a sound is.
@@ -2408,10 +2416,10 @@ Lowest
 fricatives: 3; affricates: 2; stops: 1
 Sources: 1 , 5
 The sonority rule
-Go up to the nucleus, and then go down.
+Go up to the vowel, and then go down.
 Up in the onset
 plant: /p/ 1, /l/ 5, /æ/ 7
-Down in the coda
+Down after the vowel
 plant: /æ/ 7, /n/ 4, /t/ 1
 Not possible in English
 /lp/ at the start, /pm/ at the end
@@ -2432,9 +2440,11 @@ Two ways to write the same sound
 Before the vowel, they are in the onset
 yes /jɛs/, we /wiː/
 Sources: 1
-A consonant as nucleus
-It must have high sonority.
-Nasals and liquids can do it
+Consonants in the nucleus
+They must have high sonority.
+A nasal after the vowel is part of the nucleus
+stand /æn/, think /ɪŋ/
+Without a vowel, a nasal or a liquid can be the nucleus
 but-ton /ˈbʌt.n̩/, bot-tle /ˈbɑː.ɾl̩/
 Stops, affricates and fricatives do not do it in English
 every normal syllable needs a higher sound
@@ -2451,7 +2461,8 @@ Sources: 6
 Be careful
 The onset has no weight: tea, tree and three all have 2 µ.
 Double letters are one sound: in ap-praise , you hear one /p/: /ə.ˈpɹeɪz/.
-Books do not always agree about the coda. On this page, each consonant sound of the coda is 1 µ, so jump has 3 µ. In some books, the whole coda is 1 µ, and jump has 2 µ. For the stress rules of verbs, one final consonant does not make the syllable heavy.
+Books do not always agree about nasals. On this page, the nasal after the vowel is in the nucleus, as in Nimer Abusalim’s course. In some books, it is in the coda. The weight is the same.
+Books do not always agree about the coda. On this page, each consonant sound of the coda is 1 µ, so help has 3 µ. In some books, the whole coda is 1 µ, and help has 2 µ. For the stress rules of verbs, one final consonant does not make the syllable heavy.
 Tables
 Sonority: how open and strong a sound is
 Level
@@ -2468,7 +2479,7 @@ liquids: /l/, /r/
 yes: bottle
 4
 nasals: /m/, /n/, /ŋ/
-yes: button
+yes: after a vowel, as in stand /æn/, or without a vowel, as in button
 3
 fricatives: /f/, /s/, /z/
 no
@@ -2487,6 +2498,8 @@ short vowel
 1 µ
 long vowel or diphthong
 2 µ
+nasal after the vowel, in the nucleus
+1 µ
 each consonant in the coda
 1 µ
 Light and heavy syllables
@@ -2596,7 +2609,7 @@ Voices made with Piper. British voice, and base model of the American voice: Cor
 Phonology: Syllable weight, page 2 of 13
 Light, heavy or super-heavy?
 Read the rules first
-Count the morae (µ): a short vowel is 1, a long vowel or a diphthong is 2, and each consonant sound of the coda is 1. Light is 1, heavy is 2, super-heavy is 3. Press US or UK to listen. For a part of a word, you hear the whole word.
+Count the morae (µ): a short vowel is 1, a long vowel or a diphthong is 2, and each consonant sound after the vowel is 1. Light is 1, heavy is 2, super-heavy is 3. Press US or UK to listen. For a part of a word, you hear the whole word.
 0 of 10 correct
 Start again
 a in a-bout /ə/
@@ -2678,7 +2691,7 @@ UK
 light
 heavy
 super-heavy
-Answer: super-heavy. Diphthong + coda: 2 + 1 = 3 µ.
+Answer: super-heavy. Diphthong + nasal: 2 + 1 = 3 µ. The nucleus is /aɪm/.
 Print my results or save a PDF
 Next: 3. Sonority and weight
 Voices made with Piper. British voice, and base model of the American voice: Cori Samuel, Hi-Fi TTS dataset (NVIDIA), CC BY 4.0 . Synthetic speech, adapted from the original recordings. American voice: Kathleen, CC0.
@@ -2700,11 +2713,11 @@ Which sound has the lowest sonority?
 /p/
 /w/
 Answer: /p/. /p/ is a stop: level 1.
-Which sound is the peak (nucleus) of “plant” /plænt/?
+Which sound is the peak of “plant” /plænt/?
 /l/
 /n/
 /æ/
-Answer: /æ/. Vowels have the highest sonority.
+Answer: /æ/. Vowels have the highest sonority. /n/ is in the nucleus too, but it is not the peak.
 Which group can start an English syllable?
 /lp/
 /pl/
@@ -2739,7 +2752,7 @@ a-gen-da /ə.dʒɛn.də/: which syllable is heavy and takes the stress?
 a
 da
 gen
-Answer: gen. gen has a coda: 2 µ. The other two are light.
+Answer: gen. The nucleus of gen is /ɛn/: 2 µ. The other two are light.
 Print my results or save a PDF
 Next: 4. Weight practice 1
 
@@ -2747,7 +2760,7 @@ Next: 4. Weight practice 1
 Phonology: Syllable weight, page 4 of 13
 Light, heavy or super-heavy? Practice 1
 Read the rules first
-Count the morae (µ): a short vowel is 1, a long vowel or a diphthong is 2, and each consonant sound of the coda is 1. Light is 1, heavy is 2, super-heavy is 3. Press US or UK to listen. For a part of a word, you hear the whole word.
+Count the morae (µ): a short vowel is 1, a long vowel or a diphthong is 2, and each consonant sound after the vowel is 1. Light is 1, heavy is 2, super-heavy is 3. Press US or UK to listen. For a part of a word, you hear the whole word.
 0 of 10 correct
 Start again
 full /fʊl/
@@ -2781,7 +2794,7 @@ UK
 light
 heavy
 super-heavy
-Answer: super-heavy. Short vowel + two consonants: 1 + 2 = 3 µ. The coda is /ŋk/.
+Answer: super-heavy. Short vowel + nasal + coda: 1 + 1 + 1 = 3 µ. The nucleus is /ɪŋ/. The coda is /k/.
 pho in pho-to /foʊ/
 Listen:
 US
@@ -2838,7 +2851,7 @@ Voices made with Piper. British voice, and base model of the American voice: Cor
 Phonology: Syllable weight, page 5 of 13
 Light, heavy or super-heavy? Practice 2
 Read the rules first
-Count the morae (µ): a short vowel is 1, a long vowel or a diphthong is 2, and each consonant sound of the coda is 1. Light is 1, heavy is 2, super-heavy is 3. Press US or UK to listen. For a part of a word, you hear the whole word.
+Count the morae (µ): a short vowel is 1, a long vowel or a diphthong is 2, and each consonant sound after the vowel is 1. Light is 1, heavy is 2, super-heavy is 3. Press US or UK to listen. For a part of a word, you hear the whole word.
 0 of 10 correct
 Start again
 boy /bɔɪ/
@@ -2856,7 +2869,7 @@ UK
 light
 heavy
 super-heavy
-Answer: super-heavy. Long vowel + coda: 2 + 1 = 3 µ. The onset /ɡɹ/ does not count.
+Answer: super-heavy. Long vowel + nasal: 2 + 1 = 3 µ. The nucleus is /uːm/. The onset /ɡɹ/ does not count.
 o in mel-o-dy /ə/
 Listen:
 US
@@ -2929,7 +2942,7 @@ Voices made with Piper. British voice, and base model of the American voice: Cor
 Phonology: Syllable weight, page 6 of 13
 Light, heavy or super-heavy? Practice 3
 Read the rules first
-Count the morae (µ): a short vowel is 1, a long vowel or a diphthong is 2, and each consonant sound of the coda is 1. Light is 1, heavy is 2, super-heavy is 3. Press US or UK to listen. For a part of a word, you hear the whole word.
+Count the morae (µ): a short vowel is 1, a long vowel or a diphthong is 2, and each consonant sound after the vowel is 1. Light is 1, heavy is 2, super-heavy is 3. Press US or UK to listen. For a part of a word, you hear the whole word.
 0 of 10 correct
 Start again
 stroke in key-stroke /stɹoʊk/
@@ -3011,7 +3024,7 @@ UK
 light
 heavy
 super-heavy
-Answer: super-heavy. Short vowel + two consonants: 1 + 2 = 3 µ. The coda is /nd/.
+Answer: super-heavy. Short vowel + nasal + coda: 1 + 1 + 1 = 3 µ. The nucleus is /ɛn/. The coda is /d/.
 Print my results or save a PDF
 Next: 7. Weight practice 4
 Voices made with Piper. British voice, and base model of the American voice: Cori Samuel, Hi-Fi TTS dataset (NVIDIA), CC BY 4.0 . Synthetic speech, adapted from the original recordings. American voice: Kathleen, CC0.
@@ -3020,7 +3033,7 @@ Voices made with Piper. British voice, and base model of the American voice: Cor
 Phonology: Syllable weight, page 7 of 13
 Light, heavy or super-heavy? Practice 4
 Read the rules first
-Count the morae (µ): a short vowel is 1, a long vowel or a diphthong is 2, and each consonant sound of the coda is 1. Light is 1, heavy is 2, super-heavy is 3. Press US or UK to listen. For a part of a word, you hear the whole word.
+Count the morae (µ): a short vowel is 1, a long vowel or a diphthong is 2, and each consonant sound after the vowel is 1. Light is 1, heavy is 2, super-heavy is 3. Press US or UK to listen. For a part of a word, you hear the whole word.
 0 of 10 correct
 Start again
 state in state-ment /steɪt/
@@ -3111,7 +3124,7 @@ Voices made with Piper. British voice, and base model of the American voice: Cor
 Phonology: Syllable weight, page 8 of 13
 Light, heavy or super-heavy? Practice 5
 Read the rules first
-Count the morae (µ): a short vowel is 1, a long vowel or a diphthong is 2, and each consonant sound of the coda is 1. Light is 1, heavy is 2, super-heavy is 3. Press US or UK to listen. For a part of a word, you hear the whole word.
+Count the morae (µ): a short vowel is 1, a long vowel or a diphthong is 2, and each consonant sound after the vowel is 1. Light is 1, heavy is 2, super-heavy is 3. Press US or UK to listen. For a part of a word, you hear the whole word.
 0 of 10 correct
 Start again
 ve in en-ve-lope /və/
@@ -3145,7 +3158,7 @@ UK
 light
 heavy
 super-heavy
-Answer: heavy. Short vowel + coda: 1 + 1 = 2 µ. The /p/ starts the next syllable.
+Answer: heavy. Short vowel + nasal: 1 + 1 = 2 µ. The nucleus is /ʌm/. The /p/ starts the next syllable.
 o in dem-o-crat /ə/
 Listen:
 US
@@ -3177,7 +3190,7 @@ UK
 light
 heavy
 super-heavy
-Answer: super-heavy. Diphthong + coda: 2 + 1 = 3 µ. The last e is silent.
+Answer: super-heavy. Diphthong + nasal: 2 + 1 = 3 µ. The nucleus is /oʊn/. The last e is silent.
 gi in en-gi-neer /dʒɪ/
 Listen:
 US
@@ -3202,7 +3215,7 @@ Voices made with Piper. British voice, and base model of the American voice: Cor
 Phonology: Syllable weight, page 9 of 13
 Light, heavy or super-heavy? Practice 6
 Read the rules first
-Count the morae (µ): a short vowel is 1, a long vowel or a diphthong is 2, and each consonant sound of the coda is 1. Light is 1, heavy is 2, super-heavy is 3. Press US or UK to listen. For a part of a word, you hear the whole word.
+Count the morae (µ): a short vowel is 1, a long vowel or a diphthong is 2, and each consonant sound after the vowel is 1. Light is 1, heavy is 2, super-heavy is 3. Press US or UK to listen. For a part of a word, you hear the whole word.
 0 of 10 correct
 Start again
 pre in pre-sume /pɹɪ/
@@ -3236,7 +3249,7 @@ UK
 light
 heavy
 super-heavy
-Answer: heavy. Short vowel + coda: 1 + 1 = 2 µ. The letters ng are one sound, /ŋ/.
+Answer: heavy. Short vowel + nasal: 1 + 1 = 2 µ. The nucleus is /ɪŋ/. The letters ng are one sound, /ŋ/.
 pic in pic-nic /pɪk/
 Listen:
 US
@@ -3268,7 +3281,7 @@ UK
 light
 heavy
 super-heavy
-Answer: heavy. Short vowel + coda: 1 + 1 = 2 µ.
+Answer: heavy. Short vowel + nasal: 1 + 1 = 2 µ. The nucleus is /ɛm/.
 speak /spiːk/
 Listen:
 US
@@ -3293,7 +3306,7 @@ Voices made with Piper. British voice, and base model of the American voice: Cor
 Phonology: Syllable weight, page 10 of 13
 Light, heavy or super-heavy? Practice 7
 Read the rules first
-Count the morae (µ): a short vowel is 1, a long vowel or a diphthong is 2, and each consonant sound of the coda is 1. Light is 1, heavy is 2, super-heavy is 3. Press US or UK to listen. For a part of a word, you hear the whole word.
+Count the morae (µ): a short vowel is 1, a long vowel or a diphthong is 2, and each consonant sound after the vowel is 1. Light is 1, heavy is 2, super-heavy is 3. Press US or UK to listen. For a part of a word, you hear the whole word.
 0 of 10 correct
 Start again
 no in hyp-no-tize /nə/
@@ -3351,7 +3364,7 @@ UK
 light
 heavy
 super-heavy
-Answer: super-heavy. Diphthong + coda: 2 + 1 = 3 µ.
+Answer: super-heavy. Diphthong + nasal: 2 + 1 = 3 µ. The nucleus is /eɪn/.
 i in i-vy /aɪ/
 Listen:
 US
@@ -3384,7 +3397,7 @@ Voices made with Piper. British voice, and base model of the American voice: Cor
 Phonology: Syllable weight, page 11 of 13
 Light, heavy or super-heavy? Practice 8
 Read the rules first
-Count the morae (µ): a short vowel is 1, a long vowel or a diphthong is 2, and each consonant sound of the coda is 1. Light is 1, heavy is 2, super-heavy is 3. Press US or UK to listen. For a part of a word, you hear the whole word.
+Count the morae (µ): a short vowel is 1, a long vowel or a diphthong is 2, and each consonant sound after the vowel is 1. Light is 1, heavy is 2, super-heavy is 3. Press US or UK to listen. For a part of a word, you hear the whole word.
 0 of 10 correct
 Start again
 hun in hun-dred /hʌn/
@@ -3394,7 +3407,7 @@ UK
 light
 heavy
 super-heavy
-Answer: heavy. Short vowel + coda: 1 + 1 = 2 µ. The /dɹ/ starts the next syllable.
+Answer: heavy. Short vowel + nasal: 1 + 1 = 2 µ. The nucleus is /ʌn/. The /dɹ/ starts the next syllable.
 line in on-line /laɪn/
 Listen:
 US
@@ -3402,7 +3415,7 @@ UK
 light
 heavy
 super-heavy
-Answer: super-heavy. Diphthong + coda: 2 + 1 = 3 µ. The last e is silent.
+Answer: super-heavy. Diphthong + nasal: 2 + 1 = 3 µ. The nucleus is /aɪn/. The last e is silent.
 se in per-se-cute /sɪ/
 Listen:
 US
@@ -3418,7 +3431,7 @@ UK
 light
 heavy
 super-heavy
-Answer: super-heavy. Diphthong + coda: 2 + 1 = 3 µ. The last e is silent.
+Answer: super-heavy. Diphthong + nasal: 2 + 1 = 3 µ. The nucleus is /eɪm/. The last e is silent.
 pute in dis-pute /pjuːt/
 Listen:
 US
@@ -3475,7 +3488,7 @@ Voices made with Piper. British voice, and base model of the American voice: Cor
 Phonology: Syllable weight, page 12 of 13
 Light, heavy or super-heavy? Practice 9
 Read the rules first
-Count the morae (µ): a short vowel is 1, a long vowel or a diphthong is 2, and each consonant sound of the coda is 1. Light is 1, heavy is 2, super-heavy is 3. Press US or UK to listen. For a part of a word, you hear the whole word.
+Count the morae (µ): a short vowel is 1, a long vowel or a diphthong is 2, and each consonant sound after the vowel is 1. Light is 1, heavy is 2, super-heavy is 3. Press US or UK to listen. For a part of a word, you hear the whole word.
 0 of 10 correct
 Start again
 fish /fɪʃ/
@@ -3493,7 +3506,7 @@ UK
 light
 heavy
 super-heavy
-Answer: super-heavy. Diphthong + coda: 2 + 1 = 3 µ. The last e is silent.
+Answer: super-heavy. Diphthong + nasal: 2 + 1 = 3 µ. The nucleus is /eɪn/. The last e is silent.
 na in tor-na-do /neɪ/
 Listen:
 US
@@ -3549,7 +3562,7 @@ UK
 light
 heavy
 super-heavy
-Answer: super-heavy. Long vowel + coda: 2 + 1 = 3 µ. The onset /tɹ/ does not count.
+Answer: super-heavy. Long vowel + nasal: 2 + 1 = 3 µ. The nucleus is /iːm/. The onset /tɹ/ does not count.
 ni in im-mu-ni-ty /nə/
 Listen:
 US
@@ -3566,7 +3579,7 @@ Voices made with Piper. British voice, and base model of the American voice: Cor
 Phonology: Syllable weight, page 13 of 13
 Light, heavy or super-heavy? Practice 10
 Read the rules first
-Count the morae (µ): a short vowel is 1, a long vowel or a diphthong is 2, and each consonant sound of the coda is 1. Light is 1, heavy is 2, super-heavy is 3. Press US or UK to listen. For a part of a word, you hear the whole word.
+Count the morae (µ): a short vowel is 1, a long vowel or a diphthong is 2, and each consonant sound after the vowel is 1. Light is 1, heavy is 2, super-heavy is 3. Press US or UK to listen. For a part of a word, you hear the whole word.
 0 of 10 correct
 Start again
 i in ex-trem-i-ty /ə/
@@ -3608,7 +3621,7 @@ UK
 light
 heavy
 super-heavy
-Answer: super-heavy. Long vowel + coda: 2 + 1 = 3 µ. The onset /tw/ does not count.
+Answer: super-heavy. Long vowel + nasal: 2 + 1 = 3 µ. The nucleus is /iːn/. The onset /tw/ does not count.
 bread /bɹɛd/
 Listen:
 US
@@ -3648,7 +3661,7 @@ UK
 light
 heavy
 super-heavy
-Answer: super-heavy. Short vowel + two consonants: 1 + 2 = 3 µ. The coda is /mp/.
+Answer: super-heavy. Short vowel + nasal + coda: 1 + 1 + 1 = 3 µ. The nucleus is /ʌm/. The coda is /p/.
 Print my results or save a PDF
 Voices made with Piper. British voice, and base model of the American voice: Cori Samuel, Hi-Fi TTS dataset (NVIDIA), CC BY 4.0 . Synthetic speech, adapted from the original recordings. American voice: Kathleen, CC0.
 

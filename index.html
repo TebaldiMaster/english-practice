@@ -1455,8 +1455,9 @@ steps:['Say the word and count the vowel sounds, not the vowel letters. Each vow
 rules:[`
 Parts of a syllable: onset + nucleus + coda
 Nucleus: a vowel or a diphthong (vowel + semi-vowel). It is always necessary → I, eye
+A nasal after the vowel is part of the nucleus → stand: /æn/, time: /aɪm/
 Onset: up to three consonant sounds before the vowel → tea, stand, street
-Coda: consonant sounds after the vowel → it, stand
+Coda: consonant sounds after the nucleus → it: /t/, stand: /d/
 Nucleus and coda together make the rhyme → cat and hat have the same rhyme
 ^ 1`,`
 Closed syllable: it ends in a consonant sound
@@ -1512,7 +1513,7 @@ tables:[['Sonority: how open and strong a sound is',['Level','Sounds','Can be a 
 7 | vowels: /æ/, /i/, /oʊ/ | yes, always
 6 | semi-vowels: /j/, /w/ | yes, but only together with a vowel, in a diphthong: say /sej/, go /ɡow/
 5 | liquids: /l/, /r/ | yes: bottle
-4 | nasals: /m/, /n/, /ŋ/ | yes: button
+4 | nasals: /m/, /n/, /ŋ/ | yes: after a vowel, as in stand /æn/, or without a vowel, as in button
 3 | fricatives: /f/, /s/, /z/ | no
 2 | affricates: /tʃ/, /dʒ/ | no
 1 | stops: /p/, /t/, /k/ | no`)],
@@ -1520,6 +1521,7 @@ tables:[['Sonority: how open and strong a sound is',['Level','Sounds','Can be a 
 onset | 0 µ
 short vowel | 1 µ
 long vowel or diphthong | 2 µ
+nasal after the vowel, in the nucleus | 1 µ
 each consonant in the coda | 1 µ`)],
 ['Light and heavy syllables',['Type','Total','Example'],rows(`
 light | 1 µ | the a in a-bout
@@ -2634,7 +2636,7 @@ watch:['1/2 is one half, not “one second”.','A point is for decimals and a c
 tables:[GUIDES['numbers-rules'].tables.at(-1)],
 sources:[COURSE,['How to say numbers (2), Liz Walter, Cambridge Dictionary blog (2016)','https://dictionaryblog.cambridge.org/2016/09/14/three-and-three-quarters-how-to-say-numbers-2'],['Writing Numbers, GrammarBook.com','https://www.grammarbook.com/numbers/numbers.asp'],['Glossary of mathematical symbols, Wikipedia','https://en.wikipedia.org/wiki/Glossary_of_mathematical_symbols']]},
 'weight-rules':{nav:'Rules for syllable weight',title:'Syllable weight and sonority',intro:'Syllables can be light or heavy. We measure the weight in morae (one mora, two morae). The sign is µ. Always look at the sounds, not the letters.',
-steps:['Write the sounds of the syllable: paid is /peɪd/.','Find the nucleus, the sound with the highest sonority. It is usually the vowel: /eɪ/.','Do not count the onset, the consonants before the nucleus: /p/ is 0 µ.','Count the nucleus: a short vowel is 1 µ, and a long vowel or a diphthong is 2 µ. /eɪ/ is 2 µ.','Add 1 µ for each consonant after the nucleus (the coda): /d/ is 1 µ. In jump /dʒʌmp/, /mp/ is 2 µ.','Add the numbers: 2 + 1 = 3 µ. Paid is super-heavy.'],
+steps:['Write the sounds of the syllable: paid is /peɪd/.','Find the nucleus, the sound with the highest sonority. It is usually the vowel: /eɪ/. A nasal after the vowel is in the nucleus too: in jump /dʒʌmp/, the nucleus is /ʌm/.','Do not count the onset, the consonants before the nucleus: /p/ is 0 µ.','Count the nucleus: a short vowel is 1 µ, and a long vowel or a diphthong is 2 µ. /eɪ/ is 2 µ. A nasal in the nucleus adds 1 µ: /ʌm/ is 2 µ.','Add 1 µ for each consonant after the nucleus (the coda): /d/ is 1 µ. In jump, /p/ is 1 µ.','Add the numbers: 2 + 1 = 3 µ. Paid is super-heavy.'],
 rules:[`
 Open and closed syllables: look at the last sound
 Open: it ends in a vowel sound → go /ɡoʊ/, tea /tiː/
@@ -2642,25 +2644,27 @@ Closed: it ends in a consonant sound → cat /kæt/, ship /ʃɪp/
 The silent e is not a sound → late /leɪt/ is closed
 ^ 1 2`,`
 Light syllable: 1 µ
-Short vowel, no coda → a in a-bout /ə/, di in di-plo-ma /dɪ/
+Short vowel, no consonant after it → a in a-bout /ə/, di in di-plo-ma /dɪ/
 ^ 1 2 3`,`
 Heavy syllable: 2 µ
-Short vowel + one consonant → cat /kæt/, bed /bɛd/
-Long vowel or diphthong, no coda → tea /tiː/, say /seɪ/
+Short vowel + one consonant in the coda → cat /kæt/, bed /bɛd/
+Short vowel + nasal, both in the nucleus → sing /sɪŋ/, them /ðɛm/
+Long vowel or diphthong, no consonant after it → tea /tiː/, say /seɪ/
 ^ 1 2 3`,`
 Super-heavy syllable: 3 µ or more
-Short vowel + two consonants → jump /dʒʌmp/, help /hɛlp/
-Long vowel + coda → seat /siːt/, green /ɡɹiːn/
-Diphthong + coda → paid /peɪd/, time /taɪm/
+Short vowel + two consonants in the coda → help /hɛlp/
+Short vowel + nasal in the nucleus, and a coda → jump /dʒʌmp/, stand /stænd/
+Long vowel or diphthong + coda → seat /siːt/, paid /peɪd/
+Long vowel or diphthong + nasal, all in the nucleus → green /ɡɹiːn/, time /taɪm/
 ^ 1 2 3`,`
 Sonority: how open and strong a sound is
 Highest → vowels: 7
 In the middle → semi-vowels: 6; liquids: 5; nasals: 4
 Lowest → fricatives: 3; affricates: 2; stops: 1
 ^ 1 5`,`
-The sonority rule: go up to the nucleus, and then go down
+The sonority rule: go up to the vowel, and then go down
 Up in the onset → plant: /p/ 1, /l/ 5, /æ/ 7
-Down in the coda → plant: /æ/ 7, /n/ 4, /t/ 1
+Down after the vowel → plant: /æ/ 7, /n/ 4, /t/ 1
 Not possible in English → /lp/ at the start, /pm/ at the end
 ^ 1 4`,`
 The exception /s/: it can come before a stop
@@ -2672,8 +2676,9 @@ Vowel + /j/ or /w/ makes a diphthong → say /sej/, my /maj/, go /ɡow/, now /na
 Two ways to write the same sound → /ej/ is /eɪ/, and /ow/ is /oʊ/
 Before the vowel, they are in the onset → yes /jɛs/, we /wiː/
 ^ 1`,`
-A consonant as nucleus: it must have high sonority
-Nasals and liquids can do it → but-ton /ˈbʌt.n̩/, bot-tle /ˈbɑː.ɾl̩/
+Consonants in the nucleus: they must have high sonority
+A nasal after the vowel is part of the nucleus → stand /æn/, think /ɪŋ/
+Without a vowel, a nasal or a liquid can be the nucleus → but-ton /ˈbʌt.n̩/, bot-tle /ˈbɑː.ɾl̩/
 Stops, affricates and fricatives do not do it in English → every normal syllable needs a higher sound
 ^ 1`,`
 Weight and stress: heavy syllables attract the stress
@@ -2681,7 +2686,7 @@ Heavy before the last syllable → a-GEN-da, mo-MEN-tous
 Heavy last syllable in many verbs → e-VADE, ex-IST
 Light last syllable in many verbs → REL-ish, COV-et
 ^ 6`],
-watch:['The onset has no weight: tea, tree and three all have 2 µ.','Double letters are one sound: in ap-praise, you hear one /p/: /ə.ˈpɹeɪz/.','Books do not always agree about the coda. On this page, each consonant sound of the coda is 1 µ, so jump has 3 µ. In some books, the whole coda is 1 µ, and jump has 2 µ. For the stress rules of verbs, one final consonant does not make the syllable heavy.'],
+watch:['The onset has no weight: tea, tree and three all have 2 µ.','Double letters are one sound: in ap-praise, you hear one /p/: /ə.ˈpɹeɪz/.','Books do not always agree about nasals. On this page, the nasal after the vowel is in the nucleus, as in Nimer Abusalim’s course. In some books, it is in the coda. The weight is the same.','Books do not always agree about the coda. On this page, each consonant sound of the coda is 1 µ, so help has 3 µ. In some books, the whole coda is 1 µ, and help has 2 µ. For the stress rules of verbs, one final consonant does not make the syllable heavy.'],
 tables:GUIDES['syllables-rules'].tables,
 sources:[COURSE,['Syllable weight, Wikipedia','https://en.wikipedia.org/wiki/Syllable_weight'],['Mora (linguistics), Wikipedia','https://en.wikipedia.org/wiki/Mora_(linguistics)'],['Sonority sequencing principle, Wikipedia','https://en.wikipedia.org/wiki/Sonority_sequencing_principle'],['Sonority hierarchy, Wikipedia','https://en.wikipedia.org/wiki/Sonority_hierarchy'],['English Stress, John Coleman, University of Oxford','https://www.phon.ox.ac.uk/jcoleman/ENGLISH_STRESS.htm']]},
 'connected-rules':{nav:'Rules for connected speech',title:'Rules for connected speech',intro:'In natural speech, there is no pause between words. The last sound of one word meets the first sound of the next word.',
@@ -2995,7 +3000,7 @@ di in di-plo-ma /dɪ/ → open # - # The /pl/ starts the next syllable.
 ship /ʃɪp/ → closed # - # It ends in /p/.
 play /pleɪ/ → open # - # The y is part of the vowel sound /eɪ/.
 nap in nap-kin /næp/ → closed # - # The /k/ starts the next syllable.`},
-'weight-2':{listen:true,nav:'2. Light, heavy, super-heavy',title:'Light, heavy or super-heavy?',text:'Count the morae (µ): a short vowel is 1, a long vowel or a diphthong is 2, and each consonant sound of the coda is 1. Light is 1, heavy is 2, super-heavy is 3. Press US or UK to listen. For a part of a word, you hear the whole word.',choices:WEIGHT,items:`
+'weight-2':{listen:true,nav:'2. Light, heavy, super-heavy',title:'Light, heavy or super-heavy?',text:'Count the morae (µ): a short vowel is 1, a long vowel or a diphthong is 2, and each consonant sound after the vowel is 1. Light is 1, heavy is 2, super-heavy is 3. Press US or UK to listen. For a part of a word, you hear the whole word.',choices:WEIGHT,items:`
 a in a-bout /ə/ → light # - # Short vowel: 1 µ.
 cat /kæt/ → heavy # - # Short vowel + coda: 1 + 1 = 2 µ.
 say /seɪ/ → heavy # - # Diphthong: 2 µ.
@@ -3005,18 +3010,18 @@ seat /siːt/ → super-heavy # - # Long vowel + coda: 2 + 1 = 3 µ.
 cup /kʌp/ → heavy # - # Short vowel + coda: 1 + 1 = 2 µ.
 tree /tɹiː/ → heavy # - # Long vowel: 2 µ. The onset /tɹ/ does not count.
 the /ðə/ → light # - # Short vowel: 1 µ. The onset does not count.
-time /taɪm/ → super-heavy # - # Diphthong + coda: 2 + 1 = 3 µ.`},
+time /taɪm/ → super-heavy # - # Diphthong + nasal: 2 + 1 = 3 µ. The nucleus is /aɪm/.`},
 'weight-3':{nav:'3. Sonority and weight',title:'Use sonority and weight together',text:'Use the sonority scale and the weight of the syllables to choose the answer.',items:`
 Which sound has the highest sonority? → /l/ # /t/ | /s/ # /l/ is a liquid: level 5. /s/ is level 3 and /t/ is level 1.
 Which sound has the lowest sonority? → /p/ # /m/ | /w/ # /p/ is a stop: level 1.
-Which sound is the peak (nucleus) of “plant” /plænt/? → /æ/ # /l/ | /n/ # Vowels have the highest sonority.
+Which sound is the peak of “plant” /plænt/? → /æ/ # /l/ | /n/ # Vowels have the highest sonority. /n/ is in the nucleus too, but it is not the peak.
 Which group can start an English syllable? → /pl/ # /lp/ | /ɹt/ # Before the vowel, sonority goes up: /p/ is 1 and /l/ is 5.
 Which group can end an English syllable? → /mp/ # /pm/ | /kl/ # After the vowel, sonority goes down: /m/ is 4 and /p/ is 1.
 Why is “stop” an exception to the sonority rule? → /s/ has higher sonority than /t/ # /t/ has higher sonority than /s/ | it has no vowel # Before the vowel, sonority should go up, but from /s/ to /t/ it goes down.
 What is the nucleus of the second syllable of “button” /ˈbʌt.n̩/? → /n/ # /t/ | /ʌ/ # There is no vowel sound there, and /n/ has higher sonority than /t/.
 Which part gives weight to “train” /tɹeɪn/? → /eɪn/ # /tɹ/ | /tɹeɪn/ # Only the nucleus and the coda have weight.
 Which syllable is the heaviest? → green /ɡɹiːn/ # tree /tɹiː/ | the /ðə/ # green has 3 µ, tree has 2 µ, and the has 1 µ.
-a-gen-da /ə.dʒɛn.də/: which syllable is heavy and takes the stress? → gen # a | da # gen has a coda: 2 µ. The other two are light.`},
+a-gen-da /ə.dʒɛn.də/: which syllable is heavy and takes the stress? → gen # a | da # The nucleus of gen is /ɛn/: 2 µ. The other two are light.`},
 'connected-1':{nav:'1. Which sound joins them?',title:'Which sound joins the words?',text:'Say the words together, without a pause. Do you add /w/, add /j/ (the y sound of “yes”), or link a consonant to a vowel?',choices:JOIN,items:`
 go out → add /w/ # - # After /oʊ/, add /w/.
 see it → add /j/ # - # After /iː/, add /j/.
@@ -3187,7 +3192,7 @@ be / late / miss → We were late and missed the train. # - # The -ed of “miss
 full /fʊl/ → heavy # - # Short vowel + coda: 1 + 1 = 2 µ. The letters ll are one sound.
 skate in cheap-skate /skeɪt/ → super-heavy # - # Diphthong + coda: 2 + 1 = 3 µ. The onset /sk/ does not count.
 de in de-ny /dɪ/ → light # - # Short vowel, no coda: 1 µ.
-think /θɪŋk/ → super-heavy # - # Short vowel + two consonants: 1 + 2 = 3 µ. The coda is /ŋk/.
+think /θɪŋk/ → super-heavy # - # Short vowel + nasal + coda: 1 + 1 + 1 = 3 µ. The nucleus is /ɪŋ/. The coda is /k/.
 pho in pho-to /foʊ/ → heavy # - # Diphthong, no coda: 2 µ. The /t/ starts the next syllable.
 cheese /tʃiːz/ → super-heavy # - # Long vowel + coda: 2 + 1 = 3 µ. The last e is silent.
 back /bæk/ → heavy # - # Short vowel + coda: 1 + 1 = 2 µ. The letters ck are one sound, /k/.
@@ -3195,7 +3200,7 @@ be in be-low /bɪ/ → light # - # Short vowel, no coda: 1 µ.
 juice /dʒuːs/ → super-heavy # - # Long vowel + coda: 2 + 1 = 3 µ. The last e is silent.
 re in re-ply /ɹɪ/ → light # - # Short vowel, no coda: 1 µ.`,`
 boy /bɔɪ/ → heavy # - # Diphthong, no coda: 2 µ.
-groom in bride-groom /ɡɹuːm/ → super-heavy # - # Long vowel + coda: 2 + 1 = 3 µ. The onset /ɡɹ/ does not count.
+groom in bride-groom /ɡɹuːm/ → super-heavy # - # Long vowel + nasal: 2 + 1 = 3 µ. The nucleus is /uːm/. The onset /ɡɹ/ does not count.
 o in mel-o-dy /ə/ → light # - # Short vowel, no coda: 1 µ.
 i in med-i-cal /ɪ/ → light # - # Short vowel, no coda: 1 µ.
 bad /bæd/ → heavy # - # Short vowel + coda: 1 + 1 = 2 µ.
@@ -3213,7 +3218,7 @@ slide in mud-slide /slaɪd/ → super-heavy # - # Diphthong + coda: 2 + 1 = 3 µ
 good /ɡʊd/ → heavy # - # Short vowel + coda: 1 + 1 = 2 µ. The letters oo are the short /ʊ/ here.
 teach /tiːtʃ/ → super-heavy # - # Long vowel + coda: 2 + 1 = 3 µ. /tʃ/ is one sound.
 i in pol-i-cy /ə/ → light # - # Short vowel, no coda: 1 µ.
-friend /fɹɛnd/ → super-heavy # - # Short vowel + two consonants: 1 + 2 = 3 µ. The coda is /nd/.`,`
+friend /fɹɛnd/ → super-heavy # - # Short vowel + nasal + coda: 1 + 1 + 1 = 3 µ. The nucleus is /ɛn/. The coda is /d/.`,`
 state in state-ment /steɪt/ → super-heavy # - # Diphthong + coda: 2 + 1 = 3 µ. The e is silent.
 ma in ma-gi-cian /mə/ → light # - # Short vowel, no coda: 1 µ.
 mouse /maʊs/ → super-heavy # - # Diphthong + coda: 2 + 1 = 3 µ. The last e is silent.
@@ -3227,21 +3232,21 @@ hat /hæt/ → heavy # - # Short vowel + coda: 1 + 1 = 2 µ.`,`
 ve in en-ve-lope /və/ → light # - # Short vowel, no coda: 1 µ.
 lease in re-lease /liːs/ → super-heavy # - # Long vowel + coda: 2 + 1 = 3 µ. The last e is silent.
 she /ʃiː/ → heavy # - # Long vowel, no coda: 2 µ.
-trum in trum-pet /tɹʌm/ → heavy # - # Short vowel + coda: 1 + 1 = 2 µ. The /p/ starts the next syllable.
+trum in trum-pet /tɹʌm/ → heavy # - # Short vowel + nasal: 1 + 1 = 2 µ. The nucleus is /ʌm/. The /p/ starts the next syllable.
 o in dem-o-crat /ə/ → light # - # Short vowel, no coda: 1 µ.
 this /ðɪs/ → heavy # - # Short vowel + coda: 1 + 1 = 2 µ.
 code in de-code /koʊd/ → super-heavy # - # Diphthong + coda: 2 + 1 = 3 µ. The last e is silent.
-phone /foʊn/ → super-heavy # - # Diphthong + coda: 2 + 1 = 3 µ. The last e is silent.
+phone /foʊn/ → super-heavy # - # Diphthong + nasal: 2 + 1 = 3 µ. The nucleus is /oʊn/. The last e is silent.
 gi in en-gi-neer /dʒɪ/ → light # - # Short vowel, no coda: 1 µ.
 lete in ath-lete /liːt/ → super-heavy # - # Long vowel + coda: 2 + 1 = 3 µ. The last e is silent.`,`
 pre in pre-sume /pɹɪ/ → light # - # Short vowel, no coda: 1 µ. The onset /pɹ/ does not count.
 pe in com-pe-ti-tion /pə/ → light # - # Short vowel, no coda: 1 µ.
 sheep /ʃiːp/ → super-heavy # - # Long vowel + coda: 2 + 1 = 3 µ.
-sing /sɪŋ/ → heavy # - # Short vowel + coda: 1 + 1 = 2 µ. The letters ng are one sound, /ŋ/.
+sing /sɪŋ/ → heavy # - # Short vowel + nasal: 1 + 1 = 2 µ. The nucleus is /ɪŋ/. The letters ng are one sound, /ŋ/.
 pic in pic-nic /pɪk/ → heavy # - # Short vowel + coda: 1 + 1 = 2 µ. The /n/ starts the next syllable.
 pete in com-pete /piːt/ → super-heavy # - # Long vowel + coda: 2 + 1 = 3 µ. The last e is silent.
 ti in an-ti-dote /tɪ/ → light # - # Short vowel, no coda: 1 µ.
-them /ðɛm/ → heavy # - # Short vowel + coda: 1 + 1 = 2 µ.
+them /ðɛm/ → heavy # - # Short vowel + nasal: 1 + 1 = 2 µ. The nucleus is /ɛm/.
 speak /spiːk/ → super-heavy # - # Long vowel + coda: 2 + 1 = 3 µ. The onset /sp/ does not count.
 ceipt in re-ceipt /siːt/ → super-heavy # - # Long vowel + coda: 2 + 1 = 3 µ. The p has no sound.`,`
 no in hyp-no-tize /nə/ → light # - # Short vowel, no coda: 1 µ.
@@ -3250,14 +3255,14 @@ catch /kætʃ/ → heavy # - # Short vowel + coda: 1 + 1 = 2 µ. /tʃ/ is one so
 they /ðeɪ/ → heavy # - # Diphthong, no coda: 2 µ.
 teeth /tiːθ/ → super-heavy # - # Long vowel + coda: 2 + 1 = 3 µ. /θ/ is one sound.
 o in bi-ol-o-gy /ə/ → light # - # Short vowel, no coda: 1 µ.
-rain in rain-fall /ɹeɪn/ → super-heavy # - # Diphthong + coda: 2 + 1 = 3 µ.
+rain in rain-fall /ɹeɪn/ → super-heavy # - # Diphthong + nasal: 2 + 1 = 3 µ. The nucleus is /eɪn/.
 i in i-vy /aɪ/ → heavy # - # Diphthong, no coda: 2 µ. The /v/ starts the next syllable.
 cro in mi-cro-scope /kɹə/ → light # - # Short vowel, no coda: 1 µ. The onset /kɹ/ does not count.
 house /haʊs/ → super-heavy # - # Diphthong + coda: 2 + 1 = 3 µ. The last e is silent.`,`
-hun in hun-dred /hʌn/ → heavy # - # Short vowel + coda: 1 + 1 = 2 µ. The /dɹ/ starts the next syllable.
-line in on-line /laɪn/ → super-heavy # - # Diphthong + coda: 2 + 1 = 3 µ. The last e is silent.
+hun in hun-dred /hʌn/ → heavy # - # Short vowel + nasal: 1 + 1 = 2 µ. The nucleus is /ʌn/. The /dɹ/ starts the next syllable.
+line in on-line /laɪn/ → super-heavy # - # Diphthong + nasal: 2 + 1 = 3 µ. The nucleus is /aɪn/. The last e is silent.
 se in per-se-cute /sɪ/ → light # - # Short vowel, no coda: 1 µ.
-name /neɪm/ → super-heavy # - # Diphthong + coda: 2 + 1 = 3 µ. The last e is silent.
+name /neɪm/ → super-heavy # - # Diphthong + nasal: 2 + 1 = 3 µ. The nucleus is /eɪm/. The last e is silent.
 pute in dis-pute /pjuːt/ → super-heavy # - # Long vowel + coda: 2 + 1 = 3 µ. The onset /pj/ does not count.
 me in me-tal-lic /mə/ → light # - # Short vowel, no coda: 1 µ.
 yes /jɛs/ → heavy # - # Short vowel + coda: 1 + 1 = 2 µ.
@@ -3265,25 +3270,25 @@ help /hɛlp/ → super-heavy # - # Short vowel + two consonants: 1 + 2 = 3 µ. T
 i in rec-i-ta-tion /ɪ/ → light # - # Short vowel, no coda: 1 µ.
 mo in mo-ment /moʊ/ → heavy # - # Diphthong, no coda: 2 µ. The /m/ starts the next syllable.`,`
 fish /fɪʃ/ → heavy # - # Short vowel + coda: 1 + 1 = 2 µ.
-sane in in-sane /seɪn/ → super-heavy # - # Diphthong + coda: 2 + 1 = 3 µ. The last e is silent.
+sane in in-sane /seɪn/ → super-heavy # - # Diphthong + nasal: 2 + 1 = 3 µ. The nucleus is /eɪn/. The last e is silent.
 na in tor-na-do /neɪ/ → heavy # - # Diphthong, no coda: 2 µ. The /d/ starts the next syllable.
 road /ɹoʊd/ → super-heavy # - # Diphthong + coda: 2 + 1 = 3 µ.
 na in sig-na-ture /nə/ → light # - # Short vowel, no coda: 1 µ.
 gage in en-gage /ɡeɪdʒ/ → super-heavy # - # Diphthong + coda: 2 + 1 = 3 µ. The last e is silent.
 three /θɹiː/ → heavy # - # Long vowel, no coda: 2 µ. The onset /θɹ/ does not count.
 ra in de-moc-ra-cy /ɹə/ → light # - # Short vowel, no coda: 1 µ.
-treme in ex-treme /tɹiːm/ → super-heavy # - # Long vowel + coda: 2 + 1 = 3 µ. The onset /tɹ/ does not count.
+treme in ex-treme /tɹiːm/ → super-heavy # - # Long vowel + nasal: 2 + 1 = 3 µ. The nucleus is /iːm/. The onset /tɹ/ does not count.
 ni in im-mu-ni-ty /nə/ → light # - # Short vowel, no coda: 1 µ.`,`
 i in ex-trem-i-ty /ə/ → light # - # Short vowel, no coda: 1 µ.
 i in me-dic-i-nal /ə/ → light # - # Short vowel, no coda: 1 µ.
 pay in re-pay /peɪ/ → heavy # - # Diphthong, no coda: 2 µ.
 i in e-lec-tric-i-ty /ə/ → light # - # Short vowel, no coda: 1 µ.
-tween in be-tween /twiːn/ → super-heavy # - # Long vowel + coda: 2 + 1 = 3 µ. The onset /tw/ does not count.
+tween in be-tween /twiːn/ → super-heavy # - # Long vowel + nasal: 2 + 1 = 3 µ. The nucleus is /iːn/. The onset /tw/ does not count.
 bread /bɹɛd/ → heavy # - # Short vowel + coda: 1 + 1 = 2 µ. The letters ea are the short /ɛ/ here.
 wife in mid-wife /waɪf/ → super-heavy # - # Diphthong + coda: 2 + 1 = 3 µ. The last e is silent.
 cap /kæp/ → heavy # - # Short vowel + coda: 1 + 1 = 2 µ.
 ca in ap-pli-ca-ble /kə/ → light # - # Short vowel, no coda: 1 µ.
-jump /dʒʌmp/ → super-heavy # - # Short vowel + two consonants: 1 + 2 = 3 µ. The coda is /mp/.`].forEach((items,i)=>SETS['weight-'+(i+4)]={...SETS['weight-2'],pack:true,nav:`${i+4}. Weight practice ${i+1}`,title:`Light, heavy or super-heavy? Practice ${i+1}`,items});
+jump /dʒʌmp/ → super-heavy # - # Short vowel + nasal + coda: 1 + 1 + 1 = 3 µ. The nucleus is /ʌm/. The coda is /p/.`].forEach((items,i)=>SETS['weight-'+(i+4)]={...SETS['weight-2'],pack:true,nav:`${i+4}. Weight practice ${i+1}`,title:`Light, heavy or super-heavy? Practice ${i+1}`,items});
 // Questions in the simple present and the simple past. A line has the parts of the question, in order: question word + do or be + subject + main verb + complement.
 // From these parts, each kind of exercise makes its cards, and the explanation of every card names the parts.
 const ASKS=/^((with|to|for|from|about|in|at) )?(what|which|who|whom|whose|where|when|why|how)\b/i,BE=['am','is','are','was','were'],DO=['do','does','did'];
